@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task-based behavior control experiment | CodingResearcher</title>
+  <meta name="description" content="BeHive, the maze automation software built for the Kloosterman lab: a plugin system, a state-transition task model and three researchers running experiments in parallel.">
+  <link rel="canonical" href="https://codingresearcher.com/blog/behive-behavior-control.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/behive-behavior-control.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/behive-behavior-control.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:title" content="Task-based behavior control experiment | CodingResearcher">
+  <meta property="og:description" content="BeHive, the maze automation software built for the Kloosterman lab: a plugin system, a state-transition task model and three researchers running experiments in parallel.">
+  <meta property="og:url" content="https://codingresearcher.com/blog/behive-behavior-control.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Task-based behavior control experiment",
+      "description": "BeHive, the maze automation software built for the Kloosterman lab: a plugin system, a state-transition task model and three researchers running experiments in parallel.",
+      "datePublished": "2022-06-25",
+      "author": {
+        "@type": "Person",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/blog/behive-behavior-control.html",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://codingresearcher.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Task-based behavior control experiment",
+          "item": "https://codingresearcher.com/blog/behive-behavior-control.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../use-cases.html">Use-cases</a>
+      <a href="../publish-your-code.html">Publishing your code</a>
+      <a href="../workshops.html">Workshops</a>
+      <a href="../blog/index.html" aria-current="page">Blog</a>
+      <a href="../marine-guyot.html">About me</a>
+      <a class="lang" href="../fr/blog/behive-controle-du-comportement.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="index.html" style="color:inherit">Blog</a> · Use-case · 25 June 2022 · 2 min read</p>
+      <h1>Task-based behavior control experiment</h1>
+      <p>BeHive for the Kloosterman Lab (NERF, Belgium)</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>BeHive is a specialized project developed to meet the automation needs of the Kloosterman Lab, focusing on the control of their maze using two distinct types of hardware: Doors and food delivery mechanisms. The intricacy of this automation lies in its reliance on animal behavior and the experimental paradigm.</p>
+    <p>To accommodate the diverse requirements of individual experimenters, a crucial first step was the implementation of a flexible plugin system. This system enables experimenters to easily describe their unique paradigms, seamlessly integrating them into the application without necessitating alterations to the core components such as the GUI and logging functionalities.</p>
+    <p class="refs"><a href="https://bitbucket.org/kloostermannerflab/fklab-controller-lab/src/master/">Repository</a> · <a href="https://fklab-controller-lab-doc.readthedocs.io/en/latest/">Documentation</a></p>
+    <figure class="article-figure narrow">
+      <img src="../assets/blog/behive-architecture.jpg" alt="Architecture of BeHive, in layers: a dashboard (general and task-specific), task data, a task logic layer where custom tasks convert events into actions through event and action queues, then a hardware layer connected to devices such as a server, a keyboard and other hardware." width="866" height="1200" loading="lazy">
+      <figcaption>BeHive architecture: dashboard, task data, task logic and hardware layers.</figcaption>
+    </figure>
+    <p>The architectural design of the code prioritizes the segregation of responsibilities, separating the code for hardware control, GUI, and custom tasks. Each component adheres to a defined interface and is registered with a class name in a centralized registry. Users can then assemble these components using a configuration file that precisely outlines the desired actions, events, and tasks. The flexibility of the system is exemplified by the myriad combinations possible, all conforming to a standardized interface layer.</p>
+    <p>Objects are instantiated independently upon parsing the configuration file. Events and actions instances are dynamically created using an observer-factory pattern, establishing a system where they can either notify or be notified by the primary custom task, facilitating the prompt processing of events and the execution of actions on the actuators.</p>
+    <p>This custom task, modeled as a state-transition graph, encapsulates a series of trials represented by nodes, each with success or failure outcomes determined by the preceding trials. This intricate structure enables the seamless processing of events and the execution of actions on the actuators, guided by the logic embedded in the state-transition graph.</p>
+    <p>Both events and actions seamlessly handle communication with various hardware components, ensuring a streamlined workflow.</p>
+    <p>The view is compartmentalized into two parts, featuring a general dashboard for configuring the file, entering user details, and monitoring experiment results. Once a configuration file is loaded, the custom-task specific section of the dashboard updates to display the status of all hardware components in the experimental setup, including battery levels and food supplies.</p>
+    <p>In conclusion, the implementation of this software has significantly enhanced our research endeavors, empowering three researchers to concurrently engage in experiments across three rooms for a span of three years. The seamless automation of the entire experiment process not only contributed to improved reproducibility across days and experimenters but also afforded researchers valuable free time. With the need for manual button-pushing eliminated, researchers could redirect their focus to observing camera feeds, fostering a more efficient and streamlined research environment. The success of this software underscores its pivotal role in advancing experimental methodologies and optimizing resource utilization within our research facility.</p>
+    <p class="refs"><strong>Publications that used this software:</strong> Awake hippocampal replay is not required for short-term memory (pre-print), Lies Deceuninck, Fabian Kloosterman</p>
+    <p class="article-back"><a href="index.html">← All articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Does this sound like your lab?</h2>
+        <p>Tell me about your code and what's getting in the way. The first look is free.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Research%20code%20-%20first%20look">Email me</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="../use-cases.html">Use-cases</a>
+      <a href="../publish-your-code.html">Publishing your code</a>
+      <a href="../open-ephys-plugins.html">Open Ephys plugins</a>
+      <a href="../workshops.html">Workshops</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">Email</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

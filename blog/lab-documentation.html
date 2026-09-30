@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to create a good documentation for your lab? | CodingResearcher</title>
+  <meta name="description" content="Who reads your lab's documentation, how to organise it (how-to, tutorials, API), and how to keep it up to date automatically.">
+  <link rel="canonical" href="https://codingresearcher.com/blog/lab-documentation.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/lab-documentation.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/documentation-de-labo.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/lab-documentation.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:title" content="How to create a good documentation for your lab? | CodingResearcher">
+  <meta property="og:description" content="Who reads your lab's documentation, how to organise it (how-to, tutorials, API), and how to keep it up to date automatically.">
+  <meta property="og:url" content="https://codingresearcher.com/blog/lab-documentation.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "How to create a good documentation for your lab?",
+      "description": "Who reads your lab's documentation, how to organise it (how-to, tutorials, API), and how to keep it up to date automatically.",
+      "datePublished": "2023-01-14",
+      "author": {
+        "@type": "Person",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/blog/lab-documentation.html",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://codingresearcher.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to create a good documentation for your lab?",
+          "item": "https://codingresearcher.com/blog/lab-documentation.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../use-cases.html">Use-cases</a>
+      <a href="../publish-your-code.html">Publishing your code</a>
+      <a href="../workshops.html">Workshops</a>
+      <a href="../blog/index.html" aria-current="page">Blog</a>
+      <a href="../marine-guyot.html">About me</a>
+      <a class="lang" href="../fr/blog/documentation-de-labo.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="index.html" style="color:inherit">Blog</a> · Use-case · 14 January 2023 · 4 min read</p>
+      <h1>How to create a good documentation for your lab?</h1>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>Effective documentation is essential for any research lab that wants to standardize its analysis processes and maintain a smooth workflow. If you're not convinced of the importance of good documentation, consider this: without it, your team may struggle to understand and use your codebase effectively, leading to lost time and increased reliance on you for guidance.</p>
+    <h2>Who reads it</h2>
+    <p>But creating and organizing effective documentation is more than just a matter of writing down instructions. It's also about understanding who will be reading it and what they are looking for. In a lab setting, it's useful to consider two main "personas" when writing documentation:</p>
+    <ul>
+      <li><strong>The new team member:</strong> This could be a new graduate student, postdoc, or researcher who is joining your lab and needs to get up to speed on your codebase and analysis processes. They will likely be looking for clear, step-by-step instructions on how to use your code, as well as an overview of the overall structure and organization of the codebase.</li>
+      <li><strong>The experienced team member:</strong> This could be someone who has been with your lab for a while and is already familiar with your codebase. They may be looking for more advanced information, such as details on specific functions or modules, or guidance on how to troubleshoot issues they encounter.</li>
+    </ul>
+    <p>In the next section, we'll delve into some specific techniques for creating and organizing your documentation to effectively serve these two audiences.</p>
+    <div class="personas">
+      <p><span class="persona-name">Henry</span>Henry, as a new intern in the lab, was told to browse through the documentation to understand the high-level concepts of the research done by the team. His objective here is to install all the tools he will need later on his computer</p>
+      <p><span class="persona-name">Magalie</span>As a senior researcher, Magalie is seeking information on how to use a method that has already been developed by the lab to preprocess her data. Specifically, she is interested in learning about the available parameters and the type of output produced by the method.</p>
+    </div>
+    <h2>What to write</h2>
+    <p>To effectively organize and present information in documentation, it can be useful to divide it into several sections that address different objectives.</p>
+    <p>These sections can include:</p>
+    <ul>
+      <li><strong>How-to</strong>: This section should provide step-by-step instructions on how to complete specific tasks.</li>
+      <li><strong>Guided tutorials</strong>: This section should offer more in-depth guidance on how to use the software or package, typically in the form of a series of examples or exercises.</li>
+      <li><strong>API description</strong>: This section should provide detailed descriptions of the various functions, methods, and other components that make up the software or package.</li>
+    </ul>
+    <p>Additionally, it can be beneficial to include a separate section on <strong>installation instructions</strong> to ensure new users know how to get started.</p>
+    <p>By dividing the information in this way, different users can easily find the information they need. For example, Henry can use the installation instructions and guided tutorials to understand what the team is doing, while Magalie can look directly at the API description for specific method definitions and the How-to section for specific questions on how to process her data.</p>
+    <h2>How to keep it up to date</h2>
+    <p>Now that we know what to write, we need to think about how to make it easily accessible to users. Maintaining documentation that is accurate and up-to-date is crucial for providing users with the information they need, but it can be a time-consuming task for maintainers.</p>
+    <p>One way to do this is to use <a href="https://www.sphinx-doc.org/en/master/">Sphinx</a> to generate the documentation and then host it on a platform like <a href="https://readthedocs.org">readthedocs.org</a>, which offers free hosting for open-source projects. This allows for easy access to the documentation for users and can also improve the visibility and discoverability of the project. To ease the workload, it's recommended to automate the documentation generation process. This can be achieved by incorporating the documentation build process into the project's pipeline, so that it updates automatically with every commit, merge, or release.</p>
+    <p>Another way to ensure that the documentation is always up-to-date is to regenerate the most crucial parts of the documentation with each build. For example, the How-to section can be regenerated by re-running a series of notebooks with the latest package version. This will ensure that the examples provided are accurate and executable for users. Additionally, the API description can be regenerated based on the code for each package release, thus, ensuring it's always in sync with the latest version of the software. By doing so, the documentation remains accurate and relevant for the user while reducing the workload for the maintainer.</p>
+    <p>In conclusion, having clear and up-to-date documentation is essential for providing your team with the information they need. By using a documentation structure that addresses different audiences in your lab and automating the documentation generation process, documentation can be easily accessible and discoverable for everyone while minimizing the workload for maintainers.</p>
+    <h2>An example</h2>
+    <figure class="article-figure narrow">
+      <img src="../assets/blog/fklab-documentation.jpg" alt="Home page of the Kloosterman lab documentation, with sections Set up the fklab tools, Launch your analysis, How-to guides, Gallery, References, and notes on how to start, contribute and maintain." width="744" height="700" loading="lazy">
+      <figcaption>The Kloosterman lab documentation: set-up, how-to guides, gallery and API reference.</figcaption>
+    </figure>
+    <p>As an example, the documentation that I wrote for the Kloosterman lab follows the structure described in this article, and can be found at <a href="https://kloostermannerflab.bitbucket.io">https://kloostermannerflab.bitbucket.io</a>. This documentation is generated using Sphinx and is automatically updated with every fklab python package release, ensuring that it is always up-to-date. It also have a "develop" version updated every commits. The website is divided into sections that address different objectives and provides clear, step-by-step instructions, in-depth guidance, and detailed descriptions of the API.</p>
+    <p>It has proven to be effective over the last 3 years, helping to empower and speed up students in their analysis.</p>
+    <h2>A funny story</h2>
+    <p>Funny story, I once struggled with getting my team to read the documentation we had created. They were used to just looking at the code or asking around for information, so they did not see the value in taking the time to read the documentation. But then I had an idea, I blocked a meeting time slot and added a game into the documentation. It was like a treasure hunt, with different puzzles and clues hidden in the most important parts of the documentation. And you know what? It worked! This made the process more engaging and fun, and by the end, my team felt more familiar with the documentation and were able to use it more effectively.</p>
+    <p class="article-back"><a href="index.html">← All articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Does this sound like your lab?</h2>
+        <p>Tell me about your code and what's getting in the way. The first look is free.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Research%20code%20-%20first%20look">Email me</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="../use-cases.html">Use-cases</a>
+      <a href="../publish-your-code.html">Publishing your code</a>
+      <a href="../open-ephys-plugins.html">Open Ephys plugins</a>
+      <a href="../workshops.html">Workshops</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">Email</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

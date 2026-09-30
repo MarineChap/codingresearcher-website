@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publier le code de son article : revues et check-list</title>
+  <meta name="description" content="Ce que Nature Portfolio et PLOS exigent pour le code de votre article, une check-list en 10 points et un exemple de déclaration de disponibilité du code.">
+  <link rel="canonical" href="https://codingresearcher.com/fr/publier-son-code.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/publish-your-code.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/publier-son-code.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/publish-your-code.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Votre revue veut votre code. Est-il prêt ?">
+  <meta property="og:description" content="Les politiques de partage du code de Nature Portfolio et PLOS, et une check-list pour préparer votre code de recherche à la publication.">
+  <meta property="og:url" content="https://codingresearcher.com/fr/publier-son-code.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://codingresearcher.com/fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Publier son code",
+      "item": "https://codingresearcher.com/fr/publier-son-code.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Votre revue veut votre code. Est-il prêt ?",
+    "description": "Ce que Nature Portfolio et PLOS exigent pour le code de votre article, une check-list en 10 points et un exemple de déclaration de disponibilité du code.",
+    "author": { "@type": "Person", "name": "Marine Guyot", "url": "https://codingresearcher.com/fr/marine-guyot.html" },
+    "datePublished": "2026-09-30",
+    "dateModified": "2026-09-30",
+    "mainEntityOfPage": "https://codingresearcher.com/fr/publier-son-code.html",
+    "inLanguage": "fr"
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="cas-clients.html">Cas clients</a>
+      <a href="publier-son-code.html" aria-current="page">Publier son code</a>
+      <a href="ateliers.html">Ateliers</a>
+      <a href="blog.html">Blog</a>
+      <a href="marine-guyot.html">À propos</a>
+      <a class="lang" href="../publish-your-code.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1><span class="kicker">Publier le code de son article</span>Votre revue veut votre code. Est-il prêt ?</h1>
+      <p>De plus en plus de revues demandent le code derrière vos résultats, et certains relecteurs le lisent désormais. Voici ce que disent les principales politiques, et une check-list pour préparer votre code avant de soumettre.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="policies-title">
+    <div class="wrap">
+      <p class="eyebrow">Ce que demandent les revues</p>
+      <h2 id="policies-title">Les politiques de partage du code</h2>
+      <p class="intro">Quelques exemples. Les politiques évoluent et diffèrent d'une revue à l'autre : vérifiez toujours les consignes de la vôtre. Dernière vérification le 30 septembre 2026.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Revue</th><th scope="col">Ce qui est exigé</th><th scope="col">Depuis</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards">Nature Portfolio</a></td>
+              <td>Le code sur mesure central pour les conclusions doit être fourni aux éditeurs et aux relecteurs sur demande, et une section <em>Code availability</em> est obligatoire. Le code central d'un article peut être relu.</td>
+              <td>En vigueur</td>
+            </tr>
+            <tr>
+              <td><a href="https://journals.plos.org/ploscompbiol/s/code-availability">PLOS Computational Biology</a></td>
+              <td>Publier tout le code écrit par les auteurs et directement lié aux résultats de l'article, sauf dérogation. Refuser de partager le code peut justifier un rejet.</td>
+              <td>30 mars 2021</td>
+            </tr>
+            <tr>
+              <td><a href="https://journals.plos.org/plosbiology/s/code-availability">PLOS Biology</a></td>
+              <td>Tout le code écrit par les auteurs et nécessaire pour reproduire les résultats, y compris le code d'analyse, les logiciels et les algorithmes, en accès libre à la publication.</td>
+              <td>1er janvier 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:18px">Les financeurs vont dans le même sens. En France, le <a href="https://www.ouvrirlascience.fr/deuxieme-plan-national-pour-la-science-ouverte/">plan national pour la science ouverte</a> consacre un axe entier aux codes sources de la recherche et recommande de les archiver dans Software Heritage.</p>
+    </div>
+  </section>
+
+  <svg class="trace on-paper" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 H260 l6 -14 l6 26 l5 -12 H640 l5 -18 l6 30 l5 -12 H1200"/></svg>
+
+  <section class="alt" aria-labelledby="checklist-title">
+    <div class="wrap">
+      <p class="eyebrow">Avant de soumettre</p>
+      <h2 id="checklist-title">Une check-list en 10 points pour le code de recherche</h2>
+      <p class="intro">Pas besoin d'un logiciel industriel. Il vous faut un code que quelqu'un d'autre peut trouver, exécuter, et en qui il peut avoir confiance pour reproduire les figures de votre article.</p>
+      <ol class="checklist">
+        <li><strong>Une version, un seul endroit.</strong> Un seul dépôt, pas des copies sur trois ordinateurs. La version utilisée pour l'article est étiquetée.</li>
+        <li><strong>Le code correspond à la section Méthodes.</strong> Les paramètres, seuils et règles d'exclusion du code sont ceux décrits dans l'article.</li>
+        <li><strong>Il s'exécute à partir de zéro.</strong> Quelqu'un d'autre que vous peut l'installer et le lancer en suivant des instructions écrites.</li>
+        <li><strong>L'environnement est figé.</strong> Les dépendances et leurs versions sont listées (fichier requirements, fichier de verrouillage, conteneur).</li>
+        <li><strong>Pas de chemins en dur.</strong> Pas de <code>C:\Users\moi\Bureau\donnees_finales</code> enfoui dans les scripts.</li>
+        <li><strong>Chaque figure a son script.</strong> On sait quel script produit quelle figure ou quel tableau.</li>
+        <li><strong>Les résultats clés sont testés.</strong> Au moins une vérification que les chiffres principaux sortent toujours les mêmes.</li>
+        <li><strong>Le code mort a disparu.</strong> Les tentatives abandonnées et les fonctions dupliquées sont supprimées, pas mises en commentaire.</li>
+        <li><strong>Il a une licence.</strong> Sans licence, personne ne peut légalement réutiliser votre code.</li>
+        <li><strong>Il est archivé et citable.</strong> Un identifiant pérenne (par exemple un DOI Zenodo, ou une archive dans Software Heritage) et une déclaration de disponibilité du code dans l'article.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="statement-title">
+    <div class="wrap">
+      <p class="eyebrow">À quoi ça ressemble</p>
+      <h2 id="statement-title">Une déclaration de disponibilité du code</h2>
+      <div class="grid-2">
+        <div class="code-availability" lang="en">
+          <strong>Code availability</strong>
+          The code used to process the data and produce all figures is available at [repository URL] under the [licence] licence. The version used in this article is archived at [DOI].
+        </div>
+        <div>
+          <p>Courte, précise, et adossée à un dépôt qui fonctionne vraiment. C'est cette dernière partie qui demande le plus de travail.</p>
+          <p>Vous avez écrit une bonne partie de votre code avec un assistant d'IA ? C'est courant, et ce n'est pas un problème. C'est aussi là que se cachent les fonctions dupliquées, les tentatives à moitié supprimées et les paramètres modifiés en silence. Les points 2, 7 et 8 de la check-list comptent encore plus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" aria-labelledby="help-title">
+    <div class="wrap">
+      <p class="eyebrow">Comment je peux aider</p>
+      <h2 id="help-title">De « ça marche sur ma machine » à « prêt à publier »</h2>
+      <p class="intro">Avant la soumission, ou juste après l'acceptation, je reprends votre code avec vous : une seule version propre, une installation qui marche, des tests sur les résultats qui comptent, la documentation, l'archivage et la déclaration pour votre article. Quelques jours de travail, dimensionnés pour le budget de votre labo.</p>
+      <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Preparer%20mon%20code%20pour%20la%20publication">Parlez-moi de votre article</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="cas-clients.html">Cas clients</a>
+      <a href="publier-son-code.html">Publier son code</a>
+      <a href="plugins-open-ephys.html">Plugins Open Ephys</a>
+      <a href="ateliers.html">Ateliers</a>
+      <a href="blog.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">E-mail</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

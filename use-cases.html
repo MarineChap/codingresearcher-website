@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Use-Cases: Research Software for Labs | CodingResearcher</title>
+  <meta name="description" content="Lab code reconciled, an Open Ephys plugin for a new probe, an embedded system for an RNA-sequencing instrument: research software built for EPFL, NERF and CNRS.">
+  <link rel="canonical" href="https://codingresearcher.com/use-cases.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/use-cases.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/cas-clients.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/use-cases.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Use-cases — CodingResearcher">
+  <meta property="og:description" content="What I built for research labs, written like a paper abstract: question, system, outcome.">
+  <meta property="og:url" content="https://codingresearcher.com/use-cases.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://codingresearcher.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Use-cases",
+          "item": "https://codingresearcher.com/use-cases.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="use-cases.html" aria-current="page">Use-cases</a>
+      <a href="publish-your-code.html">Publishing your code</a>
+      <a href="workshops.html">Workshops</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="marine-guyot.html">About me</a>
+      <a class="lang" href="fr/cas-clients.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1><span class="kicker">Research software for labs</span>Use-cases</h1>
+      <p>Each project written the way you'd read a paper: the question the lab was asking, what I built, and what it changed. Where I didn't build something myself, I say so.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+
+      <article class="case" id="epfl">
+        <p class="case-meta">Deplancke lab · EPFL · Switzerland · 2023 → today</p>
+        <h2>An embedded system for an instrument that keeps evolving</h2>
+        <div class="case-body">
+          <div class="case-question"><span class="case-label">Question</span><p>A new system to isolate and control the right cell by pressure, as part of an RNA-sequencing workflow, on a prototype whose requirements change with every experiment.</p></div>
+          <div class="case-built"><span class="case-label">What I built</span><p>I rebuilt the legacy code into a modular, fully containerized firmware and data-processing system, from backend and frontend down to the drivers. Researchers can deploy their own experiments on the device and launch Python experiment scripts remotely from a web app.</p></div>
+        </div>
+        <div class="case-outcome"><span class="case-label">Outcome</span><p>A capability the lab didn't have before, documented and reproducible, that other team members can use without me.</p></div>
+        <div class="case-foot">
+          <div><span class="case-label">Stack</span><ul class="tags"><li>NVIDIA Jetson</li><li>Python</li><li>C++</li><li>CAN</li><li>Bluetooth</li><li>Flask</li><li>Docker</li></ul></div>
+          <div><span class="case-label">My role</span><p>Sole engineer, design and implementation.</p></div>
+        </div>
+      </article>
+
+      <article class="case" id="bonin">
+        <p class="case-meta">Bonin lab · NERF / imec · Belgium · 2024 and 2025</p>
+        <h2>Ten students, one visual stimulus software</h2>
+        <div class="case-body">
+          <div class="case-question"><span class="case-label">Question</span><p>Could the students' visual-stimulus experiments still be compared, when everyone was running a slightly different version of the same in-house software?</p></div>
+          <div class="case-built"><span class="case-label">What I built</span><p>I refactored and reconciled two long-diverged branches of the lab's Python / PsychoPy software, originally written by an engineer who had since left and updated quickly for years. I also fixed a latency bug.</p></div>
+        </div>
+        <div class="case-outcome"><span class="case-label">Outcome</span><p>One version again, a fixed latency issue, and around ten students' individual experiment protocols that kept working throughout.</p></div>
+        <div class="case-foot">
+          <div><span class="case-label">Stack</span><ul class="tags"><li>Python</li><li>PsychoPy</li><li>Git</li></ul></div>
+          <div><span class="case-label">My role</span><p>Sole engineer on the refactor and the branch reconciliation. I did not design the original software.</p></div>
+        </div>
+      </article>
+
+      <article class="case" id="haesler">
+        <p class="case-meta">Haesler lab · NERF / imec · Belgium · 2025</p>
+        <h2>A new probe in the standard neuroscience ecosystem</h2>
+        <div class="case-body">
+          <div class="case-question"><span class="case-label">Question</span><p>A PhD student needed to take a LabVIEW-based acquisition algorithm to production, without locking the new probe into a one-off data format.</p></div>
+          <div class="case-built"><span class="case-label">What I built</span><p>Instead of a bespoke format, an <strong>Open Ephys plugin</strong> in C++ (with NI-DAQ acquisition), started from the official template plugin and the Neuropixels plugin, as Open Ephys recommends. Alongside it, a real-time visualization web app.</p></div>
+        </div>
+        <div class="case-outcome"><span class="case-label">Outcome</span><p>The probe now runs in Open Ephys like any supported device, and the visualization app keeps up with a high channel count.</p></div>
+        <figure class="testimonial testimonial-small">
+          <blockquote><p>“I had the pleasure of working with Marine on a new cutting-edge neural implant I develop for neuroscience research. I needed a software solution to acquire data through a National Instruments setup and she suggested the perfect approach: leveraging the accessibility of the Open Ephys platform, she coded a plugin and GUI tailored to our specific needs. She showed excellent skills in balancing complex hardware constraints and great user experience. I highly recommend working with her!”</p></blockquote>
+          <figcaption>Paoline Coulson, PhD student at imec and NERF · <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/" style="color:var(--mint)">LinkedIn recommendation</a></figcaption>
+        </figure>
+        <div class="case-foot">
+          <div><span class="case-label">Stack</span><ul class="tags"><li>C++</li><li>Open Ephys</li><li>NI-DAQ</li><li>Python</li><li>Panel</li><li>HoloViews</li></ul></div>
+          <div><span class="case-label">Code</span><p><a href="https://github.com/paolinecoulson/NeuroLayerOEPlugin">NeuroLayerOEPlugin</a> and <a href="https://github.com/paolinecoulson/haeslerVisualization">haeslerVisualization</a>, hosted on the lab's PhD student's GitHub.</p></div>
+          <div><span class="case-label">My role</span><p>Sole developer of the plugin and of the visualization app. More on <a href="open-ephys-plugins.html">custom Open Ephys plugins</a>.</p></div>
+        </div>
+      </article>
+
+      <article class="case" id="cnrs">
+        <p class="case-meta">Hochmann lab · CNRS · France · 2024</p>
+        <h2>What can machine learning add to an existing analysis?</h2>
+        <div class="case-body">
+          <div class="case-question"><span class="case-label">Question</span><p>Could data from several types of eye-tracking experiments with young children be analyzed together, and would machine learning tell the lab something its own method didn't?</p></div>
+          <div class="case-built"><span class="case-label">What I built</span><p>A set of JupyterLab notebooks implementing several machine-learning approaches, which I chose and designed, compared against the lab's existing analysis.</p></div>
+        </div>
+        <div class="case-outcome"><span class="case-label">Outcome</span><p>A comparison the lab could use to question its own method.</p></div>
+        <div class="case-foot">
+          <div><span class="case-label">Stack</span><ul class="tags"><li>Python</li><li>Jupyter</li><li>scikit-learn</li><li>PyTorch</li></ul></div>
+          <div><span class="case-label">My role</span><p>Sole engineer; I chose which approaches to try.</p></div>
+        </div>
+      </article>
+
+      <article class="case" id="kloosterman">
+        <p class="case-meta">Kloosterman lab · NERF / imec · Belgium · 2019 → 2023 (employee)</p>
+        <h2>Before freelancing: real-time closed-loop neuroscience</h2>
+        <div class="case-body">
+          <div class="case-question"><span class="case-label">Question</span><p>How do you decode neural activity from Neuropixels probes fast enough to act on it during the experiment itself?</p></div>
+          <div class="case-built"><span class="case-label">What I built</span><p>With the team behind <a href="https://github.com/falcon-eyrie/falcon-core">Falcon</a>, an open-source real-time neural decoding platform, I built the processing-node subsystem, the CMake build system and the plugin repository. I also wrote the <a href="https://github.com/open-ephys-plugins/falcon-output">falcon-output</a> plugin that streams data from Open Ephys to Falcon, worked on Neuropixels PXI support, contributed to <a href="https://github.com/SpikeInterface/spikeinterface">SpikeInterface</a>, and was the sole developer of the lab's animal-tracking and remote experiment-control software.</p></div>
+        </div>
+        <div class="case-outcome"><span class="case-label">Outcome</span><p>Real-time closed-loop decoding usable in the lab, plus CI/CD, tests and executable documentation for the lab's internal packages.</p></div>
+        <div class="case-foot">
+          <div><span class="case-label">Stack</span><ul class="tags"><li>C++</li><li>CMake</li><li>Python</li><li>PyQt</li><li>Open Ephys</li><li>Neuropixels</li></ul></div>
+        </div>
+      </article>
+
+      <div class="card" style="margin-top:34px">
+        <h2 style="font-size:1.22rem;font-family:var(--font-body);font-weight:700;color:var(--petrol-ink);max-width:none">Spinoffs, before and after incorporation</h2>
+        <p>I've also worked with young companies coming out of labs: a feasibility study on real-time spike sorting, a desktop tool running and visualizing an MRI analysis, and sensor data validation for a medtech startup. Their names stay private.</p>
+      </div>
+
+      <div class="code-availability" style="margin-top:26px">
+        <strong>Code availability</strong>
+        Public code is linked above. Other projects are closed-source by agreement with the lab or company.
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Recognize your lab in one of these?</h2>
+        <p>Tell me about your code and what's getting in the way. The first look is free.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Research%20code%20-%20first%20look">Email me</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+      <div class="hint">
+        <h3>Useful to include</h3>
+        <ul>
+          <li>Your lab and field</li>
+          <li>Language(s): Python, C++, MATLAB…</li>
+          <li>How many people use the code</li>
+          <li>Any deadline: paper, instrument, funding</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="use-cases.html">Use-cases</a>
+      <a href="publish-your-code.html">Publishing your code</a>
+      <a href="open-ephys-plugins.html">Open Ephys plugins</a>
+      <a href="workshops.html">Workshops</a>
+      <a href="blog/index.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">Email</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

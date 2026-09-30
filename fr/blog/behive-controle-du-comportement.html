@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Une expérience de contrôle du comportement par tâches | CodingResearcher</title>
+  <meta name="description" content="BeHive, le logiciel d'automatisation de labyrinthe du labo Kloosterman : système de plugins, tâches en graphe d'états, trois chercheurs en parallèle.">
+  <link rel="canonical" href="https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/behive-behavior-control.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/behive-behavior-control.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Une expérience de contrôle du comportement par tâches">
+  <meta property="og:description" content="BeHive, le logiciel d'automatisation de labyrinthe du labo Kloosterman : système de plugins, tâches en graphe d'états, trois chercheurs en parallèle.">
+  <meta property="og:url" content="https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Une expérience de contrôle du comportement par tâches",
+      "description": "BeHive, le logiciel d'automatisation de labyrinthe du labo Kloosterman : système de plugins, tâches en graphe d'états, trois chercheurs en parallèle.",
+      "datePublished": "2022-06-25",
+      "author": {
+        "@type": "Person",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/fr/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html",
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://codingresearcher.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/fr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Une expérience de contrôle du comportement par tâches",
+          "item": "https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="../index.html">Accueil</a>
+      <a href="../cas-clients.html">Cas clients</a>
+      <a href="../publier-son-code.html">Publier son code</a>
+      <a href="../ateliers.html">Ateliers</a>
+      <a href="../blog.html" aria-current="page">Blog</a>
+      <a href="../marine-guyot.html">À propos</a>
+      <a class="lang" href="../../blog/behive-behavior-control.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="../blog.html" style="color:inherit">Blog</a> · Cas d'usage · 25 juin 2022 · 2 min de lecture</p>
+      <h1>Une expérience de contrôle du comportement par tâches</h1>
+      <p>BeHive, pour le labo Kloosterman (NERF, Belgique)</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>BeHive est un projet conçu pour répondre aux besoins d'automatisation du labo Kloosterman : piloter leur labyrinthe à l'aide de deux types de matériel, des portes et des distributeurs de nourriture. La difficulté de cette automatisation tient à sa dépendance au comportement de l'animal et au paradigme expérimental.</p>
+    <p>Pour répondre aux besoins propres à chaque expérimentateur, la première étape essentielle a été de mettre en place un système de plugins souple. Il permet à chacun de décrire facilement son paradigme et de l'intégrer à l'application sans toucher aux composants centraux comme l'interface graphique ou la journalisation.</p>
+    <p class="refs"><a href="https://bitbucket.org/kloostermannerflab/fklab-controller-lab/src/master/">Dépôt</a> · <a href="https://fklab-controller-lab-doc.readthedocs.io/en/latest/">Documentation</a> (en anglais)</p>
+    <figure class="article-figure narrow">
+      <img src="../../assets/blog/behive-architecture.jpg" alt="Architecture de BeHive, en anglais, en couches : un tableau de bord (général et propre à la tâche), les données de la tâche, une couche de logique où les tâches personnalisées convertissent des événements en actions via des files d'événements et d'actions, puis une couche matérielle reliée à des appareils comme un serveur, un clavier et d'autres équipements." width="866" height="1200" loading="lazy">
+      <figcaption>Architecture de BeHive : tableau de bord, données de la tâche, logique de la tâche et matériel.</figcaption>
+    </figure>
+    <p>L'architecture du code donne la priorité à la séparation des responsabilités : le code de contrôle du matériel, celui de l'interface et celui des tâches personnalisées sont séparés. Chaque composant respecte une interface définie et est enregistré sous un nom de classe dans un registre central. Les utilisateurs assemblent ensuite ces composants grâce à un fichier de configuration qui décrit précisément les actions, les événements et les tâches souhaités. La souplesse du système se voit dans le grand nombre de combinaisons possibles, toutes conformes à une couche d'interface standardisée.</p>
+    <p>Les objets sont instanciés indépendamment à la lecture du fichier de configuration. Les instances d'événements et d'actions sont créées dynamiquement selon un patron observateur-fabrique : elles peuvent notifier la tâche principale ou être notifiées par elle, ce qui permet de traiter rapidement les événements et d'exécuter les actions sur les actionneurs.</p>
+    <p>Cette tâche personnalisée, modélisée comme un graphe de transitions d'états, enchaîne une série d'essais représentés par des nœuds, chacun avec une issue de réussite ou d'échec déterminée par les essais précédents. Cette structure permet de traiter les événements et d'exécuter les actions sur les actionneurs selon la logique inscrite dans le graphe.</p>
+    <p>Les événements comme les actions gèrent la communication avec les différents éléments matériels, pour un fonctionnement fluide.</p>
+    <p>L'interface est découpée en deux parties : un tableau de bord général pour configurer le fichier, saisir les informations de l'utilisateur et suivre les résultats de l'expérience. Une fois un fichier de configuration chargé, la partie propre à la tâche se met à jour pour afficher l'état de tout le matériel du dispositif, y compris le niveau des batteries et les réserves de nourriture.</p>
+    <p>En conclusion, ce logiciel a nettement fait progresser nos recherches : il a permis à trois chercheurs de mener des expériences en parallèle dans trois salles pendant trois ans. L'automatisation complète de l'expérience a amélioré la reproductibilité d'un jour à l'autre et d'un expérimentateur à l'autre, tout en libérant du temps aux chercheurs. Plus besoin d'appuyer manuellement sur des boutons : ils pouvaient se concentrer sur l'observation des images des caméras, pour un travail de recherche plus efficace et plus fluide. Le succès de ce logiciel montre son rôle clé dans l'amélioration des méthodes expérimentales et la bonne utilisation des ressources de notre laboratoire.</p>
+    <p class="refs"><strong>Publication ayant utilisé ce logiciel :</strong> <span lang="en">Awake hippocampal replay is not required for short-term memory</span> (préprint), Lies Deceuninck, Fabian Kloosterman</p>
+    <p class="article-back"><a href="../blog.html">← Tous les articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Vous reconnaissez votre labo ?</h2>
+        <p>Parlez-moi de votre code et de ce qui coince. Le premier regard est gratuit.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Code%20de%20recherche%20-%20premier%20regard">M'écrire</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="../cas-clients.html">Cas clients</a>
+      <a href="../publier-son-code.html">Publier son code</a>
+      <a href="../plugins-open-ephys.html">Plugins Open Ephys</a>
+      <a href="../ateliers.html">Ateliers</a>
+      <a href="../blog.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">E-mail</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

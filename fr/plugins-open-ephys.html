@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plugins Open Ephys sur mesure | CodingResearcher</title>
+  <meta name="description" content="Votre sonde, votre matériel ou votre algorithme temps réel dans Open Ephys ? Des plugins Open Ephys sur mesure en C++, par une ingénieure qui en construit pour des labos.">
+  <link rel="canonical" href="https://codingresearcher.com/fr/plugins-open-ephys.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/open-ephys-plugins.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/plugins-open-ephys.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/open-ephys-plugins.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Des plugins Open Ephys sur mesure pour votre labo">
+  <meta property="og:description" content="Intégrez votre nouvelle sonde, votre matériel ou votre algorithme temps réel à Open Ephys, plutôt qu'à un format maison.">
+  <meta property="og:url" content="https://codingresearcher.com/fr/plugins-open-ephys.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://codingresearcher.com/fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Plugins Open Ephys",
+      "item": "https://codingresearcher.com/fr/plugins-open-ephys.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Développement de plugins Open Ephys sur mesure",
+    "serviceType": "Ingénierie logicielle de recherche",
+    "provider": { "@type": "Person", "name": "Marine Guyot", "url": "https://codingresearcher.com/fr/marine-guyot.html" },
+    "areaServed": ["Europe", "États-Unis"],
+    "inLanguage": "fr",
+    "description": "Des plugins Open Ephys en C++ pour intégrer de nouvelles sondes, du matériel d'acquisition ou des algorithmes temps réel, avec une visualisation en temps réel si besoin."
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="cas-clients.html">Cas clients</a>
+      <a href="publier-son-code.html">Publier son code</a>
+      <a href="ateliers.html">Ateliers</a>
+      <a href="blog.html">Blog</a>
+      <a href="marine-guyot.html">À propos</a>
+      <a class="lang" href="../open-ephys-plugins.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1><span class="kicker">Outils pour les neurosciences</span>Des plugins Open Ephys sur mesure</h1>
+      <p>Vous avez une nouvelle sonde, du matériel d'acquisition ou un algorithme temps réel. Vous pouvez construire votre propre logiciel et votre propre format autour, ou l'intégrer à Open Ephys, où le reste de la discipline pourra s'en servir. J'aide les labos à faire le second choix.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="why-title">
+    <div class="wrap">
+      <p class="eyebrow">Pourquoi un plugin</p>
+      <h2 id="why-title">Rester dans l'écosystème que votre discipline utilise déjà</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Des données comparables</h3>
+          <p>Vos enregistrements arrivent dans les mêmes formats et les mêmes outils que ceux des autres labos, au lieu d'un format que seul votre labo sait lire.</p>
+        </article>
+        <article class="card">
+          <h3>Moins à maintenir</h3>
+          <p>L'acquisition, l'affichage et l'enregistrement existent déjà. Vous ne maintenez que la partie propre à votre matériel ou à votre méthode.</p>
+        </article>
+        <article class="card">
+          <h3>Plus facile à partager</h3>
+          <p>D'autres labos peuvent installer votre plugin et utiliser votre sonde ou votre algorithme sans reconstruire votre montage.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="done-title">
+    <div class="wrap">
+      <p class="eyebrow">Ce que j'ai construit</p>
+      <h2 id="done-title">Mon travail sur Open Ephys</h2>
+      <div class="grid-2">
+        <article class="card case-mini">
+          <span class="meta">Labo Haesler · NERF / imec · 2025</span>
+          <h3>Un plugin pour une nouvelle sonde</h3>
+          <p>Une doctorante devait mettre en production un algorithme d'acquisition écrit en LabVIEW. Au lieu d'un format maison, j'ai construit un plugin Open Ephys en C++ avec acquisition NI-DAQ, à partir du plugin modèle officiel et du plugin Neuropixels, plus une application de visualisation en temps réel pour un grand nombre de canaux (Panel, HoloViews). <a href="cas-clients.html#haesler">Lire le cas client</a></p>
+        </article>
+        <article class="card case-mini">
+          <span class="meta">Labo Kloosterman · NERF / imec · 2019–2023</span>
+          <h3>Envoyer les données d'Open Ephys vers un décodeur temps réel</h3>
+          <p>Le plugin <a href="https://github.com/open-ephys-plugins/falcon-output">falcon-output</a>, qui envoie les données d'Open Ephys vers la plateforme en boucle fermée Falcon, et un travail sur la prise en charge du Neuropixels PXI. <a href="cas-clients.html#kloosterman">Lire le cas client</a></p>
+        </article>
+        <article class="card case-mini">
+          <span class="meta">Spinoff · 2023</span>
+          <h3>Spike sorting en temps réel</h3>
+          <p>J'ai contribué à un plugin Open Ephys de spike sorting en temps réel et à haute performance, en C++, pour une jeune société qui testait une nouvelle façon de localiser les neurones.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="reco-title">
+    <div class="wrap">
+      <h2 id="reco-title" class="eyebrow" style="font-family:var(--font-mono);font-size:.82rem;color:var(--slate-dark)">Ce qu'en dit la doctorante</h2>
+      <figure class="testimonial">
+        <blockquote lang="en">
+          <p>“I had the pleasure of working with Marine on a new cutting-edge neural implant I develop for neuroscience research. I needed a software solution to acquire data through a National Instruments setup and she suggested the perfect approach: leveraging the accessibility of the Open Ephys platform, she coded a plugin and GUI tailored to our specific needs. She showed excellent skills in balancing complex hardware constraints and great user experience. I highly recommend working with her!”</p>
+        </blockquote>
+        <figcaption>Paoline Coulson, doctorante à l'imec et au NERF · <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/" style="color:var(--mint)">recommandation LinkedIn</a>, en anglais</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="dark" aria-labelledby="scope-title">
+    <div class="wrap">
+      <p class="eyebrow">Ce que couvre un projet</p>
+      <h2 id="scope-title">De votre matériel à un plugin que votre labo sait maintenir</h2>
+      <div class="steps">
+        <div class="card"><h3>Comprendre le signal</h3><p>Votre matériel, son pilote ou son SDK, et ce dont l'expérience a besoin en temps réel.</p></div>
+        <div class="card"><h3>Construire le plugin</h3><p>En C++, selon les conventions d'Open Ephys, pour qu'il se comporte comme n'importe quel appareil pris en charge.</p></div>
+        <div class="card"><h3>Visualiser</h3><p>Si besoin, un affichage en temps réel adapté à votre nombre de canaux et à votre expérience.</p></div>
+        <div class="card"><h3>Transmettre</h3><p>Instructions de compilation, documentation, et une présentation pour les personnes qui le maintiendront.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Parlez-moi de votre matériel</h2>
+        <p>Ce que vous enregistrez, avec quoi, et ce que vous devez voir ou calculer en temps réel.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Plugin%20Open%20Ephys">M'écrire</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+      <div class="hint">
+        <h3>Utile à préciser</h3>
+        <ul>
+          <li>La sonde ou l'appareil, et son matériel d'acquisition</li>
+          <li>Le nombre de canaux et la fréquence d'échantillonnage</li>
+          <li>Le code existant (LabVIEW, MATLAB, Python…)</li>
+          <li>Les besoins en temps réel : affichage, détection, boucle fermée</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="cas-clients.html">Cas clients</a>
+      <a href="publier-son-code.html">Publier son code</a>
+      <a href="plugins-open-ephys.html">Plugins Open Ephys</a>
+      <a href="ateliers.html">Ateliers</a>
+      <a href="blog.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">E-mail</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

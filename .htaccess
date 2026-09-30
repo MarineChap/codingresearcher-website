@@ -1,0 +1,51 @@
+# Hébergement web Hostinger (Apache / LiteSpeed)
+Options -Indexes
+RedirectMatch 404 ^/(_outils|README\.md)
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+
+# Toujours en HTTPS et sans « www »
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://codingresearcher.com/$1 [R=301,L]
+
+# Anciennes adresses du site Zyro
+RewriteRule ^portfolio/?$ /use-cases.html [R=301,L]
+RewriteRule ^marine-guyot/?$ /marine-guyot.html [R=301,L]
+RewriteRule ^the-story-of-how-software-are-created-in-a-lab/?$ /blog/how-lab-software-is-born.html [R=301,L]
+RewriteRule ^how-to-create-a-good-documentation-for-your-lab-?/?$ /blog/lab-documentation.html [R=301,L]
+RewriteRule ^setup-a-closed-loop-experiment/?$ /blog/closed-loop-experiments.html [R=301,L]
+RewriteRule ^experimentalsoftproject/?$ /blog/behive-behavior-control.html [R=301,L]
+
+# Adresses sans « .html » : /use-cases sert use-cases.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([a-z0-9-]+)/?$ /$1.html [L]
+
+# Idem pour la version française
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/fr/$1.html -f
+RewriteRule ^fr/([a-z0-9-]+)/?$ /fr/$1.html [L]
+
+# Idem pour les articles en français
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/fr/blog/$1.html -f
+RewriteRule ^fr/blog/([a-z0-9-]+)/?$ /fr/blog/$1.html [L]
+
+# Idem pour le blog
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/blog/$1.html -f
+RewriteRule ^blog/([a-z0-9-]+)/?$ /blog/$1.html [L]
+
+# Cache des fichiers statiques
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+</IfModule>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment naît un logiciel dans un labo | CodingResearcher</title>
+  <meta name="description" content="Comment le petit outil d'un doctorant devient le logiciel du labo, et ce qui arrive quand une seule personne le maintient.">
+  <link rel="canonical" href="https://codingresearcher.com/fr/blog/comment-nait-un-logiciel-de-labo.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/how-lab-software-is-born.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/comment-nait-un-logiciel-de-labo.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/how-lab-software-is-born.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Comment naît un logiciel dans un labo">
+  <meta property="og:description" content="Comment le petit outil d'un doctorant devient le logiciel du labo, et ce qui arrive quand une seule personne le maintient.">
+  <meta property="og:url" content="https://codingresearcher.com/fr/blog/comment-nait-un-logiciel-de-labo.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Comment naît un logiciel dans un labo",
+      "description": "Comment le petit outil d'un doctorant devient le logiciel du labo, et ce qui arrive quand une seule personne le maintient.",
+      "datePublished": "2024-12-14",
+      "author": {
+        "@type": "Person",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/fr/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/fr/blog/comment-nait-un-logiciel-de-labo.html",
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://codingresearcher.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/fr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Comment naît un logiciel dans un labo",
+          "item": "https://codingresearcher.com/fr/blog/comment-nait-un-logiciel-de-labo.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="../index.html">Accueil</a>
+      <a href="../cas-clients.html">Cas clients</a>
+      <a href="../publier-son-code.html">Publier son code</a>
+      <a href="../ateliers.html">Ateliers</a>
+      <a href="../blog.html" aria-current="page">Blog</a>
+      <a href="../marine-guyot.html">À propos</a>
+      <a class="lang" href="../../blog/how-lab-software-is-born.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="../blog.html" style="color:inherit">Blog</a> · Blog · 14 décembre 2024 · 2 min de lecture</p>
+      <h1>Comment naît un logiciel dans un labo</h1>
+      <p>Article écrit après mon intervention au Research Software Engineer Day, en Belgique.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>Quand j'ai été invitée à intervenir à Belgium RSE 2024, j'avais en tête une théorie que je voulais partager et discuter avec d'autres. Elle porte sur la façon dont les logiciels naissent dans les laboratoires académiques.</p>
+    <p>Ces cinq dernières années, j'ai eu l'occasion de travailler avec plusieurs labos et d'échanger avec beaucoup d'autres. Un schéma récurrent s'est dessiné, une histoire familière sur l'origine des logiciels dans ces environnements. Souvent, tout commence par un projet annexe mené par un doctorant, un postdoc, ou parfois même par le ou la responsable du labo.</p>
+    <figure class="article-figure ">
+      <img src="../../assets/blog/story-anna-1.jpg" alt="Case de bande dessinée, en anglais. Une chercheuse, Anna, travaille à son ordinateur pendant que des collègues montrent son écran, une ampoule allumée au-dessus d'eux. Bulles : « Anna aime programmer et automatise des tâches pour gagner du temps, être plus efficace et plus précise. » puis « Ses collègues trouvent l'outil utile et demandent à s'en servir, alors Anna partage le logiciel. »" width="1400" height="782" loading="lazy">
+      <figcaption>L'histoire d'Anna, 1re partie : un outil pratique est partagé avec le labo.</figcaption>
+    </figure>
+    <p>En général, tout part d'une personne passionnée de programmation qui voit l'occasion de simplifier ou d'améliorer son propre travail. Une fois que l'outil a fait ses preuves, il ne tarde pas à se répandre dans le labo, et d'autres l'adoptent pour leurs projets.</p>
+    <p>Au début, tout le monde est content. L'outil fonctionne bien et le labo profite de son efficacité. Mais très vite, toute la responsabilité retombe sur la personne qui l'a écrit. On attend d'elle qu'elle s'occupe de tout : maintenir le logiciel, développer de nouvelles fonctionnalités, corriger les bugs, dépanner, et même aider à l'installer sur d'autres machines.</p>
+    <figure class="article-figure ">
+      <img src="../../assets/blog/story-anna-2.jpg" alt="Case de bande dessinée, en anglais. Anna, débordée, est assise à son bureau au milieu d'un tourbillon de demandes. Bulles : « Georges a besoin d'une petite modification. », « James a besoin d'une petite modification. », « Lucas a besoin d'une petite modification. Anna fait une mise à jour rapide. »" width="1312" height="729" loading="lazy">
+      <figcaption>2e partie : chaque « petite modification » retombe sur Anna.</figcaption>
+    </figure>
+    <p>Ce qui n'était qu'un projet annexe devient soudain un travail à plein temps, sans le temps ni le financement nécessaires. Pour répondre à des demandes toujours plus nombreuses, le développeur multiplie souvent les corrections rapides, au détriment des bonnes pratiques et de la maintenabilité à long terme.</p>
+    <p>À ce stade, on peut dire qu'un projet logiciel est vraiment né. Deux scénarios s'ensuivent en général.</p>
+    <p>Dans le premier, une équipe dédiée se forme pour travailler à plein temps sur le projet. C'est souvent le cas des initiatives qui réussissent et disposent d'un soutien important, comme DeepLabCut, SpikeInterface ou Open-Ephys. Ces projets bénéficient de ressources, d'une organisation et d'une pérennité à long terme.</p>
+    <p>Dans le second, la responsabilité reste entre les mains d'une seule personne, et les difficultés arrivent. Le logiciel peut se fragmenter en plusieurs versions divergentes, chacune adaptée à certains utilisateurs mais difficiles à réconcilier. Les utilisateurs aimeraient réunir ces versions en un seul outil cohérent, mais l'effort est souvent trop grand. Ou bien la personne qui le maintient s'en va, et avec elle la connaissance nécessaire pour le faire vivre : le projet est abandonné et devient inutilisable.</p>
+    <figure class="article-figure ">
+      <img src="../../assets/blog/story-anna-3.jpg" alt="Case de bande dessinée avec un schéma, en anglais. À partir de « Un logiciel est né », deux chemins : « Une équipe se forme pour le gérer et le partager, avec son propre temps et ses propres moyens. » ou « Anna reste la seule à le maintenir, sur son temps libre. », qui mène à « Le logiciel se multiplie en dix versions différentes. » et « Anna part pour un autre poste. Personne ne sait comment poursuivre son travail. » Deux chercheurs perplexes fixent un écran." width="1391" height="782" loading="lazy">
+      <figcaption>3e partie : soit une équipe prend le relais, soit le logiciel se fragmente et finit abandonné.</figcaption>
+    </figure>
+    <p>Ces derniers temps, j'interviens justement en freelance à ce stade précis : quand le logiciel s'est éclaté en versions impossibles à réconcilier, et que plus personne ne sait vraiment comment avancer. C'est un défi que j'aime relever, et je suis devenue efficace pour diagnostiquer et régler rapidement ces problèmes.</p>
+    <p>Si cette histoire vous parle et que vous êtes dans une situation semblable, n'hésitez pas à me contacter. Je peux vous aider à retrouver un logiciel qui fonctionne sans accroc, avec la simplicité et l'efficacité qui faisaient le bonheur de tous, pour que votre équipe se concentre à nouveau sur sa recherche.</p>
+    <p class="article-back"><a href="../blog.html">← Tous les articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Vous reconnaissez votre labo ?</h2>
+        <p>Parlez-moi de votre code et de ce qui coince. Le premier regard est gratuit.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Code%20de%20recherche%20-%20premier%20regard">M'écrire</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="../cas-clients.html">Cas clients</a>
+      <a href="../publier-son-code.html">Publier son code</a>
+      <a href="../plugins-open-ephys.html">Plugins Open Ephys</a>
+      <a href="../ateliers.html">Ateliers</a>
+      <a href="../blog.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">E-mail</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

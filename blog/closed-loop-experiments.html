@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setup a closed-loop experiment | CodingResearcher</title>
+  <meta name="description" content="Open Ephys, Falcon or custom software: how to choose a platform for real-time, closed-loop neuroscience experiments.">
+  <link rel="canonical" href="https://codingresearcher.com/blog/closed-loop-experiments.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/closed-loop-experiments.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/experiences-en-boucle-fermee.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/closed-loop-experiments.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:title" content="Setup a closed-loop experiment | CodingResearcher">
+  <meta property="og:description" content="Open Ephys, Falcon or custom software: how to choose a platform for real-time, closed-loop neuroscience experiments.">
+  <meta property="og:url" content="https://codingresearcher.com/blog/closed-loop-experiments.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Setup a closed-loop experiment",
+      "description": "Open Ephys, Falcon or custom software: how to choose a platform for real-time, closed-loop neuroscience experiments.",
+      "datePublished": "2023-01-09",
+      "author": {
+        "@type": "Person",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/blog/closed-loop-experiments.html",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://codingresearcher.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Setup a closed-loop experiment",
+          "item": "https://codingresearcher.com/blog/closed-loop-experiments.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../use-cases.html">Use-cases</a>
+      <a href="../publish-your-code.html">Publishing your code</a>
+      <a href="../workshops.html">Workshops</a>
+      <a href="../blog/index.html" aria-current="page">Blog</a>
+      <a href="../marine-guyot.html">About me</a>
+      <a class="lang" href="../fr/blog/experiences-en-boucle-fermee.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="index.html" style="color:inherit">Blog</a> · Use-case · 9 January 2023 · 3 min read</p>
+      <h1>Setup a closed-loop experiment</h1>
+      <p>Maximize the efficiency of your research by using closed-loop experiments to detect and respond to changes in real-time.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>Closed-loop experiments are a powerful tool for testing hypotheses in real-time by manipulating variables based on the detection of certain patterns. For example, in neuroscience research, an experiment might involve inhibiting neurons in the hippocampus when a specific brain wave (called a ripple) is detected to assess the impact on an animal's memory task performance.</p>
+    <p>There are several software platforms available for conducting closed-loop experiments, each with its own advantages and disadvantages. These platforms typically have a core component with a set of plug-ins that allow users to customize their processing chains and even add their own custom processing nodes as external plug-ins. However, maintaining software with a large number of plug-ins can be more complex and costly, as it requires porting all plug-ins when there are breaking changes to the core and managing an official versus unofficial set of plug-ins. This can also make it difficult for new users to navigate the platform, as they may be overwhelmed by the number of options available.</p>
+    <h2>Open-Ephys</h2>
+    <figure class="article-figure ">
+      <img src="../assets/blog/open-ephys-gui.jpg" alt="Screenshot of the Open Ephys graphical interface: the list of processors on the left, multichannel signals in the centre, and the signal chain at the bottom." width="1400" height="871" loading="lazy">
+      <figcaption>The Open Ephys interface.</figcaption>
+    </figure>
+    <p>Open-Ephys is a widely used software platform for conducting closed-loop experiments due to its user-friendly graphical user interface (GUI), a large community of users, and a strong team of developers in the background providing good documentation and a range of useful plug-ins. However, it has some limitations, as it is based on an audio processing framework which limits the streaming flow to be linear (not loopback) and to two types of elements: series (time x amplitudes x channels) or TTL events.</p>
+    <h2>Falcon</h2>
+    <figure class="article-figure ">
+      <img src="../assets/blog/falcon-client.jpg" alt="Screenshot of the Falcon client during a ripple detection experiment: the processing graph on the left, the signal with its detection threshold in the centre, and the event log on the right." width="1400" height="730" loading="lazy">
+      <figcaption>The Falcon client during a ripple detection experiment.</figcaption>
+    </figure>
+    <p>Falcon is another option for conducting closed-loop experiments, offering maximal flexibility by allowing for any possible graph construction. The software is also built to optimize low latency computation by having each processing node in its own threads exchanging data asynchronously through a ring buffer. However, it lacks built-in, ready-to-use GUI options and is only available for Linux systems.</p>
+    <h2>Dedicated software</h2>
+    <p>In addition to using existing software platforms, another option to consider when setting up a closed-loop experiment is to create a dedicated software for the processing pipeline. While this may require more initial work, it allows you to work with exactly what you need without the drawbacks that can come with using a more generalized platform. This can be especially useful if you have specific requirements or if you want to avoid the challenges that come with trying to fit your needs into a pre-existing framework.</p>
+    <h2>My experience</h2>
+    <p>As the main maintainer of Falcon for three years, I have extensive experience with the platform and have worked closely with researchers to enhance its capabilities. Additionally, I have used open-ephys to read and preprocess data from neuropixels probes and have developed my own plugin to stream the data into Falcon. Through this experience, I have gained a thorough understanding of the strengths and limitations of both softwares. I am well-equipped to provide guidance on how to effectively use these tools and how to combine their strengths to achieve the best results.</p>
+    <p>As a software developer with experience in both platforms, I can help you navigate these complexities and identify the best tools and techniques to use in your closed-loop experiments. Whether you need help with building custom processing chains, developing missing plugins, or simply setting up a new experiment, I can provide the support you need to start your experiment as soon as possible.</p>
+    <p class="refs"><strong>References:</strong> <a href="https://falcon-core.readthedocs.io/en/latest/">Falcon documentation</a> · <a href="https://open-ephys.github.io/gui-docs/index.html">Open-Ephys documentation</a></p>
+    <p class="article-back"><a href="index.html">← All articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Does this sound like your lab?</h2>
+        <p>Tell me about your code and what's getting in the way. The first look is free.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Research%20code%20-%20first%20look">Email me</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <div class="links">
+      <a href="../use-cases.html">Use-cases</a>
+      <a href="../publish-your-code.html">Publishing your code</a>
+      <a href="../open-ephys-plugins.html">Open Ephys plugins</a>
+      <a href="../workshops.html">Workshops</a>
+      <a href="../blog/index.html">Blog</a>
+      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
+      <a href="https://github.com/MarineChap">GitHub</a>
+      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
+      <a href="mailto:marine@codingresearcher.com">Email</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
