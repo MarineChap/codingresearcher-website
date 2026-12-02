@@ -1,1 +1,6 @@
 _outils*
+
+# Application TMC : identifiants et images envoyées restent sur le serveur
+tmc-29ae5f7f/config.php
+tmc-29ae5f7f/assets/images/*
+!tmc-29ae5f7f/assets/images/.gitkeep
