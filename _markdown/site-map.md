@@ -22,6 +22,8 @@ All the pages of the CodingResearcher website.
 ## Blog
 
 - [All articles](https://codingresearcher.com/blog/index.html)
+- [AI-generated research code: from prototype to solid](https://codingresearcher.com/blog/ai-generated-research-code.html)
+- [Taking over lab code when its author has left](https://codingresearcher.com/blog/taking-over-lab-code.html)
 - [Accessibility belongs at the start of a project](https://codingresearcher.com/blog/accessibility-from-the-start.html)
 - [The story of how software is created in a lab](https://codingresearcher.com/blog/how-lab-software-is-born.html)
 - [How to create a good documentation for your lab?](https://codingresearcher.com/blog/lab-documentation.html)

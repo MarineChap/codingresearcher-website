@@ -22,6 +22,8 @@ Toutes les pages du site CodingResearcher.
 ## Blog
 
 - [Tous les articles](https://codingresearcher.com/fr/blog.html)
+- [Code de recherche écrit avec l'IA : du prototype au solide](https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html)
+- [Reprendre un code de labo quand son auteur est parti](https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html)
 - [L'accessibilité, ça se pense dès le début d'un projet](https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html)
 - [Comment naît un logiciel dans un labo](https://codingresearcher.com/fr/blog/comment-nait-un-logiciel-de-labo.html)
 - [Comment créer une bonne documentation pour votre labo ?](https://codingresearcher.com/fr/blog/documentation-de-labo.html)

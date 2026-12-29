@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taking over lab code when its author has left | CodingResearcher</title>
+  <meta name="description" content="The PhD student or engineer who wrote the lab's code has left. How to take it over step by step, without breaking ongoing experiments.">
+  <link rel="canonical" href="https://codingresearcher.com/blog/taking-over-lab-code.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/taking-over-lab-code.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/taking-over-lab-code.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:title" content="Taking over lab code when its author has left | CodingResearcher">
+  <meta property="og:description" content="The PhD student or engineer who wrote the lab's code has left. How to take it over step by step, without breaking ongoing experiments.">
+  <meta property="og:url" content="https://codingresearcher.com/blog/taking-over-lab-code.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Taking over lab code when its author has left",
+      "description": "The PhD student or engineer who wrote the lab's code has left. How to take it over step by step, without breaking ongoing experiments.",
+      "datePublished": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "@id": "https://codingresearcher.com/#marine-guyot",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/blog/taking-over-lab-code.html",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://codingresearcher.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Taking over lab code when its author has left",
+          "item": "https://codingresearcher.com/blog/taking-over-lab-code.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../use-cases.html">Use-cases</a></li>
+        <li><a href="../publish-your-code.html">Publishing your code</a></li>
+        <li><a href="../workshops.html">Workshops</a></li>
+        <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">About me</a></li>
+        <li><a class="lang" href="../fr/blog/reprendre-un-code-de-labo.html" hreflang="fr" lang="fr">FR<span class="sr-only"> – Version française</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="index.html" style="color:inherit">Blog</a> · Research code · 29 December 2026 · 4 min read</p>
+      <h1>Taking over lab code when its author has left</h1>
+      <p>The software still runs, but the person who wrote it is gone, and nobody dares to touch it.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>In <a href="how-lab-software-is-born.html">the story of Anna</a>, I described how a handy little tool becomes the lab's software. The story often ends the same way: Anna leaves for another job, and nobody knows how to continue her work.</p>
+    <p>I have worked on this situation. In one lab, the software that displayed the visual stimuli had been written by an engineer who had since left, then updated in a hurry for years. There were two versions that had long gone separate ways, and the experiments of about ten students depended on them. That project is described in my <a href="../use-cases.html">use-cases</a>.</p>
+    <p>Here is the order I would follow.</p>
+    <h2>First, don't rewrite everything</h2>
+    <p>It's tempting. The code is hard to read, and starting again looks faster. But old code contains decisions that nobody wrote down: a delay added for one particular device, a correction for a faulty sensor. If you start from scratch, you will discover them again one by one, during experiments.</p>
+    <h2>Understand before you change anything</h2>
+    <h3>Gather all the copies</h3>
+    <p>Look on the server, the laptops, the acquisition computer, the USB sticks. Save each copy as it is, then put them in Git. Only then can you compare them.</p>
+    <h3>Protect the computer where it still works</h3>
+    <p>Don't update it yet. Note the operating system, the versions of the language and libraries, and the drivers. This is sometimes the only place where that information exists.</p>
+    <h3>Ask the users</h3>
+    <p>What do they really use? What do they avoid? Which workarounds do they pass on to each other? You may find that part of the software is no longer used by anyone.</p>
+    <h3>Write to the author, if you can</h3>
+    <p>Prepare a few precise questions rather than “how does it work?”. For example: which version produced the figures in the paper? What should we absolutely not change? What did you mean to fix?</p>
+    <h2>Find a result you already know</h2>
+    <p>Before changing anything, take old data and try to get a known result again, such as a published figure. If you succeed, you have your reference: after each change, you check that the result is still the same.</p>
+    <p>If you don't succeed, it's better to know now. The version, the parameters or the data are not the right ones, and that is the first problem to solve.</p>
+    <h2>Repair in small steps</h2>
+    <p>One change at a time, checked against the reference, then given to the users. Start with what blocks people, not with what is ugly.</p>
+    <p>In the lab I mentioned, this meant bringing the two versions back into one while the students went on with their experiments. Their protocols kept working all the way through, and a latency bug was fixed along the way.</p>
+    <h2>When should you rewrite?</h2>
+    <p>Sometimes it is the right choice:</p>
+    <ul>
+      <li>the hardware or the language is no longer supported;</li>
+      <li>nobody can get a known result again, even with the original data;</li>
+      <li>the lab only needs a small part of what the software does.</li>
+    </ul>
+    <p>Even then, keep the old version running until the new one gives the same results.</p>
+    <h2>If the person hasn't left yet</h2>
+    <p>This is the best time to act. Before the last week, ask for four things:</p>
+    <ul>
+      <li>one version, in a repository that belongs to the lab and not to a personal account;</li>
+      <li>an installation done by someone else, with the author watching without touching the keyboard;</li>
+      <li>the list of which script produced which figure, and from which data;</li>
+      <li>one page on the choices that look strange, and why they were made.</li>
+    </ul>
+    <p>For what comes next, I wrote an article on <a href="lab-documentation.html">documentation that a lab can keep up to date</a>.</p>
+    <p>And name someone to look after the code. Not to do everything, but so that there is always one person who knows which version is the right one.</p>
+    <p class="article-back"><a href="index.html">← All articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Does this sound like your lab?</h2>
+        <p>Tell me about your code and what's getting in the way. The first look is free.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Research%20code%20-%20first%20look">Email me</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <ul class="links">
+      <li><a href="../use-cases.html">Use-cases</a></li>
+      <li><a href="../publish-your-code.html">Publishing your code</a></li>
+      <li><a href="../open-ephys-plugins.html">Open Ephys plugins</a></li>
+      <li><a href="../workshops.html">Workshops</a></li>
+      <li><a href="../accessibility-audit.html">Accessibility audit</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../site-map.html">Site map</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">Email</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

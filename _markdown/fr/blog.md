@@ -9,6 +9,16 @@ lang: "fr"
 
 Ce que j'ai appris en construisant et en réparant des logiciels de recherche, un labo après l'autre.
 
+- Code de recherche · 29 décembre 2026 · 4 min
+
+  ## [Code de recherche écrit avec l'IA : du prototype au solide](https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html)
+
+  L'IA fait de bons prototypes. Ce que je trouve dans le code de labo généré par IA, et cinq étapes pour le rendre solide avant de publier.
+- Code de recherche · 29 décembre 2026 · 4 min
+
+  ## [Reprendre un code de labo quand son auteur est parti](https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html)
+
+  Le doctorant ou l'ingénieur qui a écrit le code du labo est parti. Comment le reprendre pas à pas, sans casser les expériences en cours.
 - Accessibilité · 29 décembre 2026 · 4 min
 
   ## [L'accessibilité, ça se pense dès le début d'un projet](https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html)

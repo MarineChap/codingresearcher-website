@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-generated research code: from prototype to solid</title>
+  <meta name="description" content="AI is good at research prototypes. What I find in AI-generated lab code, and five steps to make it solid before you publish.">
+  <link rel="canonical" href="https://codingresearcher.com/blog/ai-generated-research-code.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/ai-generated-research-code.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/ai-generated-research-code.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:title" content="AI-generated research code: from prototype to solid">
+  <meta property="og:description" content="AI is good at research prototypes. What I find in AI-generated lab code, and five steps to make it solid before you publish.">
+  <meta property="og:url" content="https://codingresearcher.com/blog/ai-generated-research-code.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "AI-generated research code: from prototype to solid",
+      "description": "AI is good at research prototypes. What I find in AI-generated lab code, and five steps to make it solid before you publish.",
+      "datePublished": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "@id": "https://codingresearcher.com/#marine-guyot",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/blog/ai-generated-research-code.html",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://codingresearcher.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI-generated research code: from prototype to solid",
+          "item": "https://codingresearcher.com/blog/ai-generated-research-code.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../use-cases.html">Use-cases</a></li>
+        <li><a href="../publish-your-code.html">Publishing your code</a></li>
+        <li><a href="../workshops.html">Workshops</a></li>
+        <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">About me</a></li>
+        <li><a class="lang" href="../fr/blog/code-de-recherche-ecrit-avec-l-ia.html" hreflang="fr" lang="fr">FR<span class="sr-only"> – Version française</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="index.html" style="color:inherit">Blog</a> · Research code · 29 December 2026 · 4 min read</p>
+      <h1>AI-generated research code: from prototype to solid</h1>
+      <p>AI makes good prototypes. When it's time to publish, you need something you can rely on.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>I use AI in my own work, so I'm not going to tell you to do without it. To explore a dataset, plot a figure or find your way around a library you don't know, it saves a lot of time.</p>
+    <p>But a script that produced a figure once is not yet code you can build on. It's a prototype. That's fine, as long as everyone knows it.</p>
+    <h2>What I find in this code</h2>
+    <p>I have taken over AI-generated code for clients. Three things keep coming back:</p>
+    <ul>
+      <li><strong>Duplicated code.</strong> The same calculation exists in several places. You fix one copy, and the others stay wrong.</li>
+      <li><strong>Abandoned attempts, only half removed.</strong> An idea didn't work, you asked for another one, and pieces of the first are still there. Nobody knows which ones matter.</li>
+      <li><strong>Code that doesn't do what you think.</strong> The function is called “remove outliers”, for example, but the threshold isn't the one you had in mind.</li>
+    </ul>
+    <p>None of this stops the script from running. That's what makes it hard to see.</p>
+    <h2>“It runs” doesn't mean “it's right”</h2>
+    <p>A <a href="https://arxiv.org/abs/2609.22049">2026 study</a> looked at 527 accounts from researchers who code with AI, most of them at US universities. More than half said they ran the code to check it. Automated tests appear in 3% of the accounts, and review by another person in 2%.</p>
+    <p>The same study found that the less experienced programmers trusted the AI more than themselves. Yet they are the ones for whom a mistake is hardest to spot.</p>
+    <p><a href="https://arxiv.org/abs/2502.17348">Another study</a> points to a risk that is specific to science: the AI can suggest a change that pushes a parameter outside its reasonable range, without the researcher noticing. The paper then describes one analysis, and the code does another.</p>
+    <h2>Five steps from prototype to solid</h2>
+    <h3>1. Keep one version</h3>
+    <p>Choose the version that produced your results and put it in Git. From then on, you can delete things without fear: the old versions are still in the history.</p>
+    <h3>2. Remove before you add</h3>
+    <p>Delete the abandoned attempts. Keep one function per calculation, and use it everywhere. Code is much easier to check when there is less of it.</p>
+    <h3>3. Put the parameters in one place</h3>
+    <p>Thresholds, filters, time windows, excluded subjects: gather them in a single file, then compare them one by one with your methods section. It isn't exciting, but this is where the paper and the code drift apart.</p>
+    <h3>4. Test it on a case where you know the answer</h3>
+    <p>Build a small dataset by hand, with a result you can work out yourself. Run the code on it, and keep this check as an automated test. The AI can write the test, but the expected result has to come from you.</p>
+    <h3>5. Have someone else run it</h3>
+    <p>Give the repository to a colleague, on another computer, with only the README to help. Then try to explain each function to them. The one you can't explain is the one to look at first.</p>
+    <h2>What about confidentiality?</h2>
+    <p>With an online assistant, what you paste leaves your computer. Before sending it unpublished data, information about participants or a partner's code, check what your institution and your agreements allow.</p>
+    <p>For my part, I use an online AI only if the client agrees and if it really helps the project. The rest of the time, I use a local model, which runs on my own machine.</p>
+    <h2>Do you have to do this every time?</h2>
+    <p>No. A quick plot to see whether an idea holds can stay a prototype, and be thrown away. The work is worth it when:</p>
+    <ul>
+      <li>the results are going into a paper;</li>
+      <li>other people in the lab start using the code;</li>
+      <li>the next experiment depends on it.</li>
+    </ul>
+    <p>If you are at the first of these, my <a href="../publish-your-code.html">10-point checklist for publishing research code</a> takes over from here. And if your PhD students all have this question, it is also the subject of one of my <a href="../workshops.html">workshops</a>.</p>
+    <p class="article-back"><a href="index.html">← All articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Is your prototype about to become a paper?</h2>
+        <p>Tell me about your code and what worries you. The first look is free.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=AI%20prototype%20-%20first%20look">Email me</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <ul class="links">
+      <li><a href="../use-cases.html">Use-cases</a></li>
+      <li><a href="../publish-your-code.html">Publishing your code</a></li>
+      <li><a href="../open-ephys-plugins.html">Open Ephys plugins</a></li>
+      <li><a href="../workshops.html">Workshops</a></li>
+      <li><a href="../accessibility-audit.html">Accessibility audit</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../site-map.html">Site map</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">Email</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

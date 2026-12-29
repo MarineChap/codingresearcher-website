@@ -23,6 +23,8 @@ Ce que demandent les revues, et comment passer d'un dossier de scripts à un dé
 
 Utiliser les assistants d'IA pour le code de recherche sans perdre le contrôle : quoi vérifier, où se cachent les erreurs silencieuses, et comment transformer un résultat rapide en un code que vous pouvez défendre.
 
+[Lire l'article](https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html)
+
 ### Bonnes pratiques de conception pour le code de recherche
 
 Quelques design patterns qui gardent sous contrôle un code de labo qui grandit, avec de vrais exemples de laboratoires. D'après mes interventions à Nordic-RSE et à EuroPython, et trois ans d'enseignement de l'Arduino en master.

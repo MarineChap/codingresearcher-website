@@ -95,7 +95,7 @@ Le fichier `.htaccess` gère : HTTPS et domaine sans « www », redirection des 
 - Adresse canonique sur chaque page, balises Open Graph et Twitter pour les partages LinkedIn et Bluesky.
 - Données structurées (JSON-LD) : `ProfessionalService` sur l'accueil, `Person` sur À propos, `Article` sur Publishing your code, `Service` sur Workshops et Open Ephys, fil d'Ariane sur les sous-pages.
 - Maillage interne : liens entre les cas clients, la page Open Ephys et la page Publishing ; liens vers toutes les pages dans le pied de page.
-- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (28 pages) et `robots.txt`.
+- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (32 pages) et `robots.txt`.
 
 **Pages pensées pour être trouvées**
 - `publish-your-code.html` répond à ce que cherche un chercheur au moment de publier (politiques PLOS et Nature, liste de vérification, déclaration « Code availability »).

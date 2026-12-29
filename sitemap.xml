@@ -30,28 +30,28 @@
   </url>
   <url>
     <loc>https://codingresearcher.com/publish-your-code.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/publish-your-code.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/publier-son-code.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/publish-your-code.html"/>
   </url>
   <url>
     <loc>https://codingresearcher.com/fr/publier-son-code.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/publish-your-code.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/publier-son-code.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/publish-your-code.html"/>
   </url>
   <url>
     <loc>https://codingresearcher.com/workshops.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/workshops.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/ateliers.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/workshops.html"/>
   </url>
   <url>
     <loc>https://codingresearcher.com/fr/ateliers.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/workshops.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/ateliers.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/workshops.html"/>
@@ -165,5 +165,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/accessibility-from-the-start.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/accessibility-from-the-start.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/blog/ai-generated-research-code.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/ai-generated-research-code.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/ai-generated-research-code.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/ai-generated-research-code.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/ai-generated-research-code.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/blog/taking-over-lab-code.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/taking-over-lab-code.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/taking-over-lab-code.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/taking-over-lab-code.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/taking-over-lab-code.html"/>
   </url>
 </urlset>

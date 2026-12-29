@@ -50,7 +50,7 @@ The code used to process the data and produce all figures is available at [repos
 
 Courte, précise, et adossée à un dépôt qui fonctionne vraiment. C'est cette dernière partie qui demande le plus de travail.
 
-Vous avez écrit une bonne partie de votre code avec un assistant d'IA ? C'est courant, et ce n'est pas un problème. C'est aussi là que se cachent les fonctions dupliquées, les tentatives à moitié supprimées et les paramètres modifiés en silence. Les points 2, 7 et 8 de la check-list comptent encore plus.
+Vous avez écrit une bonne partie de votre code avec un assistant d'IA ? C'est courant, et ce n'est pas un problème. C'est aussi là que se cachent les fonctions dupliquées, les tentatives à moitié supprimées et les paramètres modifiés en silence. Les points 2, 7 et 8 de la check-list comptent encore plus. J'explique sur le blog comment passer [d'un prototype fait avec l'IA à un code solide](https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html).
 
 Comment je peux aider
 

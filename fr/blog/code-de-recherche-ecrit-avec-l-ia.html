@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code de recherche écrit avec l'IA : du prototype au solide</title>
+  <meta name="description" content="L'IA fait de bons prototypes. Ce que je trouve dans le code de labo généré par IA, et cinq étapes pour le rendre solide avant de publier.">
+  <link rel="canonical" href="https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/ai-generated-research-code.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/ai-generated-research-code.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Code de recherche écrit avec l'IA : du prototype au solide">
+  <meta property="og:description" content="L'IA fait de bons prototypes. Ce que je trouve dans le code de labo généré par IA, et cinq étapes pour le rendre solide avant de publier.">
+  <meta property="og:url" content="https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261229b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Code de recherche écrit avec l'IA : du prototype au solide",
+      "description": "L'IA fait de bons prototypes. Ce que je trouve dans le code de labo généré par IA, et cinq étapes pour le rendre solide avant de publier.",
+      "datePublished": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "@id": "https://codingresearcher.com/#marine-guyot",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/fr/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html",
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://codingresearcher.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/fr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Code de recherche écrit avec l'IA : du prototype au solide",
+          "item": "https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../cas-clients.html">Cas clients</a></li>
+        <li><a href="../publier-son-code.html">Publier son code</a></li>
+        <li><a href="../ateliers.html">Ateliers</a></li>
+        <li><a href="../blog.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../../blog/ai-generated-research-code.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="../blog.html" style="color:inherit">Blog</a> · Code de recherche · 29 décembre 2026 · 4 min de lecture</p>
+      <h1>Code de recherche écrit avec l'IA : du prototype au solide</h1>
+      <p>L'IA fait de bons prototypes. Au moment de publier, il vous faut du solide.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>J'utilise l'IA dans mon travail, je ne vais donc pas vous dire de vous en passer. Pour explorer des données, tracer une figure ou se repérer dans une bibliothèque qu'on ne connaît pas, elle fait gagner beaucoup de temps.</p>
+    <p>Mais un script qui a produit une figure une fois n'est pas encore un code sur lequel s'appuyer. C'est un prototype. Ce n'est pas un problème, tant que tout le monde le sait.</p>
+    <h2>Ce que je trouve dans ces codes</h2>
+    <p>J'ai déjà repris du code généré par IA chez des clients. Trois choses reviennent :</p>
+    <ul>
+      <li><strong>Du code en double.</strong> Le même calcul existe à plusieurs endroits. On corrige une copie, et les autres restent fausses.</li>
+      <li><strong>Des tentatives abandonnées, à moitié supprimées.</strong> Une idée n'a pas marché, on en a demandé une autre, et des morceaux de la première sont restés. Plus personne ne sait lesquels comptent.</li>
+      <li><strong>Du code qui ne fait pas ce qu'on croit.</strong> La fonction s'appelle par exemple « retirer les valeurs aberrantes », mais le seuil n'est pas celui que vous aviez en tête.</li>
+    </ul>
+    <p>Rien de tout cela n'empêche le script de tourner. C'est pour ça qu'on ne le voit pas.</p>
+    <h2>« Ça tourne » ne veut pas dire « c'est juste »</h2>
+    <p>Une <a href="https://arxiv.org/abs/2609.22049" hreflang="en">étude de 2026</a> a examiné 527 récits de chercheurs qui codent avec l'IA, pour la plupart dans des universités américaines. Plus de la moitié disent lancer le code pour le vérifier. Les tests automatisés apparaissent dans 3 % des récits, et la relecture par une autre personne dans 2 %.</p>
+    <p>La même étude montre que les moins expérimentés en programmation font plus confiance à l'IA qu'à eux-mêmes. Ce sont pourtant ceux pour qui une erreur est la plus difficile à repérer.</p>
+    <p>Une <a href="https://arxiv.org/abs/2502.17348" hreflang="en">autre étude</a> signale un risque propre à la recherche : l'IA peut proposer une modification qui fait sortir un paramètre des valeurs raisonnables, sans que le chercheur s'en aperçoive. L'article décrit alors une analyse, et le code en fait une autre.</p>
+    <h2>Cinq étapes pour passer du prototype au solide</h2>
+    <h3>1. Garder une seule version</h3>
+    <p>Choisissez la version qui a produit vos résultats et mettez-la dans Git. Vous pouvez ensuite supprimer sans crainte : les anciennes versions restent dans l'historique.</p>
+    <h3>2. Enlever avant d'ajouter</h3>
+    <p>Supprimez les tentatives abandonnées. Gardez une seule fonction par calcul, et utilisez-la partout. Un code est bien plus facile à vérifier quand il est court.</p>
+    <h3>3. Réunir les paramètres au même endroit</h3>
+    <p>Seuils, filtres, fenêtres de temps, sujets exclus : rassemblez-les dans un seul fichier, puis comparez-les un par un à la partie Méthodes de votre article. Ce n'est pas passionnant, mais c'est là que l'article et le code s'éloignent l'un de l'autre.</p>
+    <h3>4. Tester sur un cas dont on connaît la réponse</h3>
+    <p>Fabriquez à la main un petit jeu de données, avec un résultat que vous savez calculer vous-même. Lancez le code dessus, et gardez cette vérification comme test automatisé. L'IA peut écrire le test, mais le résultat attendu doit venir de vous.</p>
+    <h3>5. Le faire lancer par quelqu'un d'autre</h3>
+    <p>Donnez le dépôt à un ou une collègue, sur un autre ordinateur, avec le README pour seule aide. Essayez ensuite de lui expliquer chaque fonction. Celle que vous n'arrivez pas à expliquer est la première à regarder.</p>
+    <h2>Et la confidentialité ?</h2>
+    <p>Avec un assistant en ligne, ce que vous collez quitte votre ordinateur. Avant de lui envoyer des données non publiées, des informations sur des participants ou le code d'un partenaire, vérifiez ce que permettent votre établissement et vos accords.</p>
+    <p>De mon côté, je n'utilise une IA en ligne que si le client est d'accord et si c'est vraiment utile au projet. Le reste du temps, je travaille avec un modèle local, qui tourne sur ma propre machine.</p>
+    <h2>Faut-il le faire à chaque fois ?</h2>
+    <p>Non. Un graphique rapide, pour voir si une idée tient, peut rester un prototype et finir à la poubelle. Ce travail vaut la peine quand :</p>
+    <ul>
+      <li>les résultats vont dans un article ;</li>
+      <li>d'autres personnes du labo commencent à utiliser le code ;</li>
+      <li>la prochaine expérience en dépend.</li>
+    </ul>
+    <p>Si vous en êtes au premier cas, ma <a href="../publier-son-code.html">check-list en 10 points pour publier son code</a> prend la suite. Et si tous vos doctorants se posent la question, c'est aussi le sujet d'un de mes <a href="../ateliers.html">ateliers</a>.</p>
+    <p class="article-back"><a href="../blog.html">← Tous les articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Votre prototype va devenir un article ?</h2>
+        <p>Parlez-moi de votre code et de ce qui vous inquiète. Le premier regard est gratuit.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Prototype%20IA%20-%20premier%20regard">M'écrire</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <ul class="links">
+      <li><a href="../cas-clients.html">Cas clients</a></li>
+      <li><a href="../publier-son-code.html">Publier son code</a></li>
+      <li><a href="../plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="../ateliers.html">Ateliers</a></li>
+      <li><a href="../audit-accessibilite.html">Audit d'accessibilité</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

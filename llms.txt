@@ -28,6 +28,8 @@
 - [Setup a closed-loop experiment](https://codingresearcher.com/blog/closed-loop-experiments.html): Open Ephys, Falcon or custom software: how to choose a platform for real-time, closed-loop neuroscience experiments.
 - [Task-based behavior control experiment](https://codingresearcher.com/blog/behive-behavior-control.html): BeHive, the maze automation software built for the Kloosterman lab: a plugin system, a state-transition task model and three researchers running experiments in parallel.
 - [Accessibility belongs at the start of a project](https://codingresearcher.com/blog/accessibility-from-the-start.html): How I ended up exploring web accessibility, and why it is now one of the first questions I ask when a project starts.
+- [AI-generated research code: from prototype to solid](https://codingresearcher.com/blog/ai-generated-research-code.html): AI is good at research prototypes. What I find in AI-generated lab code, and five steps to make it solid before you publish.
+- [Taking over lab code when its author has left](https://codingresearcher.com/blog/taking-over-lab-code.html): The PhD student or engineer who wrote the lab's code has left. How to take it over step by step, without breaking ongoing experiments.
 
 ## Pages en français
 
@@ -48,3 +50,5 @@
 - [Comment créer une bonne documentation pour votre labo ?](https://codingresearcher.com/fr/blog/documentation-de-labo.html): Qui lit la documentation de votre labo, comment l'organiser (how-to, tutoriels, API) et comment la tenir à jour automatiquement.
 - [Mettre en place une expérience en boucle fermée](https://codingresearcher.com/fr/blog/experiences-en-boucle-fermee.html): Open Ephys, Falcon ou logiciel sur mesure : choisir une plateforme pour des expériences de neurosciences en boucle fermée.
 - [L'accessibilité, ça se pense dès le début d'un projet](https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html): Comment je me suis retrouvée à explorer l'accessibilité, et pourquoi elle fait maintenant partie de mes premières questions quand un projet commence.
+- [Code de recherche écrit avec l'IA : du prototype au solide](https://codingresearcher.com/fr/blog/code-de-recherche-ecrit-avec-l-ia.html): L'IA fait de bons prototypes. Ce que je trouve dans le code de labo généré par IA, et cinq étapes pour le rendre solide avant de publier.
+- [Reprendre un code de labo quand son auteur est parti](https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html): Le doctorant ou l'ingénieur qui a écrit le code du labo est parti. Comment le reprendre pas à pas, sans casser les expériences en cours.

@@ -9,6 +9,16 @@ lang: "en"
 
 What I've learned building and repairing research software, one lab at a time.
 
+- Research code · 29 December 2026 · 4 min read
+
+  ## [AI-generated research code: from prototype to solid](https://codingresearcher.com/blog/ai-generated-research-code.html)
+
+  AI is good at research prototypes. What I find in AI-generated lab code, and five steps to make it solid before you publish.
+- Research code · 29 December 2026 · 4 min read
+
+  ## [Taking over lab code when its author has left](https://codingresearcher.com/blog/taking-over-lab-code.html)
+
+  The PhD student or engineer who wrote the lab's code has left. How to take it over step by step, without breaking ongoing experiments.
 - Accessibility · 29 December 2026 · 4 min read
 
   ## [Accessibility belongs at the start of a project](https://codingresearcher.com/blog/accessibility-from-the-start.html)

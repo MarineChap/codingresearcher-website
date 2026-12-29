@@ -50,7 +50,7 @@ The code used to process the data and produce all figures is available at [repos
 
 Short, precise, and backed by a repository that actually works. That last part is where most of the work is.
 
-Wrote much of your code with an AI assistant? That's fine, and common. It's also where duplicated functions, half-removed attempts and silently changed parameters tend to hide. Points 2, 7 and 8 of the checklist matter even more.
+Wrote much of your code with an AI assistant? That's fine, and common. It's also where duplicated functions, half-removed attempts and silently changed parameters tend to hide. Points 2, 7 and 8 of the checklist matter even more. I explain how to go [from an AI prototype to solid code](https://codingresearcher.com/blog/ai-generated-research-code.html) on the blog.
 
 How I can help
 

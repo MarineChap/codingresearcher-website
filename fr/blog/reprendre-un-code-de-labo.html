@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reprendre un code de labo quand son auteur est parti</title>
+  <meta name="description" content="Le doctorant ou l'ingénieur qui a écrit le code du labo est parti. Comment le reprendre pas à pas, sans casser les expériences en cours.">
+  <link rel="canonical" href="https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/taking-over-lab-code.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/taking-over-lab-code.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Reprendre un code de labo quand son auteur est parti">
+  <meta property="og:description" content="Le doctorant ou l'ingénieur qui a écrit le code du labo est parti. Comment le reprendre pas à pas, sans casser les expériences en cours.">
+  <meta property="og:url" content="https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261229b">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Reprendre un code de labo quand son auteur est parti",
+      "description": "Le doctorant ou l'ingénieur qui a écrit le code du labo est parti. Comment le reprendre pas à pas, sans casser les expériences en cours.",
+      "datePublished": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "@id": "https://codingresearcher.com/#marine-guyot",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/fr/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html",
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://codingresearcher.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/fr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Reprendre un code de labo quand son auteur est parti",
+          "item": "https://codingresearcher.com/fr/blog/reprendre-un-code-de-labo.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../cas-clients.html">Cas clients</a></li>
+        <li><a href="../publier-son-code.html">Publier son code</a></li>
+        <li><a href="../ateliers.html">Ateliers</a></li>
+        <li><a href="../blog.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../../blog/taking-over-lab-code.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="../blog.html" style="color:inherit">Blog</a> · Code de recherche · 29 décembre 2026 · 4 min de lecture</p>
+      <h1>Reprendre un code de labo quand son auteur est parti</h1>
+      <p>Le logiciel tourne encore, mais la personne qui l'a écrit n'est plus là, et personne n'ose y toucher.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>Dans <a href="comment-nait-un-logiciel-de-labo.html">l'histoire d'Anna</a>, je racontais comment un petit outil pratique devient le logiciel du labo. L'histoire finit souvent de la même façon : Anna part pour un autre poste, et personne ne sait comment poursuivre son travail.</p>
+    <p>J'ai travaillé sur cette situation. Dans un labo, le logiciel qui affichait les stimulus visuels avait été écrit par un ingénieur parti depuis, puis mis à jour dans l'urgence pendant des années. Il en existait deux versions, séparées depuis longtemps, et les expériences d'une dizaine d'étudiants en dépendaient. Ce projet est décrit dans mes <a href="../cas-clients.html">cas clients</a>.</p>
+    <p>Voici l'ordre que je suivrais.</p>
+    <h2>D'abord, ne pas tout réécrire</h2>
+    <p>C'est tentant. Le code est difficile à lire, et repartir de zéro semble plus rapide. Mais un vieux code contient des décisions que personne n'a notées : un délai ajouté pour un appareil précis, une correction pour un capteur défectueux. En repartant de zéro, on les redécouvre une par une, en pleine expérience.</p>
+    <h2>Comprendre avant de modifier</h2>
+    <h3>Rassembler toutes les copies</h3>
+    <p>Cherchez sur le serveur, les portables, l'ordinateur d'acquisition, les clés USB. Sauvegardez chaque copie telle quelle, puis mettez-les dans Git. C'est seulement là que vous pourrez les comparer.</p>
+    <h3>Protéger l'ordinateur où ça marche encore</h3>
+    <p>Ne le mettez pas à jour tout de suite. Notez le système, les versions du langage et des bibliothèques, et les pilotes. C'est parfois le seul endroit où cette information existe.</p>
+    <h3>Interroger les utilisateurs</h3>
+    <p>Que font-ils vraiment avec ? Qu'évitent-ils ? Quelles astuces se transmettent-ils ? Vous découvrirez peut-être qu'une partie du logiciel ne sert plus à personne.</p>
+    <h3>Écrire à l'auteur, si c'est possible</h3>
+    <p>Préparez quelques questions précises plutôt que « comment ça marche ? ». Par exemple : quelle version a produit les figures de l'article ? Qu'est-ce qu'il ne faut surtout pas modifier ? Qu'est-ce qui restait à corriger ?</p>
+    <h2>Retrouver un résultat connu</h2>
+    <p>Avant de changer quoi que ce soit, prenez d'anciennes données et essayez de retrouver un résultat connu, comme une figure publiée. Si vous y arrivez, vous avez votre référence : après chaque modification, vous vérifiez que le résultat est toujours le même.</p>
+    <p>Si vous n'y arrivez pas, mieux vaut le savoir maintenant. La version, les paramètres ou les données ne sont pas les bons, et c'est le premier problème à régler.</p>
+    <h2>Réparer par petits pas</h2>
+    <p>Une modification à la fois, vérifiée avec la référence, puis donnée aux utilisateurs. Commencez par ce qui bloque les gens, pas par ce qui est laid.</p>
+    <p>Dans le labo dont je parlais, il fallait réunir les deux versions en une seule pendant que les étudiants continuaient leurs expériences. Leurs protocoles ont fonctionné tout du long, et un bug de latence a été corrigé au passage.</p>
+    <h2>Quand faut-il réécrire ?</h2>
+    <p>C'est parfois le bon choix :</p>
+    <ul>
+      <li>le matériel ou le langage n'est plus pris en charge ;</li>
+      <li>personne n'arrive à retrouver un résultat connu, même avec les données d'origine ;</li>
+      <li>le labo n'a besoin que d'une petite partie de ce que fait le logiciel.</li>
+    </ul>
+    <p>Même dans ce cas, gardez l'ancienne version en marche jusqu'à ce que la nouvelle donne les mêmes résultats.</p>
+    <h2>Si la personne n'est pas encore partie</h2>
+    <p>C'est le meilleur moment pour agir. Avant la dernière semaine, demandez quatre choses :</p>
+    <ul>
+      <li>une seule version, dans un dépôt qui appartient au labo et non à un compte personnel ;</li>
+      <li>une installation faite par quelqu'un d'autre, pendant que l'auteur regarde sans toucher au clavier ;</li>
+      <li>la liste des scripts, avec la figure que chacun a produite et les données utilisées ;</li>
+      <li>une page sur les choix qui paraissent étranges, et leurs raisons.</li>
+    </ul>
+    <p>Pour la suite, j'ai écrit un article sur <a href="documentation-de-labo.html">la documentation qu'un labo peut tenir à jour</a>.</p>
+    <p>Et désignez une personne responsable du code. Pas pour tout faire, mais pour qu'il y ait toujours quelqu'un qui sache quelle version est la bonne.</p>
+    <p class="article-back"><a href="../blog.html">← Tous les articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Vous reconnaissez votre labo ?</h2>
+        <p>Parlez-moi de votre code et de ce qui coince. Le premier regard est gratuit.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Code%20de%20recherche%20-%20premier%20regard">M'écrire</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <ul class="links">
+      <li><a href="../cas-clients.html">Cas clients</a></li>
+      <li><a href="../publier-son-code.html">Publier son code</a></li>
+      <li><a href="../plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="../ateliers.html">Ateliers</a></li>
+      <li><a href="../audit-accessibilite.html">Audit d'accessibilité</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

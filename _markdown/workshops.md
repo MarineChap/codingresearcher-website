@@ -23,6 +23,8 @@ What journals ask for, and how to get from a folder of scripts to a repository a
 
 Using AI assistants for research code without losing control: what to check, where the silent errors hide, and how to turn a quick result into code you can defend.
 
+[Read the article](https://codingresearcher.com/blog/ai-generated-research-code.html)
+
 ### Design patterns for research code
 
 A few patterns that keep a growing lab codebase manageable, with real examples from research labs. Based on my talks at Nordic-RSE and EuroPython, and three years of teaching Arduino to master's students.
