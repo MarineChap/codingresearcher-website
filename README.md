@@ -27,7 +27,7 @@ Site statique (HTML + CSS, sans outil de build), créé le 2026-09-30 à partir 
 | `marine-guyot.html` | À propos : parcours, open source, publication, usage de l'IA |
 | `open-ephys-plugins.html` | Page de référencement : développement de plugins Open Ephys (niche où tu as de vraies références) |
 | `blog/`, `fr/blog/` | Blog : les 4 articles de l'ancien site (textes d'origine en anglais, traduction française) et leurs index (`blog/index.html`, `fr/blog.html`) |
-| `_outils/construire_blog.py` | Génère les pages du blog. Pour ajouter un article : une entrée dans `ARTICLES`, puis `python3 _outils/construire_blog.py`. À ne pas mettre en ligne |
+| `_outils/construire_blog.py` | Génère les pages du blog. Pour ajouter un article : une entrée dans `ARTICLES`, puis `python3 _outils/construire_blog.py`. Hors du dépôt, jamais en ligne |
 | `site-map.html`, `fr/plan-du-site.html` | Plan du site, créé par `_outils/construire_blog.py` : pour ajouter une page, compléter la liste dans la fonction `plan()` |
 | `robots.txt`, `sitemap.xml` | Référencement |
 | `.htaccess`, `404.html` | Redirections, HTTPS, page d'erreur (hébergement Hostinger) |
@@ -48,7 +48,7 @@ Chaque page renvoie vers sa traduction (bouton EN / FR dans le menu, balises `hr
 
 ## Voir le site en local
 ```bash
-cd ~/Documents/codingresearcher_site
+cd ~/Documents/codingresearcher/codingresearcher_site
 python3 -m http.server 8731
 ```
 Puis ouvrir http://127.0.0.1:8731
@@ -70,13 +70,18 @@ Reste à vérifier :
 7. **CV** : ajouter le nouveau (`career-ops/output/cv-marine-guyot-freelance-rse.pdf`) si tu veux.
 8. **Formulaire** : pour l'instant un lien email ; un formulaire peut s'ajouter plus tard.
 
-## Mettre en ligne sur l'hébergement web Hostinger
-1. Dans hPanel, ouvrir le **gestionnaire de fichiers** (ou se connecter en FTP) du site `codingresearcher.com`.
-2. Déposer **tout le contenu** de ce dossier dans `public_html/`, y compris le fichier caché **`.htaccess`**, mais pas ce `README.md`.
-3. Vérifier que le domaine pointe bien vers l'hébergement web et plus vers le constructeur de sites (selon comment Hostinger gère le passage de l'un à l'autre : à vérifier dans hPanel).
-4. Activer le certificat SSL (HTTPS) s'il ne l'est pas déjà.
-5. Tester : `https://codingresearcher.com/portfolio` doit rediriger vers les cas clients, `/marine-guyot` vers la page À propos, et une adresse inventée doit afficher la page 404.
-6. Déclarer `https://codingresearcher.com/sitemap.xml` dans Google Search Console.
+## Mettre en ligne
+Pousser la branche `main` sur GitHub (`MarineChap/codingresearcher-website`) met le site à jour chez Hostinger en quelques secondes (constaté le 2026-12-29). Il n'y a plus de fichiers à déposer à la main.
+
+1. Travailler sur une branche, pour relire avant de publier : `git switch -c ma-modification`.
+2. Regarder le résultat en local (voir plus haut), puis commiter.
+3. Publier : `git switch main`, `git merge ma-modification`, `git push`.
+4. Vérifier en ligne les pages modifiées.
+
+À savoir :
+- **`_outils/` n'est pas dans le dépôt** (`.gitignore`) : les scripts du blog n'existent que sur ton ordinateur, pense à les sauvegarder.
+- **`tmc-29ae5f7f/`** est une application à part, protégée par mot de passe. Sa configuration et les images envoyées restent sur le serveur, hors du dépôt.
+- **Ce `README.md`** arrive aussi sur le serveur, mais `.htaccess` le bloque (erreur 404).
 
 Le fichier `.htaccess` gère : HTTPS et domaine sans « www », redirection des anciennes adresses Zyro (`/portfolio`, `/marine-guyot`), adresses sans « .html », page 404, cache des images et du CSS.
 
@@ -88,14 +93,14 @@ Le fichier `.htaccess` gère : HTTPS et domaine sans « www », redirection des 
 - Adresse canonique sur chaque page, balises Open Graph et Twitter pour les partages LinkedIn et Bluesky.
 - Données structurées (JSON-LD) : `ProfessionalService` sur l'accueil, `Person` sur À propos, `Article` sur Publishing your code, `Service` sur Workshops et Open Ephys, fil d'Ariane sur les sous-pages.
 - Maillage interne : liens entre les cas clients, la page Open Ephys et la page Publishing ; liens vers toutes les pages dans le pied de page.
-- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (6 pages) et `robots.txt`.
+- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (24 pages) et `robots.txt`.
 
 **Pages pensées pour être trouvées**
 - `publish-your-code.html` répond à ce que cherche un chercheur au moment de publier (politiques PLOS et Nature, liste de vérification, déclaration « Code availability »).
 - `open-ephys-plugins.html` vise une niche précise où la concurrence est faible et où tu as des preuves (plugin Haesler, falcon-output, spike sorting).
 
 ## Faire indexer dans Google
-1. Mettre le site en ligne (voir plus haut) et vérifier que `https://codingresearcher.com/sitemap.xml` s'affiche.
+1. Vérifier que `https://codingresearcher.com/sitemap.xml` s'affiche.
 2. **Google Search Console** : ajouter une propriété de type **Domaine** `codingresearcher.com`, et la valider avec l'enregistrement **TXT** que Google fournit, à ajouter dans la zone DNS de Hostinger (hPanel).
 3. Menu **Sitemaps** : soumettre `sitemap.xml`.
 4. Menu **Inspection de l'URL** : coller chaque adresse et cliquer sur **Demander une indexation**, en commençant par l'accueil, puis Publishing your code, Open Ephys plugins, Use-cases, et leurs versions françaises (`/fr/`, `/fr/publier-son-code.html`…).
@@ -157,4 +162,4 @@ Reste à faire à la main : un essai avec NVDA ou VoiceOver.
 - **Images** : les schémas et captures d'origine sont repris, redimensionnés, avec un texte alternatif (les bulles de la bande dessinée d'Anna sont retranscrites). Les photos d'illustration Unsplash de l'article sur la documentation ne sont pas reprises.
 - **Traduits en français** (2026-09-30) dans `fr/blog/` : `comment-nait-un-logiciel-de-labo`, `documentation-de-labo`, `experiences-en-boucle-fermee`, `behive-controle-du-comportement`. Les images restent en anglais ; leurs textes alternatifs et légendes sont en français. Chaque article renvoie vers sa version dans l'autre langue (bouton EN / FR, `hreflang`).
 - Textes français dans `_outils/articles_fr.py`, textes anglais dans `_outils/construire_blog.py` : modifier là, puis relancer le script.
-- `_outils/` ne doit pas être mis en ligne.
+- `_outils/` n'est pas dans le dépôt et ne doit pas être mis en ligne.
