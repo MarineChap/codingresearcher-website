@@ -124,4 +124,18 @@
     <loc>https://codingresearcher.com/fr/blog/experiences-en-boucle-fermee.html</loc>
     <lastmod>2026-09-30</lastmod>
   </url>
+  <url>
+    <loc>https://codingresearcher.com/site-map.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/site-map.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/plan-du-site.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/site-map.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/plan-du-site.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/site-map.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/plan-du-site.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/site-map.html"/>
+  </url>
 </urlset>

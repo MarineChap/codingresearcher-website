@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,13 +63,15 @@
   <div class="wrap">
     <a class="brand" href="index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="index.html">Accueil</a>
-      <a href="cas-clients.html">Cas clients</a>
-      <a href="publier-son-code.html" aria-current="page">Publier son code</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="marine-guyot.html">À propos</a>
-      <a class="lang" href="../publish-your-code.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="cas-clients.html">Cas clients</a></li>
+        <li><a href="publier-son-code.html" aria-current="page">Publier son code</a></li>
+        <li><a href="ateliers.html">Ateliers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../publish-your-code.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -87,24 +89,24 @@
       <p class="eyebrow">Ce que demandent les revues</p>
       <h2 id="policies-title">Les politiques de partage du code</h2>
       <p class="intro">Quelques exemples. Les politiques évoluent et diffèrent d'une revue à l'autre : vérifiez toujours les consignes de la vôtre. Dernière vérification le 30 septembre 2026.</p>
-      <div class="table-wrap">
-        <table>
+      <div class="table-wrap" role="region" aria-label="Tableau des politiques de partage du code" tabindex="0">
+        <table aria-labelledby="policies-title">
           <thead>
             <tr><th scope="col">Revue</th><th scope="col">Ce qui est exigé</th><th scope="col">Depuis</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td><a href="https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards">Nature Portfolio</a></td>
-              <td>Le code sur mesure central pour les conclusions doit être fourni aux éditeurs et aux relecteurs sur demande, et une section <em>Code availability</em> est obligatoire. Le code central d'un article peut être relu.</td>
+              <th scope="row"><a href="https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards">Nature Portfolio</a></th>
+              <td>Le code sur mesure central pour les conclusions doit être fourni aux éditeurs et aux relecteurs sur demande, et une section <em lang="en">Code availability</em> est obligatoire. Le code central d'un article peut être relu.</td>
               <td>En vigueur</td>
             </tr>
             <tr>
-              <td><a href="https://journals.plos.org/ploscompbiol/s/code-availability">PLOS Computational Biology</a></td>
+              <th scope="row"><a href="https://journals.plos.org/ploscompbiol/s/code-availability">PLOS Computational Biology</a></th>
               <td>Publier tout le code écrit par les auteurs et directement lié aux résultats de l'article, sauf dérogation. Refuser de partager le code peut justifier un rejet.</td>
               <td>30 mars 2021</td>
             </tr>
             <tr>
-              <td><a href="https://journals.plos.org/plosbiology/s/code-availability">PLOS Biology</a></td>
+              <th scope="row"><a href="https://journals.plos.org/plosbiology/s/code-availability">PLOS Biology</a></th>
               <td>Tout le code écrit par les auteurs et nécessaire pour reproduire les résultats, y compris le code d'analyse, les logiciels et les algorithmes, en accès libre à la publication.</td>
               <td>1er janvier 2026</td>
             </tr>
@@ -143,9 +145,9 @@
       <h2 id="statement-title">Une déclaration de disponibilité du code</h2>
       <div class="grid-2">
         <div class="code-availability" lang="en">
-          <strong>Code availability</strong>
-          The code used to process the data and produce all figures is available at [repository URL] under the [licence] licence. The version used in this article is archived at [DOI].
-        </div>
+          <h3>Code availability</h3>
+        <p>The code used to process the data and produce all figures is available at [repository URL] under the [licence] licence. The version used in this article is archived at [DOI].</p>
+      </div>
         <div>
           <p>Courte, précise, et adossée à un dépôt qui fonctionne vraiment. C'est cette dernière partie qui demande le plus de travail.</p>
           <p>Vous avez écrit une bonne partie de votre code avec un assistant d'IA ? C'est courant, et ce n'est pas un problème. C'est aussi là que se cachent les fonctions dupliquées, les tentatives à moitié supprimées et les paramètres modifiés en silence. Les points 2, 7 et 8 de la check-list comptent encore plus.</p>
@@ -167,17 +169,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="cas-clients.html">Cas clients</a>
-      <a href="publier-son-code.html">Publier son code</a>
-      <a href="plugins-open-ephys.html">Plugins Open Ephys</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">E-mail</a>
-    </div>
+    <ul class="links">
+      <li><a href="cas-clients.html">Cas clients</a></li>
+      <li><a href="publier-son-code.html">Publier son code</a></li>
+      <li><a href="plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="ateliers.html">Ateliers</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
   </div>
 </footer>
 </body>

@@ -28,6 +28,7 @@ Site statique (HTML + CSS, sans outil de build), créé le 2026-09-30 à partir 
 | `open-ephys-plugins.html` | Page de référencement : développement de plugins Open Ephys (niche où tu as de vraies références) |
 | `blog/`, `fr/blog/` | Blog : les 4 articles de l'ancien site (textes d'origine en anglais, traduction française) et leurs index (`blog/index.html`, `fr/blog.html`) |
 | `_outils/construire_blog.py` | Génère les pages du blog. Pour ajouter un article : une entrée dans `ARTICLES`, puis `python3 _outils/construire_blog.py`. À ne pas mettre en ligne |
+| `site-map.html`, `fr/plan-du-site.html` | Plan du site, créé par `_outils/construire_blog.py` : pour ajouter une page, compléter la liste dans la fonction `plan()` |
 | `robots.txt`, `sitemap.xml` | Référencement |
 | `.htaccess`, `404.html` | Redirections, HTTPS, page d'erreur (hébergement Hostinger) |
 
@@ -41,6 +42,7 @@ Langues : **anglais** (racine du site) et **français** (dossier `fr/`), ajouté
 | `open-ephys-plugins.html` | `fr/plugins-open-ephys.html` |
 | `workshops.html` | `fr/ateliers.html` |
 | `marine-guyot.html` | `fr/marine-guyot.html` |
+| `site-map.html` | `fr/plan-du-site.html` |
 
 Chaque page renvoie vers sa traduction (bouton EN / FR dans le menu, balises `hreflang`, `sitemap.xml` avec les deux langues). Le témoignage reste en anglais dans la version française, avec la mention « en anglais », puisque c'est la citation d'origine. Si tu modifies une page, pense à modifier sa traduction.
 
@@ -110,6 +112,20 @@ Le fichier `.htaccess` gère : HTTPS et domaine sans « www », redirection des 
 - **Nouvelles pages ciblées**, une par problème réel : « reproducible research code », « refactoring legacy lab code », « from AI prototype to research code ».
 - **Formulaire de contact** et mesure d'audience respectueuse de la vie privée (Plausible, Matomo), pour voir quelles pages attirent.
 
+
+## Accessibilité — audit RGAA du 2026-12-29
+
+Rapport du site corrigé : `~/Documents/audit-codingresearcher/`. Aucun défaut connu ne reste. Ce qui a été corrigé :
+- **`fr/blog.html` était vide** : `construire_blog.py` vidait le fichier avant de le relire.
+- **Images du blog** : description courte, puis texte à déplier sous l'image. Pour une nouvelle image, ajouter une ligne dans `COURT` (`construire_blog.py`).
+- **Titres et listes** : rubriques des cas clients en `h3` ; étapes, menu et bas de page en listes.
+- **Contrastes** : numéros des étapes et branche corail du dessin.
+- **Petit écran** : les longs chemins de fichiers passent à la ligne, le tableau des revues défile seul.
+- **Aussi** : nom du lien FR / EN, en-têtes du tableau, expressions anglaises signalées, lien d'évitement sur la page 404, plan du site.
+
+**À chaque modification de `assets/style.css`**, changer la date dans `style.css?v=20261229` (toutes les pages, et `CSS` dans `construire_blog.py`) : le fichier reste un mois dans le cache des visiteurs.
+
+Reste à faire à la main : un essai avec NVDA ou VoiceOver.
 
 ## Accessibilité — revue du 2026-09-30
 

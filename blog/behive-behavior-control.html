@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,13 +72,15 @@
   <div class="wrap">
     <a class="brand" href="../index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Main">
-      <a href="../index.html">Home</a>
-      <a href="../use-cases.html">Use-cases</a>
-      <a href="../publish-your-code.html">Publishing your code</a>
-      <a href="../workshops.html">Workshops</a>
-      <a href="../blog/index.html" aria-current="page">Blog</a>
-      <a href="../marine-guyot.html">About me</a>
-      <a class="lang" href="../fr/blog/behive-controle-du-comportement.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../use-cases.html">Use-cases</a></li>
+        <li><a href="../publish-your-code.html">Publishing your code</a></li>
+        <li><a href="../workshops.html">Workshops</a></li>
+        <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">About me</a></li>
+        <li><a class="lang" href="../fr/blog/behive-controle-du-comportement.html" hreflang="fr" lang="fr">FR<span class="sr-only"> – Version française</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -97,10 +99,14 @@
     <p>BeHive is a specialized project developed to meet the automation needs of the Kloosterman Lab, focusing on the control of their maze using two distinct types of hardware: Doors and food delivery mechanisms. The intricacy of this automation lies in its reliance on animal behavior and the experimental paradigm.</p>
     <p>To accommodate the diverse requirements of individual experimenters, a crucial first step was the implementation of a flexible plugin system. This system enables experimenters to easily describe their unique paradigms, seamlessly integrating them into the application without necessitating alterations to the core components such as the GUI and logging functionalities.</p>
     <p class="refs"><a href="https://bitbucket.org/kloostermannerflab/fklab-controller-lab/src/master/">Repository</a> · <a href="https://fklab-controller-lab-doc.readthedocs.io/en/latest/">Documentation</a></p>
-    <figure class="article-figure narrow">
-      <img src="../assets/blog/behive-architecture.jpg" alt="Architecture of BeHive, in layers: a dashboard (general and task-specific), task data, a task logic layer where custom tasks convert events into actions through event and action queues, then a hardware layer connected to devices such as a server, a keyboard and other hardware." width="866" height="1200" loading="lazy">
+    <figure class="article-figure narrow" role="figure" aria-label="BeHive architecture: dashboard, task data, task logic and hardware layers.">
+      <img src="../assets/blog/behive-architecture.jpg" alt="Diagram of the BeHive architecture (description below)" width="866" height="1200" loading="lazy">
       <figcaption>BeHive architecture: dashboard, task data, task logic and hardware layers.</figcaption>
     </figure>
+    <details class="img-desc narrow">
+      <summary>Description of the BeHive diagram</summary>
+      <p>Architecture of BeHive, in layers: a dashboard (general and task-specific), task data, a task logic layer where custom tasks convert events into actions through event and action queues, then a hardware layer connected to devices such as a server, a keyboard and other hardware.</p>
+    </details>
     <p>The architectural design of the code prioritizes the segregation of responsibilities, separating the code for hardware control, GUI, and custom tasks. Each component adheres to a defined interface and is registered with a class name in a centralized registry. Users can then assemble these components using a configuration file that precisely outlines the desired actions, events, and tasks. The flexibility of the system is exemplified by the myriad combinations possible, all conforming to a standardized interface layer.</p>
     <p>Objects are instantiated independently upon parsing the configuration file. Events and actions instances are dynamically created using an observer-factory pattern, establishing a system where they can either notify or be notified by the primary custom task, facilitating the prompt processing of events and the execution of actions on the actuators.</p>
     <p>This custom task, modeled as a state-transition graph, encapsulates a series of trials represented by nodes, each with success or failure outcomes determined by the preceding trials. This intricate structure enables the seamless processing of events and the execution of actions on the actuators, guided by the logic embedded in the state-transition graph.</p>
@@ -126,17 +132,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="../use-cases.html">Use-cases</a>
-      <a href="../publish-your-code.html">Publishing your code</a>
-      <a href="../open-ephys-plugins.html">Open Ephys plugins</a>
-      <a href="../workshops.html">Workshops</a>
-      <a href="../blog/index.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">Email</a>
-    </div>
+    <ul class="links">
+      <li><a href="../use-cases.html">Use-cases</a></li>
+      <li><a href="../publish-your-code.html">Publishing your code</a></li>
+      <li><a href="../open-ephys-plugins.html">Open Ephys plugins</a></li>
+      <li><a href="../workshops.html">Workshops</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../site-map.html">Site map</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">Email</a></li>
+    </ul>
   </div>
 </footer>
 </body>

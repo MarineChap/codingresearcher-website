@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,13 +62,15 @@
   <div class="wrap">
     <a class="brand" href="index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="index.html">Accueil</a>
-      <a href="cas-clients.html">Cas clients</a>
-      <a href="publier-son-code.html">Publier son code</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="marine-guyot.html">À propos</a>
-      <a class="lang" href="../open-ephys-plugins.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="cas-clients.html">Cas clients</a></li>
+        <li><a href="publier-son-code.html">Publier son code</a></li>
+        <li><a href="ateliers.html">Ateliers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../open-ephys-plugins.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -142,12 +144,12 @@
     <div class="wrap">
       <p class="eyebrow">Ce que couvre un projet</p>
       <h2 id="scope-title">De votre matériel à un plugin que votre labo sait maintenir</h2>
-      <div class="steps">
-        <div class="card"><h3>Comprendre le signal</h3><p>Votre matériel, son pilote ou son SDK, et ce dont l'expérience a besoin en temps réel.</p></div>
-        <div class="card"><h3>Construire le plugin</h3><p>En C++, selon les conventions d'Open Ephys, pour qu'il se comporte comme n'importe quel appareil pris en charge.</p></div>
-        <div class="card"><h3>Visualiser</h3><p>Si besoin, un affichage en temps réel adapté à votre nombre de canaux et à votre expérience.</p></div>
-        <div class="card"><h3>Transmettre</h3><p>Instructions de compilation, documentation, et une présentation pour les personnes qui le maintiendront.</p></div>
-      </div>
+      <ol class="steps">
+        <li class="card"><h3>Comprendre le signal</h3><p>Votre matériel, son pilote ou son SDK, et ce dont l'expérience a besoin en temps réel.</p></li>
+        <li class="card"><h3>Construire le plugin</h3><p>En C++, selon les conventions d'Open Ephys, pour qu'il se comporte comme n'importe quel appareil pris en charge.</p></li>
+        <li class="card"><h3>Visualiser</h3><p>Si besoin, un affichage en temps réel adapté à votre nombre de canaux et à votre expérience.</p></li>
+        <li class="card"><h3>Transmettre</h3><p>Instructions de compilation, documentation, et une présentation pour les personnes qui le maintiendront.</p></li>
+      </ol>
     </div>
   </section>
 
@@ -175,17 +177,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="cas-clients.html">Cas clients</a>
-      <a href="publier-son-code.html">Publier son code</a>
-      <a href="plugins-open-ephys.html">Plugins Open Ephys</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">E-mail</a>
-    </div>
+    <ul class="links">
+      <li><a href="cas-clients.html">Cas clients</a></li>
+      <li><a href="publier-son-code.html">Publier son code</a></li>
+      <li><a href="plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="ateliers.html">Ateliers</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
   </div>
 </footer>
 </body>

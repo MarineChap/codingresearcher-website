@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,13 +72,15 @@
   <div class="wrap">
     <a class="brand" href="../index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Main">
-      <a href="../index.html">Home</a>
-      <a href="../use-cases.html">Use-cases</a>
-      <a href="../publish-your-code.html">Publishing your code</a>
-      <a href="../workshops.html">Workshops</a>
-      <a href="../blog/index.html" aria-current="page">Blog</a>
-      <a href="../marine-guyot.html">About me</a>
-      <a class="lang" href="../fr/blog/experiences-en-boucle-fermee.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../use-cases.html">Use-cases</a></li>
+        <li><a href="../publish-your-code.html">Publishing your code</a></li>
+        <li><a href="../workshops.html">Workshops</a></li>
+        <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">About me</a></li>
+        <li><a class="lang" href="../fr/blog/experiences-en-boucle-fermee.html" hreflang="fr" lang="fr">FR<span class="sr-only"> – Version française</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -97,16 +99,24 @@
     <p>Closed-loop experiments are a powerful tool for testing hypotheses in real-time by manipulating variables based on the detection of certain patterns. For example, in neuroscience research, an experiment might involve inhibiting neurons in the hippocampus when a specific brain wave (called a ripple) is detected to assess the impact on an animal's memory task performance.</p>
     <p>There are several software platforms available for conducting closed-loop experiments, each with its own advantages and disadvantages. These platforms typically have a core component with a set of plug-ins that allow users to customize their processing chains and even add their own custom processing nodes as external plug-ins. However, maintaining software with a large number of plug-ins can be more complex and costly, as it requires porting all plug-ins when there are breaking changes to the core and managing an official versus unofficial set of plug-ins. This can also make it difficult for new users to navigate the platform, as they may be overwhelmed by the number of options available.</p>
     <h2>Open-Ephys</h2>
-    <figure class="article-figure ">
-      <img src="../assets/blog/open-ephys-gui.jpg" alt="Screenshot of the Open Ephys graphical interface: the list of processors on the left, multichannel signals in the centre, and the signal chain at the bottom." width="1400" height="871" loading="lazy">
+    <figure class="article-figure " role="figure" aria-label="The Open Ephys interface.">
+      <img src="../assets/blog/open-ephys-gui.jpg" alt="Screenshot of Open Ephys (description below)" width="1400" height="871" loading="lazy">
       <figcaption>The Open Ephys interface.</figcaption>
     </figure>
+    <details class="img-desc ">
+      <summary>Description of the Open Ephys screenshot</summary>
+      <p>Screenshot of the Open Ephys graphical interface: the list of processors on the left, multichannel signals in the centre, and the signal chain at the bottom.</p>
+    </details>
     <p>Open-Ephys is a widely used software platform for conducting closed-loop experiments due to its user-friendly graphical user interface (GUI), a large community of users, and a strong team of developers in the background providing good documentation and a range of useful plug-ins. However, it has some limitations, as it is based on an audio processing framework which limits the streaming flow to be linear (not loopback) and to two types of elements: series (time x amplitudes x channels) or TTL events.</p>
     <h2>Falcon</h2>
-    <figure class="article-figure ">
-      <img src="../assets/blog/falcon-client.jpg" alt="Screenshot of the Falcon client during a ripple detection experiment: the processing graph on the left, the signal with its detection threshold in the centre, and the event log on the right." width="1400" height="730" loading="lazy">
+    <figure class="article-figure " role="figure" aria-label="The Falcon client during a ripple detection experiment.">
+      <img src="../assets/blog/falcon-client.jpg" alt="Screenshot of the Falcon client (description below)" width="1400" height="730" loading="lazy">
       <figcaption>The Falcon client during a ripple detection experiment.</figcaption>
     </figure>
+    <details class="img-desc ">
+      <summary>Description of the Falcon screenshot</summary>
+      <p>Screenshot of the Falcon client during a ripple detection experiment: the processing graph on the left, the signal with its detection threshold in the centre, and the event log on the right.</p>
+    </details>
     <p>Falcon is another option for conducting closed-loop experiments, offering maximal flexibility by allowing for any possible graph construction. The software is also built to optimize low latency computation by having each processing node in its own threads exchanging data asynchronously through a ring buffer. However, it lacks built-in, ready-to-use GUI options and is only available for Linux systems.</p>
     <h2>Dedicated software</h2>
     <p>In addition to using existing software platforms, another option to consider when setting up a closed-loop experiment is to create a dedicated software for the processing pipeline. While this may require more initial work, it allows you to work with exactly what you need without the drawbacks that can come with using a more generalized platform. This can be especially useful if you have specific requirements or if you want to avoid the challenges that come with trying to fit your needs into a pre-existing framework.</p>
@@ -132,17 +142,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="../use-cases.html">Use-cases</a>
-      <a href="../publish-your-code.html">Publishing your code</a>
-      <a href="../open-ephys-plugins.html">Open Ephys plugins</a>
-      <a href="../workshops.html">Workshops</a>
-      <a href="../blog/index.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">Email</a>
-    </div>
+    <ul class="links">
+      <li><a href="../use-cases.html">Use-cases</a></li>
+      <li><a href="../publish-your-code.html">Publishing your code</a></li>
+      <li><a href="../open-ephys-plugins.html">Open Ephys plugins</a></li>
+      <li><a href="../workshops.html">Workshops</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../site-map.html">Site map</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">Email</a></li>
+    </ul>
   </div>
 </footer>
 </body>

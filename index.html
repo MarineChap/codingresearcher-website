@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=20261229">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,13 +50,15 @@
   <div class="wrap">
     <a class="brand" href="index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="use-cases.html">Use-cases</a>
-      <a href="publish-your-code.html">Publishing your code</a>
-      <a href="workshops.html">Workshops</a>
-      <a href="blog/index.html">Blog</a>
-      <a href="marine-guyot.html">About me</a>
-      <a class="lang" href="fr/" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="use-cases.html">Use-cases</a></li>
+        <li><a href="publish-your-code.html">Publishing your code</a></li>
+        <li><a href="workshops.html">Workshops</a></li>
+        <li><a href="blog/index.html">Blog</a></li>
+        <li><a href="marine-guyot.html">About me</a></li>
+        <li><a class="lang" href="fr/" hreflang="fr" lang="fr">FR<span class="sr-only"> – Version française</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -72,13 +74,13 @@
         <svg class="branches" viewBox="0 0 640 170" role="img" aria-labelledby="branches-title">
           <title id="branches-title">Four diverging versions of the same lab code merge into one published version</title>
           <path class="branch" stroke="#E0A458" d="M20 22 C 140 22, 200 30, 260 55 S 350 85, 390 85"/>
-          <path class="branch" stroke="#D07A6E" d="M20 62 C 120 62, 190 66, 260 74 S 350 85, 390 85"/>
+          <path class="branch" stroke="#DE9086" d="M20 62 C 120 62, 190 66, 260 74 S 350 85, 390 85"/>
           <path class="branch" stroke="#8DB39E" d="M20 108 C 130 108, 200 104, 260 96 S 350 85, 390 85"/>
           <path class="branch" stroke="#A3BFCC" d="M20 148 C 140 148, 210 138, 270 116 S 350 85, 390 85"/>
           <path class="trunk" d="M390 85 L 600 85"/>
           <g class="fade">
             <circle class="node" cx="20" cy="22" r="6" fill="#E0A458"/>
-            <circle class="node" cx="20" cy="62" r="6" fill="#D07A6E"/>
+            <circle class="node" cx="20" cy="62" r="6" fill="#DE9086"/>
             <circle class="node" cx="20" cy="108" r="6" fill="#8DB39E"/>
             <circle class="node" cx="20" cy="148" r="6" fill="#A3BFCC"/>
             <text class="label" x="34" y="16">analysis_final.py</text>
@@ -108,23 +110,23 @@
       <p class="eyebrow">When labs call me</p>
       <h2 id="when-title">Three moments when research code stops being a side issue</h2>
       <p class="intro">Your code works well enough for one person, one experiment, one paper. Then something changes.</p>
-      <div class="grid-3">
-        <article class="card trigger">
-          <span class="num">01</span>
+      <ol class="grid-3">
+        <li class="card trigger">
+          <span class="num" aria-hidden="true">01</span>
           <h3>Everyone has their own version</h3>
           <p>Several people use the same tool, each on a copy that drifted a bit further. Nobody dares to merge, and results are getting hard to compare across the team.</p>
-        </article>
-        <article class="card trigger">
-          <span class="num">02</span>
+        </li>
+        <li class="card trigger">
+          <span class="num" aria-hidden="true">02</span>
           <h3>Your project changes scale</h3>
           <p>A new instrument, a new probe, more users, more data. The script that did the job needs to become a tool the whole group can rely on.</p>
-        </article>
-        <article class="card trigger">
-          <span class="num">03</span>
+        </li>
+        <li class="card trigger">
+          <span class="num" aria-hidden="true">03</span>
           <h3>Your paper needs its code</h3>
           <p>More and more journals require the code behind your results. <a href="publish-your-code.html">Nature journals ask for a <em>Code availability</em> section and can send your code to reviewers.</a> Is yours ready to be read, run and cited?</p>
-        </article>
-      </div>
+        </li>
+      </ol>
       <p style="margin-top:28px">Building a company out of your lab work? Before incorporation, I help founders do <strong>a bit more research on the points still open</strong>, or <strong>take an existing project to production</strong>.</p>
     </div>
   </section>
@@ -241,12 +243,12 @@
       <p class="eyebrow">How it works</p>
       <h2 id="how-title">Small, scoped, and on your schedule</h2>
       <p class="intro">Engagements from a few days to a few weeks, sized to fit a lab's operating budget. Remote, across France, Belgium, Switzerland, the rest of Europe and the US.</p>
-      <div class="steps">
-        <div class="card"><h3>Free first look</h3><p>You show me the code and what hurts. I tell you honestly whether I can help.</p></div>
-        <div class="card"><h3>Scoped proposal</h3><p>What I'll deliver, in how many days, and what it won't cover.</p></div>
-        <div class="card"><h3>Work in your repo</h3><p>Regular check-ins with the people who use the code, not just the PI.</p></div>
-        <div class="card"><h3>Handover</h3><p>Documentation and a walkthrough, so your team owns the result.</p></div>
-      </div>
+      <ol class="steps">
+        <li class="card"><h3>Free first look</h3><p>You show me the code and what hurts. I tell you honestly whether I can help.</p></li>
+        <li class="card"><h3>Scoped proposal</h3><p>What I'll deliver, in how many days, and what it won't cover.</p></li>
+        <li class="card"><h3>Work in your repo</h3><p>Regular check-ins with the people who use the code, not just the PI.</p></li>
+        <li class="card"><h3>Handover</h3><p>Documentation and a walkthrough, so your team owns the result.</p></li>
+      </ol>
       <p style="margin-top:26px">Running a doctoral school or a training programme? I also give <a href="workshops.html">workshops on research code</a>.</p>
     </div>
   </section>
@@ -278,17 +280,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="use-cases.html">Use-cases</a>
-      <a href="publish-your-code.html">Publishing your code</a>
-      <a href="open-ephys-plugins.html">Open Ephys plugins</a>
-      <a href="workshops.html">Workshops</a>
-      <a href="blog/index.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">Email</a>
-    </div>
+    <ul class="links">
+      <li><a href="use-cases.html">Use-cases</a></li>
+      <li><a href="publish-your-code.html">Publishing your code</a></li>
+      <li><a href="open-ephys-plugins.html">Open Ephys plugins</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="blog/index.html">Blog</a></li>
+      <li><a href="site-map.html">Site map</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">Email</a></li>
+    </ul>
   </div>
 </footer>
 </body>

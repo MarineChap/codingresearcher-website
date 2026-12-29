@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,13 +72,15 @@
   <div class="wrap">
     <a class="brand" href="../index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Main">
-      <a href="../index.html">Home</a>
-      <a href="../use-cases.html">Use-cases</a>
-      <a href="../publish-your-code.html">Publishing your code</a>
-      <a href="../workshops.html">Workshops</a>
-      <a href="../blog/index.html" aria-current="page">Blog</a>
-      <a href="../marine-guyot.html">About me</a>
-      <a class="lang" href="../fr/blog/comment-nait-un-logiciel-de-labo.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../use-cases.html">Use-cases</a></li>
+        <li><a href="../publish-your-code.html">Publishing your code</a></li>
+        <li><a href="../workshops.html">Workshops</a></li>
+        <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">About me</a></li>
+        <li><a class="lang" href="../fr/blog/comment-nait-un-logiciel-de-labo.html" hreflang="fr" lang="fr">FR<span class="sr-only"> – Version française</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -96,24 +98,36 @@
 
     <p>When I was invited to speak at Belgium RSE 2024, I had a theory in mind that I wanted to share and explore with others. This theory revolves around how software is created in academic labs.</p>
     <p>Over the last five years, I’ve had the opportunity to work with several labs and engage in discussions with many more. A recurring pattern began to emerge—a familiar story of how software originates in these environments. Often, the process starts as a side project undertaken by PhD students, postdocs, or occasionally even principal investigators.</p>
-    <figure class="article-figure ">
-      <img src="../assets/blog/story-anna-1.jpg" alt="Comic panel. A researcher, Anna, works at her computer while colleagues point at her screen and a light bulb glows above them. Captions: “Anna enjoys programming and automates tasks to save time, improve efficiency, and ensure precision.” then “Her teammates find it useful and ask to use it, so Anna shares the software.”" width="1400" height="782" loading="lazy">
+    <figure class="article-figure " role="figure" aria-label="The story of Anna, part 1: a handy tool gets shared with the lab.">
+      <img src="../assets/blog/story-anna-1.jpg" alt="Comic, part 1: Anna shares her tool (description below)" width="1400" height="782" loading="lazy">
       <figcaption>The story of Anna, part 1: a handy tool gets shared with the lab.</figcaption>
     </figure>
+    <details class="img-desc ">
+      <summary>Text of the comic, part 1</summary>
+      <p>Comic panel. A researcher, Anna, works at her computer while colleagues point at her screen and a light bulb glows above them. Captions: “Anna enjoys programming and automates tasks to save time, improve efficiency, and ensure precision.” then “Her teammates find it useful and ask to use it, so Anna shares the software.”</p>
+    </details>
     <p>It typically begins with someone passionate about programming who sees an opportunity to streamline or enhance their own work. Once the tool proves useful, it doesn’t take long for it to spread within the lab, with others adopting it for their projects.</p>
     <p>At first, everyone is happy. The tool works well, and people in the lab benefit from its efficiency. But very quickly, the burden of responsibility falls entirely on the original programmer. They are expected to handle everything—maintaining the software, developing new features, fixing bugs, troubleshooting, and even assisting with installations on other machines.</p>
-    <figure class="article-figure ">
-      <img src="../assets/blog/story-anna-2.jpg" alt="Comic panel. Anna sits at her desk, overwhelmed, in the middle of a whirlwind of requests. Captions: “Georges needs a small modification.”, “James needs a small modification.”, “Lucas needs a small modification. Anna makes a quick update.”" width="1312" height="729" loading="lazy">
+    <figure class="article-figure " role="figure" aria-label="Part 2: every “small modification” lands on Anna.">
+      <img src="../assets/blog/story-anna-2.jpg" alt="Comic, part 2: Anna is flooded with requests (description below)" width="1312" height="729" loading="lazy">
       <figcaption>Part 2: every “small modification” lands on Anna.</figcaption>
     </figure>
+    <details class="img-desc ">
+      <summary>Text of the comic, part 2</summary>
+      <p>Comic panel. Anna sits at her desk, overwhelmed, in the middle of a whirlwind of requests. Captions: “Georges needs a small modification.”, “James needs a small modification.”, “Lucas needs a small modification. Anna makes a quick update.”</p>
+    </details>
     <p>What began as a side project suddenly grows into a full-time commitment, but without the necessary time or funding to support it. In an attempt to meet the increasing demands, the developer often resorts to quick fixes, sacrificing best practices and long-term maintainability.</p>
     <p>At this point, we can say that a software project is truly born. Two scenarios typically follow:</p>
     <p>In the first, a dedicated team is formed to work full-time on the project. This is often the case for successful initiatives with significant backing, such as DeepLabCut, SpikeInterface, or Open-Ephys. These projects benefit from having resources, structure, and long-term sustainability.</p>
     <p>In the second scenario, however, the responsibility remains with a single maintainer. This often leads to challenges: the software may fragment into multiple divergent versions, each tailored to specific users but difficult to reconcile. Users might wish they could combine these versions into a cohesive tool, but the effort is often too great. Alternatively, the sole maintainer may leave, and with them, the knowledge of how to manage or evolve the software—leaving the project abandoned and unusable.</p>
-    <figure class="article-figure ">
-      <img src="../assets/blog/story-anna-3.jpg" alt="Comic panel with a diagram. From “A software is born”, two paths: “A team is formed to manage and share it, using their own time and resources.” or “Anna remains the sole maintainer in her free time.”, which leads to “The software multiplies into ten different versions.” and “Anna leaves for another job. Nobody knows how to continue her work.” Two puzzled researchers stare at a screen." width="1391" height="782" loading="lazy">
+    <figure class="article-figure " role="figure" aria-label="Part 3: either a team takes over, or the software splinters and is abandoned.">
+      <img src="../assets/blog/story-anna-3.jpg" alt="Comic, part 3: two paths for the software (description below)" width="1391" height="782" loading="lazy">
       <figcaption>Part 3: either a team takes over, or the software splinters and is abandoned.</figcaption>
     </figure>
+    <details class="img-desc ">
+      <summary>Text of the comic, part 3</summary>
+      <p>Comic panel with a diagram. From “A software is born”, two paths: “A team is formed to manage and share it, using their own time and resources.” or “Anna remains the sole maintainer in her free time.”, which leads to “The software multiplies into ten different versions.” and “Anna leaves for another job. Nobody knows how to continue her work.” Two puzzled researchers stare at a screen.</p>
+    </details>
     <p>Lately, I’ve found myself stepping into projects as a freelance developer at this exact stage—when the software has splintered into irreconcilable versions, and no one is quite sure how to move forward. It’s a challenge I enjoy, and I’ve become quite effective at rapidly diagnosing and fixing these issues.</p>
     <p>If this story resonates with you, and you’re facing a similar situation, don’t hesitate to reach out. I can help bring your software back to a point where it works seamlessly, bringing back the simplicity and efficiency that once made everyone happy—and allowing your team to focus on advancing their research.</p>
     <p class="article-back"><a href="index.html">← All articles</a></p>
@@ -134,17 +148,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="../use-cases.html">Use-cases</a>
-      <a href="../publish-your-code.html">Publishing your code</a>
-      <a href="../open-ephys-plugins.html">Open Ephys plugins</a>
-      <a href="../workshops.html">Workshops</a>
-      <a href="../blog/index.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">Email</a>
-    </div>
+    <ul class="links">
+      <li><a href="../use-cases.html">Use-cases</a></li>
+      <li><a href="../publish-your-code.html">Publishing your code</a></li>
+      <li><a href="../open-ephys-plugins.html">Open Ephys plugins</a></li>
+      <li><a href="../workshops.html">Workshops</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../site-map.html">Site map</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">Email</a></li>
+    </ul>
   </div>
 </footer>
 </body>

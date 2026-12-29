@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,13 +73,15 @@
   <div class="wrap">
     <a class="brand" href="../index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="../index.html">Accueil</a>
-      <a href="../cas-clients.html">Cas clients</a>
-      <a href="../publier-son-code.html">Publier son code</a>
-      <a href="../ateliers.html">Ateliers</a>
-      <a href="../blog.html" aria-current="page">Blog</a>
-      <a href="../marine-guyot.html">À propos</a>
-      <a class="lang" href="../../blog/behive-behavior-control.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../cas-clients.html">Cas clients</a></li>
+        <li><a href="../publier-son-code.html">Publier son code</a></li>
+        <li><a href="../ateliers.html">Ateliers</a></li>
+        <li><a href="../blog.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../../blog/behive-behavior-control.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -98,10 +100,14 @@
     <p>BeHive est un projet conçu pour répondre aux besoins d'automatisation du labo Kloosterman : piloter leur labyrinthe à l'aide de deux types de matériel, des portes et des distributeurs de nourriture. La difficulté de cette automatisation tient à sa dépendance au comportement de l'animal et au paradigme expérimental.</p>
     <p>Pour répondre aux besoins propres à chaque expérimentateur, la première étape essentielle a été de mettre en place un système de plugins souple. Il permet à chacun de décrire facilement son paradigme et de l'intégrer à l'application sans toucher aux composants centraux comme l'interface graphique ou la journalisation.</p>
     <p class="refs"><a href="https://bitbucket.org/kloostermannerflab/fklab-controller-lab/src/master/">Dépôt</a> · <a href="https://fklab-controller-lab-doc.readthedocs.io/en/latest/">Documentation</a> (en anglais)</p>
-    <figure class="article-figure narrow">
-      <img src="../../assets/blog/behive-architecture.jpg" alt="Architecture de BeHive, en anglais, en couches : un tableau de bord (général et propre à la tâche), les données de la tâche, une couche de logique où les tâches personnalisées convertissent des événements en actions via des files d'événements et d'actions, puis une couche matérielle reliée à des appareils comme un serveur, un clavier et d'autres équipements." width="866" height="1200" loading="lazy">
+    <figure class="article-figure narrow" role="figure" aria-label="Architecture de BeHive : tableau de bord, données de la tâche, logique de la tâche et matériel.">
+      <img src="../../assets/blog/behive-architecture.jpg" alt="Schéma de l'architecture de BeHive (description ci-dessous)" width="866" height="1200" loading="lazy">
       <figcaption>Architecture de BeHive : tableau de bord, données de la tâche, logique de la tâche et matériel.</figcaption>
     </figure>
+    <details class="img-desc narrow">
+      <summary>Description du schéma de BeHive</summary>
+      <p>Architecture de BeHive, en anglais, en couches : un tableau de bord (général et propre à la tâche), les données de la tâche, une couche de logique où les tâches personnalisées convertissent des événements en actions via des files d'événements et d'actions, puis une couche matérielle reliée à des appareils comme un serveur, un clavier et d'autres équipements.</p>
+    </details>
     <p>L'architecture du code donne la priorité à la séparation des responsabilités : le code de contrôle du matériel, celui de l'interface et celui des tâches personnalisées sont séparés. Chaque composant respecte une interface définie et est enregistré sous un nom de classe dans un registre central. Les utilisateurs assemblent ensuite ces composants grâce à un fichier de configuration qui décrit précisément les actions, les événements et les tâches souhaités. La souplesse du système se voit dans le grand nombre de combinaisons possibles, toutes conformes à une couche d'interface standardisée.</p>
     <p>Les objets sont instanciés indépendamment à la lecture du fichier de configuration. Les instances d'événements et d'actions sont créées dynamiquement selon un patron observateur-fabrique : elles peuvent notifier la tâche principale ou être notifiées par elle, ce qui permet de traiter rapidement les événements et d'exécuter les actions sur les actionneurs.</p>
     <p>Cette tâche personnalisée, modélisée comme un graphe de transitions d'états, enchaîne une série d'essais représentés par des nœuds, chacun avec une issue de réussite ou d'échec déterminée par les essais précédents. Cette structure permet de traiter les événements et d'exécuter les actions sur les actionneurs selon la logique inscrite dans le graphe.</p>
@@ -127,17 +133,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="../cas-clients.html">Cas clients</a>
-      <a href="../publier-son-code.html">Publier son code</a>
-      <a href="../plugins-open-ephys.html">Plugins Open Ephys</a>
-      <a href="../ateliers.html">Ateliers</a>
-      <a href="../blog.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">E-mail</a>
-    </div>
+    <ul class="links">
+      <li><a href="../cas-clients.html">Cas clients</a></li>
+      <li><a href="../publier-son-code.html">Publier son code</a></li>
+      <li><a href="../plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="../ateliers.html">Ateliers</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
   </div>
 </footer>
 </body>

@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,13 +73,15 @@
   <div class="wrap">
     <a class="brand" href="../index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="../index.html">Accueil</a>
-      <a href="../cas-clients.html">Cas clients</a>
-      <a href="../publier-son-code.html">Publier son code</a>
-      <a href="../ateliers.html">Ateliers</a>
-      <a href="../blog.html" aria-current="page">Blog</a>
-      <a href="../marine-guyot.html">À propos</a>
-      <a class="lang" href="../../blog/closed-loop-experiments.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../cas-clients.html">Cas clients</a></li>
+        <li><a href="../publier-son-code.html">Publier son code</a></li>
+        <li><a href="../ateliers.html">Ateliers</a></li>
+        <li><a href="../blog.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../../blog/closed-loop-experiments.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -98,16 +100,24 @@
     <p>Les expériences en boucle fermée sont un outil puissant pour tester des hypothèses en temps réel, en agissant sur certaines variables dès qu'un motif particulier est détecté. En neurosciences, par exemple, une expérience peut consister à inhiber des neurones de l'hippocampe quand une onde cérébrale précise (appelée ripple) est détectée, pour mesurer l'effet sur la performance d'un animal dans une tâche de mémoire.</p>
     <p>Plusieurs plateformes logicielles permettent de mener des expériences en boucle fermée, chacune avec ses avantages et ses inconvénients. Elles s'organisent en général autour d'un cœur et d'un ensemble de plugins, qui permettent de composer sa chaîne de traitement et même d'ajouter ses propres nœuds de traitement sous forme de plugins externes. Mais maintenir un logiciel qui compte beaucoup de plugins est plus complexe et plus coûteux : il faut porter tous les plugins à chaque changement incompatible du cœur, et gérer un ensemble de plugins officiels et non officiels. Les nouveaux utilisateurs peuvent aussi s'y perdre, face au nombre d'options disponibles.</p>
     <h2>Open-Ephys</h2>
-    <figure class="article-figure ">
-      <img src="../../assets/blog/open-ephys-gui.jpg" alt="Capture de l'interface graphique d'Open Ephys, en anglais : la liste des processeurs à gauche, les signaux multicanaux au centre et la chaîne de traitement en bas." width="1400" height="871" loading="lazy">
+    <figure class="article-figure " role="figure" aria-label="L'interface d'Open Ephys.">
+      <img src="../../assets/blog/open-ephys-gui.jpg" alt="Capture d'écran d'Open Ephys (description ci-dessous)" width="1400" height="871" loading="lazy">
       <figcaption>L'interface d'Open Ephys.</figcaption>
     </figure>
+    <details class="img-desc ">
+      <summary>Description de la capture d'Open Ephys</summary>
+      <p>Capture de l'interface graphique d'Open Ephys, en anglais : la liste des processeurs à gauche, les signaux multicanaux au centre et la chaîne de traitement en bas.</p>
+    </details>
     <p>Open-Ephys est une plateforme très utilisée pour les expériences en boucle fermée, grâce à son interface graphique conviviale, sa large communauté d'utilisateurs et une solide équipe de développeurs qui fournit une bonne documentation et de nombreux plugins utiles. Elle a toutefois des limites : reposant sur un framework de traitement audio, elle impose un flux de données linéaire (sans rebouclage) et deux types d'éléments seulement : des séries (temps × amplitudes × canaux) ou des événements TTL.</p>
     <h2>Falcon</h2>
-    <figure class="article-figure ">
-      <img src="../../assets/blog/falcon-client.jpg" alt="Capture du client Falcon pendant une expérience de détection de ripples, en anglais : le graphe de traitement à gauche, le signal et son seuil de détection au centre, le journal des événements à droite." width="1400" height="730" loading="lazy">
+    <figure class="article-figure " role="figure" aria-label="Le client Falcon pendant une expérience de détection de ripples.">
+      <img src="../../assets/blog/falcon-client.jpg" alt="Capture d'écran du client Falcon (description ci-dessous)" width="1400" height="730" loading="lazy">
       <figcaption>Le client Falcon pendant une expérience de détection de ripples.</figcaption>
     </figure>
+    <details class="img-desc ">
+      <summary>Description de la capture de Falcon</summary>
+      <p>Capture du client Falcon pendant une expérience de détection de ripples, en anglais : le graphe de traitement à gauche, le signal et son seuil de détection au centre, le journal des événements à droite.</p>
+    </details>
     <p>Falcon est une autre option pour les expériences en boucle fermée. Elle offre une flexibilité maximale en permettant de construire n'importe quel graphe de traitement. Le logiciel est aussi conçu pour minimiser la latence : chaque nœud de traitement tourne dans son propre thread et échange ses données de façon asynchrone via un tampon circulaire. En revanche, il n'offre pas d'interface graphique prête à l'emploi et ne fonctionne que sous Linux.</p>
     <h2>Un logiciel dédié</h2>
     <p>Au-delà des plateformes existantes, on peut aussi envisager de créer un logiciel dédié à sa chaîne de traitement. Cela demande plus de travail au départ, mais permet de n'avoir que ce dont on a besoin, sans les inconvénients d'une plateforme généraliste. C'est particulièrement utile quand les besoins sont très spécifiques, ou pour éviter de devoir tordre ses besoins pour les faire entrer dans un cadre existant.</p>
@@ -133,17 +143,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="../cas-clients.html">Cas clients</a>
-      <a href="../publier-son-code.html">Publier son code</a>
-      <a href="../plugins-open-ephys.html">Plugins Open Ephys</a>
-      <a href="../ateliers.html">Ateliers</a>
-      <a href="../blog.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">E-mail</a>
-    </div>
+    <ul class="links">
+      <li><a href="../cas-clients.html">Cas clients</a></li>
+      <li><a href="../publier-son-code.html">Publier son code</a></li>
+      <li><a href="../plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="../ateliers.html">Ateliers</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
   </div>
 </footer>
 </body>

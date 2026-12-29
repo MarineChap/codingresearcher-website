@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,13 +73,15 @@
   <div class="wrap">
     <a class="brand" href="../index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="../index.html">Accueil</a>
-      <a href="../cas-clients.html">Cas clients</a>
-      <a href="../publier-son-code.html">Publier son code</a>
-      <a href="../ateliers.html">Ateliers</a>
-      <a href="../blog.html" aria-current="page">Blog</a>
-      <a href="../marine-guyot.html">À propos</a>
-      <a class="lang" href="../../blog/lab-documentation.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../cas-clients.html">Cas clients</a></li>
+        <li><a href="../publier-son-code.html">Publier son code</a></li>
+        <li><a href="../ateliers.html">Ateliers</a></li>
+        <li><a href="../blog.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../../blog/lab-documentation.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -103,8 +105,8 @@
     </ul>
     <p>Dans la partie suivante, nous verrons quelques techniques concrètes pour créer et organiser une documentation qui serve efficacement ces deux publics.</p>
     <div class="personas">
-      <p><span class="persona-name">Henry</span>Henry, nouveau stagiaire au labo, doit parcourir la documentation pour comprendre les grandes idées des recherches de l'équipe. Son objectif : installer sur son ordinateur tous les outils dont il aura besoin ensuite.</p>
-      <p><span class="persona-name">Magalie</span>Chercheuse confirmée, Magalie cherche comment utiliser une méthode déjà développée par le labo pour prétraiter ses données. Elle veut surtout connaître les paramètres disponibles et le type de résultat produit par la méthode.</p>
+      <div class="persona"><h3 class="persona-name">Henry</h3><p>Henry, nouveau stagiaire au labo, doit parcourir la documentation pour comprendre les grandes idées des recherches de l'équipe. Son objectif : installer sur son ordinateur tous les outils dont il aura besoin ensuite.</p></div>
+      <div class="persona"><h3 class="persona-name">Magalie</h3><p>Chercheuse confirmée, Magalie cherche comment utiliser une méthode déjà développée par le labo pour prétraiter ses données. Elle veut surtout connaître les paramètres disponibles et le type de résultat produit par la méthode.</p></div>
     </div>
     <h2>Quoi écrire</h2>
     <p>Pour bien organiser et présenter l'information, il est utile de découper la documentation en plusieurs parties qui répondent à des objectifs différents.</p>
@@ -122,10 +124,14 @@
     <p>Autre façon de garder la documentation à jour : régénérer ses parties les plus importantes à chaque build. Par exemple, le How-to peut être régénéré en relançant une série de notebooks avec la dernière version du paquet. Les exemples restent ainsi exacts et exécutables. De même, la description de l'API peut être régénérée à partir du code à chaque nouvelle version, pour rester toujours synchronisée avec le logiciel. La documentation reste juste et utile pour l'utilisateur, avec moins de travail pour la personne qui la maintient.</p>
     <p>En résumé, une documentation claire et à jour est indispensable pour donner à votre équipe l'information dont elle a besoin. Avec une structure pensée pour les différents publics du labo et une génération automatisée, la documentation devient facile d'accès pour tous, sans alourdir le travail de maintenance.</p>
     <h2>Un exemple</h2>
-    <figure class="article-figure narrow">
-      <img src="../../assets/blog/fklab-documentation.jpg" alt="Page d'accueil de la documentation du labo Kloosterman (en anglais), avec les rubriques installation des outils fklab, lancement des analyses, guides how-to, galerie, références, et des notes pour démarrer, contribuer et maintenir." width="744" height="700" loading="lazy">
+    <figure class="article-figure narrow" role="figure" aria-label="La documentation du labo Kloosterman : installation, guides how-to, galerie et référence de l'API.">
+      <img src="../../assets/blog/fklab-documentation.jpg" alt="Page d'accueil de la documentation du labo (description ci-dessous)" width="744" height="700" loading="lazy">
       <figcaption>La documentation du labo Kloosterman : installation, guides how-to, galerie et référence de l'API.</figcaption>
     </figure>
+    <details class="img-desc narrow">
+      <summary>Description de la page de documentation</summary>
+      <p>Page d'accueil de la documentation du labo Kloosterman (en anglais), avec les rubriques installation des outils fklab, lancement des analyses, guides how-to, galerie, références, et des notes pour démarrer, contribuer et maintenir.</p>
+    </details>
     <p>Par exemple, la documentation que j'ai écrite pour le labo Kloosterman suit la structure décrite dans cet article ; elle est consultable sur <a href="https://kloostermannerflab.bitbucket.io">https://kloostermannerflab.bitbucket.io</a>. Elle est générée avec Sphinx et mise à jour automatiquement à chaque nouvelle version du paquet Python fklab, pour être toujours à jour. Une version « develop » est aussi mise à jour à chaque commit. Le site est découpé en parties qui répondent à des objectifs différents, avec des instructions pas à pas, des explications approfondies et une description détaillée de l'API.</p>
     <p>Elle a fait ses preuves pendant trois ans, en aidant les étudiants à gagner en autonomie et en rapidité dans leurs analyses.</p>
     <h2>Une anecdote</h2>
@@ -148,17 +154,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="../cas-clients.html">Cas clients</a>
-      <a href="../publier-son-code.html">Publier son code</a>
-      <a href="../plugins-open-ephys.html">Plugins Open Ephys</a>
-      <a href="../ateliers.html">Ateliers</a>
-      <a href="../blog.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">E-mail</a>
-    </div>
+    <ul class="links">
+      <li><a href="../cas-clients.html">Cas clients</a></li>
+      <li><a href="../publier-son-code.html">Publier son code</a></li>
+      <li><a href="../plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="../ateliers.html">Ateliers</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
   </div>
 </footer>
 </body>

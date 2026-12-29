@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,13 +50,15 @@
   <div class="wrap">
     <a class="brand" href="index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="index.html">Accueil</a>
-      <a href="cas-clients.html" aria-current="page">Cas clients</a>
-      <a href="publier-son-code.html">Publier son code</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="marine-guyot.html">À propos</a>
-      <a class="lang" href="../use-cases.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="cas-clients.html" aria-current="page">Cas clients</a></li>
+        <li><a href="publier-son-code.html">Publier son code</a></li>
+        <li><a href="ateliers.html">Ateliers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../use-cases.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -76,13 +78,13 @@
         <p class="case-meta">Labo Deplancke · EPFL · Suisse · 2023 → aujourd'hui</p>
         <h2>Un système embarqué pour un instrument qui évolue sans cesse</h2>
         <div class="case-body">
-          <div class="case-question"><span class="case-label">Question</span><p>Un nouveau système pour isoler et contrôler la bonne cellule par la pression, dans un protocole de séquençage d'ARN, sur un prototype dont les besoins changent à chaque expérience.</p></div>
-          <div class="case-built"><span class="case-label">Ce que j'ai construit</span><p>J'ai reconstruit le code hérité en un système modulaire et entièrement conteneurisé, du firmware au traitement des données, du backend et de l'interface jusqu'aux pilotes. Les chercheurs déploient eux-mêmes leurs expériences sur l'appareil et lancent leurs scripts Python à distance depuis une application web.</p></div>
+          <div class="case-question"><h3 class="case-label">Question</h3><p>Un nouveau système pour isoler et contrôler la bonne cellule par la pression, dans un protocole de séquençage d'ARN, sur un prototype dont les besoins changent à chaque expérience.</p></div>
+          <div class="case-built"><h3 class="case-label">Ce que j'ai construit</h3><p>J'ai reconstruit le code hérité en un système modulaire et entièrement conteneurisé, du firmware au traitement des données, du backend et de l'interface jusqu'aux pilotes. Les chercheurs déploient eux-mêmes leurs expériences sur l'appareil et lancent leurs scripts Python à distance depuis une application web.</p></div>
         </div>
-        <div class="case-outcome"><span class="case-label">Résultat</span><p>Une capacité que le labo n'avait pas, documentée et reproductible, que d'autres membres de l'équipe utilisent sans moi.</p></div>
+        <div class="case-outcome"><h3 class="case-label">Résultat</h3><p>Une capacité que le labo n'avait pas, documentée et reproductible, que d'autres membres de l'équipe utilisent sans moi.</p></div>
         <div class="case-foot">
-          <div><span class="case-label">Technologies</span><ul class="tags"><li>NVIDIA Jetson</li><li>Python</li><li>C++</li><li>CAN</li><li>Bluetooth</li><li>Flask</li><li>Docker</li></ul></div>
-          <div><span class="case-label">Mon rôle</span><p>Seule ingénieure, conception et réalisation.</p></div>
+          <div><h3 class="case-label">Technologies</h3><ul class="tags"><li>NVIDIA Jetson</li><li>Python</li><li>C++</li><li>CAN</li><li>Bluetooth</li><li>Flask</li><li>Docker</li></ul></div>
+          <div><h3 class="case-label">Mon rôle</h3><p>Seule ingénieure, conception et réalisation.</p></div>
         </div>
       </article>
 
@@ -90,13 +92,13 @@
         <p class="case-meta">Labo Bonin · NERF / imec · Belgique · 2024 et 2025</p>
         <h2>Dix étudiants, un seul logiciel de stimulation visuelle</h2>
         <div class="case-body">
-          <div class="case-question"><span class="case-label">Question</span><p>Les expériences de stimulation visuelle des étudiants pouvaient-elles encore être comparées, alors que chacun utilisait une version un peu différente du même logiciel maison ?</p></div>
-          <div class="case-built"><span class="case-label">Ce que j'ai construit</span><p>J'ai remanié et réconcilié deux branches divergentes depuis longtemps du logiciel Python / PsychoPy du labo, écrit à l'origine par un ingénieur parti depuis et mis à jour dans l'urgence pendant des années. J'ai aussi corrigé un bug de latence.</p></div>
+          <div class="case-question"><h3 class="case-label">Question</h3><p>Les expériences de stimulation visuelle des étudiants pouvaient-elles encore être comparées, alors que chacun utilisait une version un peu différente du même logiciel maison ?</p></div>
+          <div class="case-built"><h3 class="case-label">Ce que j'ai construit</h3><p>J'ai remanié et réconcilié deux branches divergentes depuis longtemps du logiciel Python / PsychoPy du labo, écrit à l'origine par un ingénieur parti depuis et mis à jour dans l'urgence pendant des années. J'ai aussi corrigé un bug de latence.</p></div>
         </div>
-        <div class="case-outcome"><span class="case-label">Résultat</span><p>Une seule version à nouveau, la latence corrigée, et les protocoles d'une dizaine d'étudiants qui ont continué de fonctionner tout du long.</p></div>
+        <div class="case-outcome"><h3 class="case-label">Résultat</h3><p>Une seule version à nouveau, la latence corrigée, et les protocoles d'une dizaine d'étudiants qui ont continué de fonctionner tout du long.</p></div>
         <div class="case-foot">
-          <div><span class="case-label">Technologies</span><ul class="tags"><li>Python</li><li>PsychoPy</li><li>Git</li></ul></div>
-          <div><span class="case-label">Mon rôle</span><p>Seule ingénieure sur le remaniement et la réconciliation des branches. Je n'ai pas conçu le logiciel d'origine.</p></div>
+          <div><h3 class="case-label">Technologies</h3><ul class="tags"><li>Python</li><li>PsychoPy</li><li>Git</li></ul></div>
+          <div><h3 class="case-label">Mon rôle</h3><p>Seule ingénieure sur le remaniement et la réconciliation des branches. Je n'ai pas conçu le logiciel d'origine.</p></div>
         </div>
       </article>
 
@@ -104,18 +106,18 @@
         <p class="case-meta">Labo Haesler · NERF / imec · Belgique · 2025</p>
         <h2>Une nouvelle sonde dans l'écosystème standard des neurosciences</h2>
         <div class="case-body">
-          <div class="case-question"><span class="case-label">Question</span><p>Une doctorante devait mettre en production un algorithme d'acquisition écrit en LabVIEW, sans enfermer la nouvelle sonde dans un format de données maison.</p></div>
-          <div class="case-built"><span class="case-label">Ce que j'ai construit</span><p>Au lieu d'un format maison, un <strong>plugin Open Ephys</strong> en C++ (acquisition NI-DAQ), construit à partir du plugin modèle officiel et du plugin Neuropixels, comme le recommande Open Ephys. À côté, une application web de visualisation en temps réel.</p></div>
+          <div class="case-question"><h3 class="case-label">Question</h3><p>Une doctorante devait mettre en production un algorithme d'acquisition écrit en LabVIEW, sans enfermer la nouvelle sonde dans un format de données maison.</p></div>
+          <div class="case-built"><h3 class="case-label">Ce que j'ai construit</h3><p>Au lieu d'un format maison, un <strong>plugin Open Ephys</strong> en C++ (acquisition NI-DAQ), construit à partir du plugin modèle officiel et du plugin Neuropixels, comme le recommande Open Ephys. À côté, une application web de visualisation en temps réel.</p></div>
         </div>
-        <div class="case-outcome"><span class="case-label">Résultat</span><p>La sonde fonctionne dans Open Ephys comme n'importe quel appareil pris en charge, et la visualisation suit un grand nombre de canaux.</p></div>
+        <div class="case-outcome"><h3 class="case-label">Résultat</h3><p>La sonde fonctionne dans Open Ephys comme n'importe quel appareil pris en charge, et la visualisation suit un grand nombre de canaux.</p></div>
         <figure class="testimonial testimonial-small">
           <blockquote lang="en"><p>“I had the pleasure of working with Marine on a new cutting-edge neural implant I develop for neuroscience research. I needed a software solution to acquire data through a National Instruments setup and she suggested the perfect approach: leveraging the accessibility of the Open Ephys platform, she coded a plugin and GUI tailored to our specific needs. She showed excellent skills in balancing complex hardware constraints and great user experience. I highly recommend working with her!”</p></blockquote>
           <figcaption>Paoline Coulson, doctorante à l'imec et au NERF · <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/" style="color:var(--mint)">recommandation LinkedIn</a>, en anglais</figcaption>
         </figure>
         <div class="case-foot">
-          <div><span class="case-label">Technologies</span><ul class="tags"><li>C++</li><li>Open Ephys</li><li>NI-DAQ</li><li>Python</li><li>Panel</li><li>HoloViews</li></ul></div>
-          <div><span class="case-label">Code</span><p><a href="https://github.com/paolinecoulson/NeuroLayerOEPlugin">NeuroLayerOEPlugin</a> et <a href="https://github.com/paolinecoulson/haeslerVisualization">haeslerVisualization</a>, hébergés sur le GitHub de la doctorante du labo.</p></div>
-          <div><span class="case-label">Mon rôle</span><p>Seule développeuse du plugin et de l'application de visualisation. En savoir plus sur les <a href="plugins-open-ephys.html">plugins Open Ephys sur mesure</a>.</p></div>
+          <div><h3 class="case-label">Technologies</h3><ul class="tags"><li>C++</li><li>Open Ephys</li><li>NI-DAQ</li><li>Python</li><li>Panel</li><li>HoloViews</li></ul></div>
+          <div><h3 class="case-label">Code</h3><p><a href="https://github.com/paolinecoulson/NeuroLayerOEPlugin">NeuroLayerOEPlugin</a> et <a href="https://github.com/paolinecoulson/haeslerVisualization">haeslerVisualization</a>, hébergés sur le GitHub de la doctorante du labo.</p></div>
+          <div><h3 class="case-label">Mon rôle</h3><p>Seule développeuse du plugin et de l'application de visualisation. En savoir plus sur les <a href="plugins-open-ephys.html">plugins Open Ephys sur mesure</a>.</p></div>
         </div>
       </article>
 
@@ -123,13 +125,13 @@
         <p class="case-meta">Labo Hochmann · CNRS · France · 2024</p>
         <h2>Qu'est-ce que l'apprentissage automatique apporte à une analyse existante ?</h2>
         <div class="case-body">
-          <div class="case-question"><span class="case-label">Question</span><p>Pouvait-on analyser ensemble les données de plusieurs types d'expériences d'oculométrie menées avec de jeunes enfants, et l'apprentissage automatique dirait-il au labo quelque chose que sa propre méthode ne disait pas ?</p></div>
-          <div class="case-built"><span class="case-label">Ce que j'ai construit</span><p>Un ensemble de notebooks JupyterLab mettant en œuvre plusieurs approches d'apprentissage automatique, que j'ai choisies et conçues, comparées à l'analyse existante du labo.</p></div>
+          <div class="case-question"><h3 class="case-label">Question</h3><p>Pouvait-on analyser ensemble les données de plusieurs types d'expériences d'oculométrie menées avec de jeunes enfants, et l'apprentissage automatique dirait-il au labo quelque chose que sa propre méthode ne disait pas ?</p></div>
+          <div class="case-built"><h3 class="case-label">Ce que j'ai construit</h3><p>Un ensemble de notebooks JupyterLab mettant en œuvre plusieurs approches d'apprentissage automatique, que j'ai choisies et conçues, comparées à l'analyse existante du labo.</p></div>
         </div>
-        <div class="case-outcome"><span class="case-label">Résultat</span><p>Une comparaison dont le labo pouvait se servir pour interroger sa propre méthode.</p></div>
+        <div class="case-outcome"><h3 class="case-label">Résultat</h3><p>Une comparaison dont le labo pouvait se servir pour interroger sa propre méthode.</p></div>
         <div class="case-foot">
-          <div><span class="case-label">Technologies</span><ul class="tags"><li>Python</li><li>Jupyter</li><li>scikit-learn</li><li>PyTorch</li></ul></div>
-          <div><span class="case-label">Mon rôle</span><p>Seule ingénieure ; j'ai choisi les approches à tester.</p></div>
+          <div><h3 class="case-label">Technologies</h3><ul class="tags"><li>Python</li><li>Jupyter</li><li>scikit-learn</li><li>PyTorch</li></ul></div>
+          <div><h3 class="case-label">Mon rôle</h3><p>Seule ingénieure ; j'ai choisi les approches à tester.</p></div>
         </div>
       </article>
 
@@ -137,12 +139,12 @@
         <p class="case-meta">Labo Kloosterman · NERF / imec · Belgique · 2019 → 2023 (salariée)</p>
         <h2>Avant le freelance : les neurosciences en boucle fermée et en temps réel</h2>
         <div class="case-body">
-          <div class="case-question"><span class="case-label">Question</span><p>Comment décoder l'activité neuronale enregistrée par des sondes Neuropixels assez vite pour agir dessus pendant l'expérience elle-même ?</p></div>
-          <div class="case-built"><span class="case-label">Ce que j'ai construit</span><p>Avec l'équipe de <a href="https://github.com/falcon-eyrie/falcon-core">Falcon</a>, une plateforme open source de décodage neuronal en temps réel, j'ai construit le sous-système des nœuds de traitement, le système de build CMake et le dépôt de plugins. J'ai aussi écrit le plugin <a href="https://github.com/open-ephys-plugins/falcon-output">falcon-output</a>, qui envoie les données d'Open Ephys vers Falcon, travaillé sur la prise en charge du Neuropixels PXI, contribué à <a href="https://github.com/SpikeInterface/spikeinterface">SpikeInterface</a>, et j'ai été la seule développeuse du logiciel de suivi des animaux et de pilotage des expériences à distance du labo.</p></div>
+          <div class="case-question"><h3 class="case-label">Question</h3><p>Comment décoder l'activité neuronale enregistrée par des sondes Neuropixels assez vite pour agir dessus pendant l'expérience elle-même ?</p></div>
+          <div class="case-built"><h3 class="case-label">Ce que j'ai construit</h3><p>Avec l'équipe de <a href="https://github.com/falcon-eyrie/falcon-core">Falcon</a>, une plateforme open source de décodage neuronal en temps réel, j'ai construit le sous-système des nœuds de traitement, le système de build CMake et le dépôt de plugins. J'ai aussi écrit le plugin <a href="https://github.com/open-ephys-plugins/falcon-output">falcon-output</a>, qui envoie les données d'Open Ephys vers Falcon, travaillé sur la prise en charge du Neuropixels PXI, contribué à <a href="https://github.com/SpikeInterface/spikeinterface">SpikeInterface</a>, et j'ai été la seule développeuse du logiciel de suivi des animaux et de pilotage des expériences à distance du labo.</p></div>
         </div>
-        <div class="case-outcome"><span class="case-label">Résultat</span><p>Un décodage en boucle fermée et en temps réel utilisable au labo, plus l'intégration continue, les tests et une documentation exécutable pour les paquets internes du labo.</p></div>
+        <div class="case-outcome"><h3 class="case-label">Résultat</h3><p>Un décodage en boucle fermée et en temps réel utilisable au labo, plus l'intégration continue, les tests et une documentation exécutable pour les paquets internes du labo.</p></div>
         <div class="case-foot">
-          <div><span class="case-label">Technologies</span><ul class="tags"><li>C++</li><li>CMake</li><li>Python</li><li>PyQt</li><li>Open Ephys</li><li>Neuropixels</li></ul></div>
+          <div><h3 class="case-label">Technologies</h3><ul class="tags"><li>C++</li><li>CMake</li><li>Python</li><li>PyQt</li><li>Open Ephys</li><li>Neuropixels</li></ul></div>
         </div>
       </article>
 
@@ -152,8 +154,8 @@
       </div>
 
       <div class="code-availability" style="margin-top:26px">
-        <strong>Disponibilité du code</strong>
-        Le code public est lié ci-dessus. Les autres projets sont fermés, par accord avec le labo ou la société.
+        <h2>Disponibilité du code</h2>
+        <p>Le code public est lié ci-dessus. Les autres projets sont fermés, par accord avec le labo ou la société.</p>
       </div>
 
     </div>
@@ -183,17 +185,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="cas-clients.html">Cas clients</a>
-      <a href="publier-son-code.html">Publier son code</a>
-      <a href="plugins-open-ephys.html">Plugins Open Ephys</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">E-mail</a>
-    </div>
+    <ul class="links">
+      <li><a href="cas-clients.html">Cas clients</a></li>
+      <li><a href="publier-son-code.html">Publier son code</a></li>
+      <li><a href="plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="ateliers.html">Ateliers</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
   </div>
 </footer>
 </body>

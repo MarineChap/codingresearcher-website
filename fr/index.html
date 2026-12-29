@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -52,13 +52,15 @@
   <div class="wrap">
     <a class="brand" href="index.html">CodingResearcher</a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="index.html" aria-current="page">Accueil</a>
-      <a href="cas-clients.html">Cas clients</a>
-      <a href="publier-son-code.html">Publier son code</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="marine-guyot.html">À propos</a>
-      <a class="lang" href="../" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="cas-clients.html">Cas clients</a></li>
+        <li><a href="publier-son-code.html">Publier son code</a></li>
+        <li><a href="ateliers.html">Ateliers</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -73,13 +75,13 @@
         <svg class="branches" viewBox="0 0 640 170" role="img" aria-labelledby="branches-title">
           <title id="branches-title">Quatre versions divergentes du même code de labo fusionnent en une seule version publiée</title>
           <path class="branch" stroke="#E0A458" d="M20 22 C 140 22, 200 30, 260 55 S 350 85, 390 85"/>
-          <path class="branch" stroke="#D07A6E" d="M20 62 C 120 62, 190 66, 260 74 S 350 85, 390 85"/>
+          <path class="branch" stroke="#DE9086" d="M20 62 C 120 62, 190 66, 260 74 S 350 85, 390 85"/>
           <path class="branch" stroke="#8DB39E" d="M20 108 C 130 108, 200 104, 260 96 S 350 85, 390 85"/>
           <path class="branch" stroke="#A3BFCC" d="M20 148 C 140 148, 210 138, 270 116 S 350 85, 390 85"/>
           <path class="trunk" d="M390 85 L 600 85"/>
           <g class="fade">
             <circle class="node" cx="20" cy="22" r="6" fill="#E0A458"/>
-            <circle class="node" cx="20" cy="62" r="6" fill="#D07A6E"/>
+            <circle class="node" cx="20" cy="62" r="6" fill="#DE9086"/>
             <circle class="node" cx="20" cy="108" r="6" fill="#8DB39E"/>
             <circle class="node" cx="20" cy="148" r="6" fill="#A3BFCC"/>
             <text class="label" x="34" y="16">analyse_finale.py</text>
@@ -108,23 +110,23 @@
       <p class="eyebrow">Quand les labos m'appellent</p>
       <h2 id="when-title">Trois moments où le code de recherche cesse d'être un détail</h2>
       <p class="intro">Votre code marche assez bien pour une personne, une expérience, un article. Puis quelque chose change.</p>
-      <div class="grid-3">
-        <article class="card trigger">
-          <span class="num">01</span>
+      <ol class="grid-3">
+        <li class="card trigger">
+          <span class="num" aria-hidden="true">01</span>
           <h3>Chacun a sa version</h3>
           <p>Plusieurs personnes utilisent le même outil, chacune sur une copie qui s'est un peu plus éloignée. Personne n'ose fusionner, et les résultats deviennent difficiles à comparer au sein de l'équipe.</p>
-        </article>
-        <article class="card trigger">
-          <span class="num">02</span>
+        </li>
+        <li class="card trigger">
+          <span class="num" aria-hidden="true">02</span>
           <h3>Votre projet change d'échelle</h3>
           <p>Un nouvel instrument, une nouvelle sonde, plus d'utilisateurs, plus de données. Le script qui faisait l'affaire doit devenir un outil sur lequel tout le groupe peut compter.</p>
-        </article>
-        <article class="card trigger">
-          <span class="num">03</span>
+        </li>
+        <li class="card trigger">
+          <span class="num" aria-hidden="true">03</span>
           <h3>Votre article a besoin de son code</h3>
-          <p>De plus en plus de revues exigent le code derrière vos résultats. <a href="publier-son-code.html">Les revues Nature exigent une section « Code availability » et peuvent faire relire votre code.</a> Le vôtre est-il prêt à être lu, exécuté et cité ?</p>
-        </article>
-      </div>
+          <p>De plus en plus de revues exigent le code derrière vos résultats. <a href="publier-son-code.html">Les revues Nature exigent une section « <span lang="en">Code availability</span> » et peuvent faire relire votre code.</a> Le vôtre est-il prêt à être lu, exécuté et cité ?</p>
+        </li>
+      </ol>
       <p style="margin-top:28px">Vous créez une société à partir de vos travaux de labo ? Avant la création, j'aide les fondateurs à <strong>mener encore un peu de recherche sur les points ouverts</strong>, ou à <strong>mettre en production un projet existant</strong>.</p>
     </div>
   </section>
@@ -236,12 +238,12 @@
       <p class="eyebrow">Comment ça marche</p>
       <h2 id="how-title">Des missions courtes, cadrées, à votre rythme</h2>
       <p class="intro">De quelques jours à quelques semaines, dimensionnées pour tenir dans le budget de fonctionnement d'un labo. À distance, en France, en Belgique, en Suisse, dans le reste de l'Europe et aux États-Unis.</p>
-      <div class="steps">
-        <div class="card"><h3>Premier regard gratuit</h3><p>Vous me montrez le code et ce qui coince. Je vous dis honnêtement si je peux vous aider.</p></div>
-        <div class="card"><h3>Proposition cadrée</h3><p>Ce que je livre, en combien de jours, et ce que ça ne couvre pas.</p></div>
-        <div class="card"><h3>Travail dans votre dépôt</h3><p>Des points réguliers avec ceux qui utilisent le code, pas seulement avec le PI.</p></div>
-        <div class="card"><h3>Passation</h3><p>Documentation et présentation, pour que votre équipe s'approprie le résultat.</p></div>
-      </div>
+      <ol class="steps">
+        <li class="card"><h3>Premier regard gratuit</h3><p>Vous me montrez le code et ce qui coince. Je vous dis honnêtement si je peux vous aider.</p></li>
+        <li class="card"><h3>Proposition cadrée</h3><p>Ce que je livre, en combien de jours, et ce que ça ne couvre pas.</p></li>
+        <li class="card"><h3>Travail dans votre dépôt</h3><p>Des points réguliers avec ceux qui utilisent le code, pas seulement avec le PI.</p></li>
+        <li class="card"><h3>Passation</h3><p>Documentation et présentation, pour que votre équipe s'approprie le résultat.</p></li>
+      </ol>
       <p style="margin-top:26px">Vous dirigez une école doctorale ou un programme de formation ? Je propose aussi des <a href="ateliers.html">ateliers sur le code de recherche</a>.</p>
     </div>
   </section>
@@ -272,17 +274,18 @@
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
-    <div class="links">
-      <a href="cas-clients.html">Cas clients</a>
-      <a href="publier-son-code.html">Publier son code</a>
-      <a href="plugins-open-ephys.html">Plugins Open Ephys</a>
-      <a href="ateliers.html">Ateliers</a>
-      <a href="blog.html">Blog</a>
-      <a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a>
-      <a href="https://github.com/MarineChap">GitHub</a>
-      <a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a>
-      <a href="mailto:marine@codingresearcher.com">E-mail</a>
-    </div>
+    <ul class="links">
+      <li><a href="cas-clients.html">Cas clients</a></li>
+      <li><a href="publier-son-code.html">Publier son code</a></li>
+      <li><a href="plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="ateliers.html">Ateliers</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
   </div>
 </footer>
 </body>
