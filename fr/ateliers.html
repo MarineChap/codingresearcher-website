@@ -25,19 +25,43 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Accueil",
-      "item": "https://codingresearcher.com/fr/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://codingresearcher.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ateliers",
+          "item": "https://codingresearcher.com/fr/ateliers.html"
+        }
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Ateliers",
-      "item": "https://codingresearcher.com/fr/ateliers.html"
+      "@type": "Service",
+      "name": "Ateliers code de recherche pour écoles doctorales",
+      "provider": {
+        "@type": "Person",
+        "@id": "https://codingresearcher.com/#marine-guyot",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "areaServed": [
+        "France",
+        "Belgique",
+        "Suisse",
+        "Europe"
+      ],
+      "availableLanguage": [
+        "anglais",
+        "français"
+      ]
     }
   ]
 }

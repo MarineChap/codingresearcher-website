@@ -18,6 +18,17 @@ RewriteRule ^how-to-create-a-good-documentation-for-your-lab-?/?$ /blog/lab-docu
 RewriteRule ^setup-a-closed-loop-experiment/?$ /blog/closed-loop-experiments.html [R=301,L]
 RewriteRule ^experimentalsoftproject/?$ /blog/behive-behavior-control.html [R=301,L]
 
+# Assistants IA : la même page en markdown pour qui demande « Accept: text/markdown »
+# (fichiers créés par _outils/construire_robots.py ; le dossier n'est pas accessible directement)
+RewriteCond %{THE_REQUEST} \s/+_markdown
+RewriteCond %{REQUEST_URI} ^/+_markdown
+RewriteRule ^ - [R=404,L]
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^(fr/|blog/)?(index\.html)?$ /_markdown/$1index.md [L]
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteCond %{DOCUMENT_ROOT}/_markdown/$1.md -f
+RewriteRule ^([a-z0-9/-]+?)(\.html)?/?$ /_markdown/$1.md [L]
+
 # Adresses sans « .html » : /use-cases sert use-cases.html
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
@@ -41,6 +52,15 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{DOCUMENT_ROOT}/blog/$1.html -f
 RewriteRule ^blog/([a-z0-9-]+)/?$ /blog/$1.html [L]
+
+# Types de fichiers, et « Vary » pour ne pas mélanger les versions HTML et markdown dans les caches
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|md)$">
+    Header append Vary Accept
+  </FilesMatch>
+</IfModule>
 
 # Cache des fichiers statiques
 <IfModule mod_expires.c>

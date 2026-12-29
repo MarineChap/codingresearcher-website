@@ -1,0 +1,50 @@
+# CodingResearcher
+
+> CodingResearcher is the freelance practice of Marine Guyot, a research software engineer based in France. She works with research labs and with spinoffs created from lab work: research code that is reproducible, reliable and maintainable, in Python and C++. She also audits website accessibility for anyone who has a website.
+
+- Typical work: merging diverging versions of a lab's code, preparing the code of a paper for publication, turning a script into a tool a whole group can use, real-time neuroscience software and custom Open Ephys plugins.
+- Format: short, scoped assignments, from a few days to a few weeks, done remotely for labs in France, Belgium, Switzerland, the rest of Europe and the United States. The first look at the code is free.
+- AI and confidentiality: cloud AI is used only if the client agrees; otherwise the work is done with local models.
+- Workshops on research code for doctoral schools and research teams.
+- Accessibility audits: WCAG 2.1 AA and EN 301 549, using the 106 criteria of the French RGAA, with fixes on request. Marine Guyot is not a certified RGAA auditor, and says so.
+- The website is in English and in French. Contact: marine@codingresearcher.com
+
+## Pages
+
+- [Freelance Research Software Engineer](https://codingresearcher.com/): Marine Guyot, freelance research software engineer. Reproducible, reliable research code in Python and C++ for labs and spinoffs, from shared code to publication.
+- [Use-Cases: Research Software for Labs](https://codingresearcher.com/use-cases.html): Lab code reconciled, an Open Ephys plugin for a new probe, an embedded system for an RNA-sequencing instrument: research software built for EPFL, NERF and CNRS.
+- [Publishing Your Research Code: Journal Policies & Checklist](https://codingresearcher.com/publish-your-code.html): What Nature Portfolio and PLOS require for the code behind your paper, a 10-point checklist, and an example code availability statement.
+- [Research Code Workshops for PhD Students](https://codingresearcher.com/workshops.html): Workshops for doctoral schools and research teams: publishing the code of your paper, from AI proof of concept to solid code, design patterns for research.
+- [Marine Guyot | Research Software Engineer](https://codingresearcher.com/marine-guyot.html): Marine Guyot, freelance research software engineer since 2023: embedded systems engineer by training, then real-time neuroscience software at NERF/imec.
+- [Custom Open Ephys Plugin Development](https://codingresearcher.com/open-ephys-plugins.html): Need your probe, hardware or real-time algorithm inside Open Ephys? Custom Open Ephys plugins in C++, by an engineer who builds them for neuroscience labs.
+- [Blog: research software in the lab](https://codingresearcher.com/blog/): Articles on research software in labs: how lab software is born, lab documentation, closed-loop experiments, accessibility.
+- [Site map](https://codingresearcher.com/site-map.html): All the pages of the CodingResearcher website.
+- [Website Accessibility Audit (WCAG, EN 301 549)](https://codingresearcher.com/accessibility-audit.html): Accessibility audit of your website against WCAG 2.1 AA and the European standard EN 301 549. Clear priorities, fixes if you want them. Free first look.
+
+## Articles
+
+- [The story of how software is created in a lab](https://codingresearcher.com/blog/how-lab-software-is-born.html): How a side project by a PhD student becomes the lab's software, and what happens when one person is left maintaining it.
+- [How to create a good documentation for your lab?](https://codingresearcher.com/blog/lab-documentation.html): Who reads your lab's documentation, how to organise it (how-to, tutorials, API), and how to keep it up to date automatically.
+- [Setup a closed-loop experiment](https://codingresearcher.com/blog/closed-loop-experiments.html): Open Ephys, Falcon or custom software: how to choose a platform for real-time, closed-loop neuroscience experiments.
+- [Task-based behavior control experiment](https://codingresearcher.com/blog/behive-behavior-control.html): BeHive, the maze automation software built for the Kloosterman lab: a plugin system, a state-transition task model and three researchers running experiments in parallel.
+- [Accessibility belongs at the start of a project](https://codingresearcher.com/blog/accessibility-from-the-start.html): How I ended up exploring web accessibility, and why it is now one of the first questions I ask when a project starts.
+
+## Pages en français
+
+- [Ingénieure logiciel de recherche freelance](https://codingresearcher.com/fr/): Marine Guyot, ingénieure logiciel de recherche freelance. Du code de recherche reproductible et fiable en Python et C++, pour les labos et les spinoffs.
+- [Cas clients en logiciel de recherche](https://codingresearcher.com/fr/cas-clients.html): Du code de labo réconcilié, un plugin Open Ephys pour une nouvelle sonde, un système embarqué pour un instrument de séquençage : des logiciels pour l'EPFL, le NERF et le CNRS.
+- [Publier le code de son article : revues et check-list](https://codingresearcher.com/fr/publier-son-code.html): Ce que Nature Portfolio et PLOS exigent pour le code de votre article, une check-list en 10 points et un exemple de déclaration de disponibilité du code.
+- [Ateliers code de recherche pour doctorants](https://codingresearcher.com/fr/ateliers.html): Ateliers pour écoles doctorales et équipes de recherche : publier le code de son article, passer d'un POC fait avec l'IA à un code solide, bonnes pratiques de conception.
+- [Marine Guyot | Ingénieure logiciel de recherche](https://codingresearcher.com/fr/marine-guyot.html): Marine Guyot, ingénieure logiciel de recherche freelance depuis 2023 : ingénieure en systèmes embarqués, puis logiciels de neurosciences en temps réel au NERF/imec.
+- [Plugins Open Ephys sur mesure](https://codingresearcher.com/fr/plugins-open-ephys.html): Votre sonde, votre matériel ou votre algorithme temps réel dans Open Ephys ? Des plugins Open Ephys sur mesure en C++, par une ingénieure qui en construit pour des labos.
+- [Blog : le logiciel de recherche au labo](https://codingresearcher.com/fr/blog.html): Articles sur le logiciel de recherche au labo : comment naît le logiciel d'un labo, la documentation, la boucle fermée, l'accessibilité.
+- [Plan du site](https://codingresearcher.com/fr/plan-du-site.html): Toutes les pages du site CodingResearcher.
+- [Audit d'accessibilité de site web (RGAA)](https://codingresearcher.com/fr/audit-accessibilite.html): Audit d'accessibilité de votre site selon le RGAA : clavier, lecteur d'écran, contrastes, petit écran. Priorités claires, corrections, premier regard gratuit.
+
+## Articles en français
+
+- [Une expérience de contrôle du comportement par tâches](https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html): BeHive, le logiciel d'automatisation de labyrinthe du labo Kloosterman : système de plugins, tâches en graphe d'états, trois chercheurs en parallèle.
+- [Comment naît un logiciel dans un labo](https://codingresearcher.com/fr/blog/comment-nait-un-logiciel-de-labo.html): Comment le petit outil d'un doctorant devient le logiciel du labo, et ce qui arrive quand une seule personne le maintient.
+- [Comment créer une bonne documentation pour votre labo ?](https://codingresearcher.com/fr/blog/documentation-de-labo.html): Qui lit la documentation de votre labo, comment l'organiser (how-to, tutoriels, API) et comment la tenir à jour automatiquement.
+- [Mettre en place une expérience en boucle fermée](https://codingresearcher.com/fr/blog/experiences-en-boucle-fermee.html): Open Ephys, Falcon ou logiciel sur mesure : choisir une plateforme pour des expériences de neurosciences en boucle fermée.
+- [L'accessibilité, ça se pense dès le début d'un projet](https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html): Comment je me suis retrouvée à explorer l'accessibilité, et pourquoi elle fait maintenant partie de mes premières questions quand un projet commence.

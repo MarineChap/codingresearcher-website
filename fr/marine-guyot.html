@@ -25,19 +25,63 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Accueil",
-      "item": "https://codingresearcher.com/fr/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://codingresearcher.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "À propos",
+          "item": "https://codingresearcher.com/fr/marine-guyot.html"
+        }
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "À propos",
-      "item": "https://codingresearcher.com/fr/marine-guyot.html"
+      "@type": "Person",
+      "@id": "https://codingresearcher.com/#marine-guyot",
+      "name": "Marine Guyot",
+      "jobTitle": "Ingénieure logiciel de recherche freelance",
+      "url": "https://codingresearcher.com/marine-guyot.html",
+      "image": "https://codingresearcher.com/assets/marine-guyot.jpg",
+      "email": "marine@codingresearcher.com",
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://codingresearcher.com/#codingresearcher",
+        "name": "CodingResearcher",
+        "url": "https://codingresearcher.com/"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Grenoble INP - Esisar"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "KU Leuven"
+        }
+      ],
+      "knowsAbout": [
+        "Ingénierie logicielle de recherche",
+        "Recherche reproductible",
+        "Python",
+        "C++",
+        "Open Ephys",
+        "Logiciels de neurosciences",
+        "Systèmes embarqués",
+        "Accessibilité web (RGAA, WCAG)"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/marine-guyot-01a708a9/",
+        "https://github.com/MarineChap",
+        "https://bsky.app/profile/marine-cr.bsky.social"
+      ]
     }
   ]
 }

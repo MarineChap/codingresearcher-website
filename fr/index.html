@@ -23,26 +23,55 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css?v=20261229">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "CodingResearcher",
-    "url": "https://codingresearcher.com/fr/",
-    "email": "marine@codingresearcher.com",
-    "inLanguage": "fr",
-    "areaServed": ["France", "Belgique", "Suisse", "Europe", "États-Unis"],
-    "description": "Ingénierie logicielle de recherche en freelance pour les laboratoires et les spinoffs : du code de recherche reproductible, fiable et maintenable en Python et C++.",
-    "founder": {
-      "@type": "Person",
-      "name": "Marine Guyot",
-      "jobTitle": "Ingénieure logiciel de recherche freelance",
-      "sameAs": [
-        "https://www.linkedin.com/in/marine-guyot-01a708a9/",
-        "https://github.com/MarineChap",
-        "https://bsky.app/profile/marine-cr.bsky.social"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://codingresearcher.com/#codingresearcher",
+      "name": "CodingResearcher",
+      "url": "https://codingresearcher.com/",
+      "email": "marine@codingresearcher.com",
+      "areaServed": [
+        "France",
+        "Belgique",
+        "Suisse",
+        "Europe",
+        "États-Unis"
+      ],
+      "description": "Ingénierie logicielle de recherche en freelance pour les laboratoires et les spinoffs : du code de recherche reproductible, fiable et maintenable en Python et C++.",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://codingresearcher.com/#marine-guyot",
+        "name": "Marine Guyot",
+        "jobTitle": "Ingénieure logiciel de recherche freelance",
+        "sameAs": [
+          "https://www.linkedin.com/in/marine-guyot-01a708a9/",
+          "https://github.com/MarineChap",
+          "https://bsky.app/profile/marine-cr.bsky.social"
+        ],
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "knowsLanguage": [
+        "en",
+        "fr"
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://codingresearcher.com/#website",
+      "name": "CodingResearcher",
+      "url": "https://codingresearcher.com/",
+      "inLanguage": [
+        "en",
+        "fr"
+      ],
+      "publisher": {
+        "@id": "https://codingresearcher.com/#codingresearcher"
+      }
     }
-  }
+  ]
+}
   </script>
 </head>
 <body>

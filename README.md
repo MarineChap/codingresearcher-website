@@ -81,7 +81,7 @@ Pousser la branche `main` sur GitHub (`MarineChap/codingresearcher-website`) met
 4. Vérifier en ligne les pages modifiées.
 
 À savoir :
-- **`_outils/` n'est pas dans le dépôt** (`.gitignore`) : les scripts du blog n'existent que sur ton ordinateur, pense à les sauvegarder.
+- **`_outils/` n'est pas dans le dépôt** (`.gitignore`) : les scripts du blog, des robots et d'IndexNow n'existent que sur ton ordinateur, pense à les sauvegarder.
 - **`tmc-29ae5f7f/`** est une application à part, protégée par mot de passe. Sa configuration et les images envoyées restent sur le serveur, hors du dépôt.
 - **Ce `README.md`** arrive aussi sur le serveur, mais `.htaccess` le bloque (erreur 404).
 
@@ -108,6 +108,20 @@ Le fichier `.htaccess` gère : HTTPS et domaine sans « www », redirection des 
 4. Menu **Inspection de l'URL** : coller chaque adresse et cliquer sur **Demander une indexation**, en commençant par l'accueil, puis Publishing your code, Open Ephys plugins, Use-cases, et leurs versions françaises (`/fr/`, `/fr/publier-son-code.html`…).
 5. Après quelques jours, regarder le rapport **Pages** pour voir ce qui est indexé.
 6. Même chose, si tu veux, dans **Bing Webmaster Tools** (il peut importer la configuration de Search Console).
+
+## Robots et assistants IA — fait le 2026-12-29
+Même méthode que pour DysAdapt.
+
+- **`robots.txt`** : tout est ouvert. `Content-Signal` dit oui à la recherche et aux réponses des assistants, non à l'entraînement des modèles.
+- **`llms.txt`** : présentation du site et liste des pages pour les assistants IA.
+- **Pages en markdown** : un robot qui demande `Accept: text/markdown` reçoit le texte de la page sans mise en forme, à la même adresse. Les fichiers sont dans `_markdown/`, qui n'est pas accessible directement.
+- **Données structurées** : la même identité (`@id`) pour toi, CodingResearcher et le site sur toutes les pages, et `FAQPage` sur les deux pages d'audit.
+- **IndexNow** : prévient Bing et d'autres moteurs, mais pas Google, qu'une page a changé. La clé, publique, est dans `e2ce3b1141a20ea72aa4b925b452767f.txt` : ne pas supprimer ce fichier.
+
+Après chaque modification de page :
+1. Changer sa date dans `sitemap.xml`.
+2. Lancer `python3 _outils/construire_robots.py` (après `construire_blog.py` si le blog a changé), puis commiter.
+3. Une fois le site en ligne, prévenir Bing : `node _outils/indexnow.mjs --since AAAA-MM-JJ` affiche la liste, et `--send` en plus l'envoie.
 
 ## Ce qui aide le référencement hors du site
 - Mettre `https://codingresearcher.com` en lien sur ton profil **GitHub** (déjà le cas), **LinkedIn** (section Coordonnées et À la une) et **Bluesky**.
