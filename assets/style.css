@@ -547,3 +547,24 @@ p.kicker { margin: 0 0 18px; }
 /* Plan du site */
 .site-map ul { margin: 0; padding-left: 22px; }
 .site-map li { padding: 4px 0; }
+
+/* ---------- Téléphone ---------- */
+@media (max-width: 640px) {
+  /* Tableau des revues : une fiche par revue au lieu de trois colonnes étroites.
+     Les rôles ARIA dans le HTML gardent le tableau pour les lecteurs d'écran. */
+  table, tbody, tbody tr, tbody th, tbody td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  tbody tr { padding: 16px 18px; border-bottom: 1px solid var(--mint); }
+  tbody tr:last-child { border-bottom: 0; }
+  tbody th, tbody td { padding: 0; border: 0; }
+  tbody th { font-weight: 700; margin-bottom: 6px; }
+  tbody td[data-label] { margin-top: 8px; color: var(--slate-dark); }
+  tbody td[data-label]::before { content: attr(data-label) " "; font-weight: 700; }
+
+  /* Schéma de l'accueil : textes lisibles malgré la réduction */
+  .branches .label, .branches .label-final { font-size: 15px; }
+  .branches .label:nth-of-type(3), .branches .label:nth-of-type(4) { transform: translateY(-10px); }
+  .branches .label-final { transform: translateX(-6px); }
+
+  .page-hero p.kicker { font-size: .82rem; }
+}
