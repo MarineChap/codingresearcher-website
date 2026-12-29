@@ -26,8 +26,9 @@ Site statique (HTML + CSS, sans outil de build), créé le 2026-09-30 à partir 
 | `workshops.html` | Ateliers pour écoles doctorales, enseignement (3 ans d'Arduino en master) et talks passés, sans lien vers la vidéo EuroPython |
 | `marine-guyot.html` | À propos : parcours, open source, publication, usage de l'IA |
 | `open-ephys-plugins.html` | Page de référencement : développement de plugins Open Ephys (niche où tu as de vraies références) |
-| `blog/`, `fr/blog/` | Blog : les 4 articles de l'ancien site (textes d'origine en anglais, traduction française) et leurs index (`blog/index.html`, `fr/blog.html`) |
-| `_outils/construire_blog.py` | Génère les pages du blog. Pour ajouter un article : une entrée dans `ARTICLES`, puis `python3 _outils/construire_blog.py`. Hors du dépôt, jamais en ligne |
+| `accessibility-audit.html` | Offre d'audit d'accessibilité, pour toute personne qui a un site. Volontairement hors du menu : liens dans l'accueil, le bas de page, le plan du site et l'article du blog |
+| `blog/`, `fr/blog/` | Blog : l'article sur l'accessibilité (29/12/2026) et les 4 articles de l'ancien site (textes d'origine en anglais, traduction française) et leurs index (`blog/index.html`, `fr/blog.html`) |
+| `_outils/construire_blog.py` | Génère les pages du blog. Pour ajouter un article : une entrée dans `ARTICLES`, et une dans `ARTICLES_FR` (`articles_fr.py`), puis `python3 _outils/construire_blog.py`. Une clé `contact` remplace le bloc contact de bas de page. Hors du dépôt, jamais en ligne |
 | `site-map.html`, `fr/plan-du-site.html` | Plan du site, créé par `_outils/construire_blog.py` : pour ajouter une page, compléter la liste dans la fonction `plan()` |
 | `robots.txt`, `sitemap.xml` | Référencement |
 | `.htaccess`, `404.html` | Redirections, HTTPS, page d'erreur (hébergement Hostinger) |
@@ -41,6 +42,7 @@ Langues : **anglais** (racine du site) et **français** (dossier `fr/`), ajouté
 | `publish-your-code.html` | `fr/publier-son-code.html` |
 | `open-ephys-plugins.html` | `fr/plugins-open-ephys.html` |
 | `workshops.html` | `fr/ateliers.html` |
+| `accessibility-audit.html` | `fr/audit-accessibilite.html` |
 | `marine-guyot.html` | `fr/marine-guyot.html` |
 | `site-map.html` | `fr/plan-du-site.html` |
 
@@ -93,7 +95,7 @@ Le fichier `.htaccess` gère : HTTPS et domaine sans « www », redirection des 
 - Adresse canonique sur chaque page, balises Open Graph et Twitter pour les partages LinkedIn et Bluesky.
 - Données structurées (JSON-LD) : `ProfessionalService` sur l'accueil, `Person` sur À propos, `Article` sur Publishing your code, `Service` sur Workshops et Open Ephys, fil d'Ariane sur les sous-pages.
 - Maillage interne : liens entre les cas clients, la page Open Ephys et la page Publishing ; liens vers toutes les pages dans le pied de page.
-- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (24 pages) et `robots.txt`.
+- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (28 pages) et `robots.txt`.
 
 **Pages pensées pour être trouvées**
 - `publish-your-code.html` répond à ce que cherche un chercheur au moment de publier (politiques PLOS et Nature, liste de vérification, déclaration « Code availability »).

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessibility belongs at the start of a project | CodingResearcher</title>
+  <meta name="description" content="How I ended up exploring web accessibility, and why it is now one of the first questions I ask when a project starts.">
+  <link rel="canonical" href="https://codingresearcher.com/blog/accessibility-from-the-start.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/accessibility-from-the-start.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/accessibility-from-the-start.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:title" content="Accessibility belongs at the start of a project | CodingResearcher">
+  <meta property="og:description" content="How I ended up exploring web accessibility, and why it is now one of the first questions I ask when a project starts.">
+  <meta property="og:url" content="https://codingresearcher.com/blog/accessibility-from-the-start.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=20261229">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Accessibility belongs at the start of a project",
+      "description": "How I ended up exploring web accessibility, and why it is now one of the first questions I ask when a project starts.",
+      "datePublished": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/blog/accessibility-from-the-start.html",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://codingresearcher.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Accessibility belongs at the start of a project",
+          "item": "https://codingresearcher.com/blog/accessibility-from-the-start.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../use-cases.html">Use-cases</a></li>
+        <li><a href="../publish-your-code.html">Publishing your code</a></li>
+        <li><a href="../workshops.html">Workshops</a></li>
+        <li><a href="../blog/index.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">About me</a></li>
+        <li><a class="lang" href="../fr/blog/penser-l-accessibilite-des-le-debut.html" hreflang="fr" lang="fr">FR<span class="sr-only"> – Version française</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="index.html" style="color:inherit">Blog</a> · Accessibility · 29 December 2026 · 4 min read</p>
+      <h1>Accessibility belongs at the start of a project</h1>
+      <p>I hadn't planned to look into this subject. Now I think it belongs in every new project, from day one.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>I didn't set out to work on accessibility. I set out to build <a href="https://dysadapt.com/">DysAdapt</a>, an app that adapts school worksheets for children with dyslexia, dyspraxia or ADHD. Along the way, I found myself exploring a question I had never really dug into: who can actually use what I build?</p>
+    <p>You might expect a tool made for these children to be accessible by nature. It isn't. A worksheet can be beautifully adapted and still leave a child with dyspraxia stuck, simply because the exercise only works by dragging labels with a mouse.</p>
+    <h2>One thing led to another</h2>
+    <p>I started on my own, with the standards: WCAG, the international guidelines, and the RGAA, the method used in France to check them, with its 106 criteria. Put like that, it doesn't sound like much fun. Then I came across <a href="https://rgaa-checker.com/a11y-quest" hreflang="fr">A11y Quest</a>, a small game (in French) where you face nine obstacles that some people meet on the web every day. Five minutes of it says more than a long speech, and I loved it.</p>
+    <p>I went on with a course, <em>Accessibility for EdTech Developers</em>, by InnovateEDU. And I started looking at the websites around me differently, starting with my own.</p>
+    <h2>What changed the way I look at it</h2>
+    <p>The first surprise came from listening to DysAdapt with a screen reader, the software that reads the screen aloud to people who can't see it. I typed a wrong password:</p>
+    <div class="personas">
+      <div class="persona"><h3 class="persona-name">On screen</h3><p>An error message appears in the form.</p></div>
+      <div class="persona"><h3 class="persona-name">In the headphones</h3><p>Nothing. You wait, without knowing why you are not logged in.</p></div>
+    </div>
+    <p>The page looked perfectly fine. I would never have found the problem by looking at it.</p>
+    <p>The second surprise was this website. I had reviewed it in September and thought it was in good shape. The full audit found <strong>18 failed criteria</strong>: titles that only looked like titles, a page that scrolled sideways on a phone, image descriptions that were far too long.</p>
+    <p>There was no ill will in it. These are simply questions we don't think to ask at the beginning.</p>
+    <h2>Take town halls</h2>
+    <p>Thinking about town halls is what made me see how much is at stake. Signing a child up for school meals, booking an appointment for an identity card, finding the opening hours: more and more of this goes through their website. When an online shop is unusable, you pick another one. You can't pick another town hall.</p>
+    <p>Across the European Union, the websites of public sector bodies <a href="https://digital-strategy.ec.europa.eu/en/policies/web-accessibility">have to be accessible</a> and publish an accessibility statement. But a small town doesn't always have someone to follow the subject, and its website is often built by an outside supplier. If accessibility isn't written into the order, it is likely to be forgotten.</p>
+    <p>Adding a tool on top afterwards doesn't solve it either. The European Commission puts it simply: “It is best to fix accessibility issues at their source.”</p>
+    <h2>Afterwards, it is harder</h2>
+    <p>That is what I take away from all this. Most of these defects would have cost almost nothing if someone had asked the question on day one.</p>
+    <p>A colour with enough contrast, chosen at the start, is right on every page. An exercise designed to work without dragging doesn't need to be redesigned. Later on, you have to go back over what already exists. In DysAdapt, new PDF worksheets now carry the structure a screen reader needs, but the older ones don't: they have to be generated again.</p>
+    <p>It reminds me of something I know well from research labs: reproducibility. Easy to plan at the beginning, painful to add the week before publication.</p>
+    <h2>The questions I now ask on day one</h2>
+    <ul>
+      <li>Can everything be done with the keyboard, without a mouse?</li>
+      <li>What does the page say to someone who can't see it?</li>
+      <li>Is any information given by colour alone?</li>
+      <li>Is it still readable when enlarged, or on a small phone?</li>
+      <li>Are the words simple, and the instructions short?</li>
+      <li>Who will try it, among the people concerned?</li>
+    </ul>
+    <p>None of them requires an expert. They just need to be on the table when the project starts, alongside the budget, the deadline and the choice of technology.</p>
+    <p>And this isn't only about public services. Since 28 June 2025, the <a href="https://eur-lex.europa.eu/eli/dir/2019/882/oj/eng">European Accessibility Act</a> has also covered services sold to consumers, such as online shops, banking and e-books, with an exemption for very small service companies.</p>
+    <p>Beyond the law, it is everywhere. In a lab, it is a red and green figure that a colour-blind colleague can't read, an experiment interface that only works with a mouse, or an online questionnaire that excludes some of the participants without anyone noticing.</p>
+    <h2>And now?</h2>
+    <p>I'm still learning. I'm self-taught on these standards, and an AI assistant helps me with the measurements and the screen reader sessions. It sometimes gets things wrong, so I check every finding.</p>
+    <p>But I enjoy this work, and it is close to what I have always done: making software work for someone other than the person who wrote it. So I now offer it to anyone who has a website, whether it is brand new or ten years old: <a href="../accessibility-audit.html">see the accessibility audit</a>.</p>
+    <p class="article-back"><a href="index.html">← All articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Is your website usable by everyone?</h2>
+        <p>Send me its address. The first look is free.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Accessibility%20-%20first%20look">Email me</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <ul class="links">
+      <li><a href="../use-cases.html">Use-cases</a></li>
+      <li><a href="../publish-your-code.html">Publishing your code</a></li>
+      <li><a href="../open-ephys-plugins.html">Open Ephys plugins</a></li>
+      <li><a href="../workshops.html">Workshops</a></li>
+      <li><a href="../accessibility-audit.html">Accessibility audit</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../site-map.html">Site map</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">Email</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

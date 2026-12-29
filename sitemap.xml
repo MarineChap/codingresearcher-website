@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://codingresearcher.com/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/"/>
   </url>
   <url>
     <loc>https://codingresearcher.com/fr/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/"/>
@@ -86,11 +86,11 @@
   </url>
   <url>
     <loc>https://codingresearcher.com/blog/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://codingresearcher.com/fr/blog.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://codingresearcher.com/blog/how-lab-software-is-born.html</loc>
@@ -137,5 +137,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/site-map.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/plan-du-site.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/site-map.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/accessibility-audit.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/accessibility-audit.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/audit-accessibilite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/accessibility-audit.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/audit-accessibilite.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/accessibility-audit.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/audit-accessibilite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/accessibility-audit.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/blog/accessibility-from-the-start.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/accessibility-from-the-start.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/accessibility-from-the-start.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/accessibility-from-the-start.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/accessibility-from-the-start.html"/>
   </url>
 </urlset>

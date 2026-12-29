@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L'accessibilité, ça se pense dès le début d'un projet | CodingResearcher</title>
+  <meta name="description" content="Comment je me suis retrouvée à explorer l'accessibilité, et pourquoi elle fait maintenant partie de mes premières questions quand un projet commence.">
+  <link rel="canonical" href="https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html">
+  <link rel="alternate" hreflang="en" href="https://codingresearcher.com/blog/accessibility-from-the-start.html">
+  <link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html">
+  <link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/blog/accessibility-from-the-start.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CodingResearcher">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="L'accessibilité, ça se pense dès le début d'un projet">
+  <meta property="og:description" content="Comment je me suis retrouvée à explorer l'accessibilité, et pourquoi elle fait maintenant partie de mes premières questions quand un projet commence.">
+  <meta property="og:url" content="https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html">
+  <meta property="og:image" content="https://codingresearcher.com/assets/marine-guyot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Lato:wght@400;700&family=Lobster&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css?v=20261229">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "L'accessibilité, ça se pense dès le début d'un projet",
+      "description": "Comment je me suis retrouvée à explorer l'accessibilité, et pourquoi elle fait maintenant partie de mes premières questions quand un projet commence.",
+      "datePublished": "2026-12-29",
+      "author": {
+        "@type": "Person",
+        "name": "Marine Guyot",
+        "url": "https://codingresearcher.com/fr/marine-guyot.html"
+      },
+      "mainEntityOfPage": "https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html",
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://codingresearcher.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://codingresearcher.com/fr/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "L'accessibilité, ça se pense dès le début d'un projet",
+          "item": "https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">CodingResearcher</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../cas-clients.html">Cas clients</a></li>
+        <li><a href="../publier-son-code.html">Publier son code</a></li>
+        <li><a href="../ateliers.html">Ateliers</a></li>
+        <li><a href="../blog.html" aria-current="page">Blog</a></li>
+        <li><a href="../marine-guyot.html">À propos</a></li>
+        <li><a class="lang" href="../../blog/accessibility-from-the-start.html" hreflang="en" lang="en">EN<span class="sr-only"> – English version</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker"><a href="../blog.html" style="color:inherit">Blog</a> · Accessibilité · 29 décembre 2026 · 4 min de lecture</p>
+      <h1>L'accessibilité, ça se pense dès le début d'un projet</h1>
+      <p>Je n'avais pas prévu d'explorer ce sujet. Aujourd'hui, je pense qu'il a sa place dans tout nouveau projet, dès le premier jour.</p>
+    </div>
+  </section>
+
+  <article class="article">
+
+    <p>Je ne suis pas partie de l'accessibilité. Je suis partie de <a href="https://dysadapt.com/">DysAdapt</a>, une application qui adapte les fiches scolaires pour les enfants dyslexiques, dyspraxiques ou avec un TDAH. En la développant, je me suis retrouvée à explorer une question que je n'avais jamais vraiment creusée : qui peut réellement se servir de ce que je construis ?</p>
+    <p>On pourrait croire qu'un outil fait pour ces enfants est accessible par nature. Ce n'est pas le cas. Une fiche peut être très bien adaptée et laisser un enfant dyspraxique bloqué, simplement parce que l'exercice ne marche qu'en faisant glisser des étiquettes à la souris.</p>
+    <h2>De fil en aiguille</h2>
+    <p>J'ai commencé seule, avec le RGAA, le référentiel français d'accessibilité : 106 critères. Dit comme ça, ça ne fait pas rêver. Puis je suis tombée sur <a href="https://rgaa-checker.com/a11y-quest">A11y Quest</a>, un petit jeu où l'on affronte neuf obstacles que certaines personnes rencontrent tous les jours sur le web. Cinq minutes en disent plus qu'un long discours, et j'ai adoré.</p>
+    <p>J'ai continué avec un cours, <em lang="en">Accessibility for EdTech Developers</em>, d'InnovateEDU. Et je me suis mise à regarder autrement les sites autour de moi, à commencer par le mien.</p>
+    <h2>Ce qui a changé mon regard</h2>
+    <p>La première surprise est venue en écoutant DysAdapt avec un lecteur d'écran, le logiciel qui lit l'écran à voix haute aux personnes qui ne le voient pas. J'ai tapé un mauvais mot de passe :</p>
+    <div class="personas">
+      <div class="persona"><h3 class="persona-name">À l'écran</h3><p>Un message d'erreur apparaît dans le formulaire.</p></div>
+      <div class="persona"><h3 class="persona-name">Dans le casque</h3><p>Rien. On attend, sans savoir pourquoi on n'est pas connecté.</p></div>
+    </div>
+    <p>La page avait l'air parfaitement normale. Je n'aurais jamais trouvé le problème en la regardant.</p>
+    <p>La deuxième surprise, c'est ce site. Je l'avais relu en septembre et je le croyais en bon état. L'audit complet a trouvé <strong>18 critères en défaut</strong> : des titres qui n'en avaient que l'apparence, une page qui défilait de côté sur téléphone, des descriptions d'images bien trop longues.</p>
+    <p>Il n'y avait là aucune mauvaise volonté. Ce sont juste des questions qu'on ne pense pas à se poser au départ.</p>
+    <h2>L'exemple des mairies</h2>
+    <p>C'est en pensant aux mairies que j'ai mesuré l'enjeu. Inscrire un enfant à la cantine, prendre rendez-vous pour une carte d'identité, trouver les horaires d'ouverture : tout cela passe de plus en plus par leur site. Quand une boutique en ligne est inutilisable, on en choisit une autre. On ne change pas de mairie.</p>
+    <p>Les sites publics doivent d'ailleurs respecter le RGAA et afficher leur niveau de conformité dès la page d'accueil. Mais une petite commune n'a pas forcément quelqu'un pour suivre le sujet, et son site est souvent confié à un prestataire. Si l'accessibilité n'est pas écrite dans la commande, elle risque fort d'être oubliée.</p>
+    <p>L'<a href="https://www.arcom.fr/nous-connaitre/nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/les-droits-des-personnes-handicapees/accessibilite-des-sites-et-des-services-numeriques">Arcom</a>, qui contrôle ces obligations, le dit clairement : les nouveaux services doivent être « conçus dès l'origine en intégrant l'accessibilité numérique ».</p>
+    <h2>Après coup, c'est plus difficile</h2>
+    <p>C'est ce que je retiens de tout ça. La plupart de ces défauts n'auraient presque rien coûté si quelqu'un avait posé la question le premier jour.</p>
+    <p>Une couleur assez contrastée, choisie au départ, est bonne sur toutes les pages. Un exercice pensé pour marcher sans glisser n'a pas besoin d'être repensé. Plus tard, il faut revenir sur tout ce qui existe déjà. Dans DysAdapt, les nouvelles fiches PDF contiennent maintenant la structure dont un lecteur d'écran a besoin, mais pas les anciennes : il faut les générer de nouveau.</p>
+    <p>Cela me rappelle un sujet que je connais bien dans les labos : la reproductibilité. Facile à prévoir au début, pénible à ajouter la semaine avant la publication.</p>
+    <h2>Les questions que je pose maintenant au premier jour</h2>
+    <ul>
+      <li>Peut-on tout faire au clavier, sans souris ?</li>
+      <li>Que dit la page à une personne qui ne la voit pas ?</li>
+      <li>Une information passe-t-elle seulement par la couleur ?</li>
+      <li>Est-ce encore lisible en agrandissant, ou sur un petit téléphone ?</li>
+      <li>Les mots sont-ils simples, et les consignes courtes ?</li>
+      <li>Qui va l'essayer, parmi les personnes concernées ?</li>
+    </ul>
+    <p>Aucune ne demande de faire appel à un expert. Il faut seulement qu'elles soient sur la table quand le projet démarre, à côté du budget, du délai et du choix des technologies.</p>
+    <p>Et cela ne concerne pas que les services publics. Dans un labo, c'est une figure en rouge et vert qu'un collègue daltonien ne peut pas lire, une interface d'expérience qui ne marche qu'à la souris, ou un questionnaire en ligne qui écarte une partie des participants sans que personne s'en aperçoive.</p>
+    <h2>Et maintenant ?</h2>
+    <p>Je continue d'apprendre. Je suis autodidacte sur le RGAA, et un assistant IA m'aide pour les mesures et les essais au lecteur d'écran. Il se trompe parfois, alors je vérifie chaque constat.</p>
+    <p>Mais ce travail me plaît, et il est proche de ce que j'ai toujours fait : faire marcher un logiciel pour d'autres personnes que celle qui l'a écrit. Je le propose donc à toute personne qui a un site, qu'il soit tout neuf ou qu'il ait dix ans : <a href="../audit-accessibilite.html">voir l'audit d'accessibilité</a>.</p>
+    <p class="article-back"><a href="../blog.html">← Tous les articles</a></p>
+  </article>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Votre site est-il utilisable par tout le monde ?</h2>
+        <p>Envoyez-moi son adresse. Le premier regard est gratuit.</p>
+        <p><a class="btn btn-light" href="mailto:marine@codingresearcher.com?subject=Accessibilit%C3%A9%20-%20premier%20regard">M'écrire</a></p>
+        <p class="email">marine@codingresearcher.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Marine Guyot · CodingResearcher · Taluyers, France</p>
+    <ul class="links">
+      <li><a href="../cas-clients.html">Cas clients</a></li>
+      <li><a href="../publier-son-code.html">Publier son code</a></li>
+      <li><a href="../plugins-open-ephys.html">Plugins Open Ephys</a></li>
+      <li><a href="../ateliers.html">Ateliers</a></li>
+      <li><a href="../audit-accessibilite.html">Audit d'accessibilité</a></li>
+      <li><a href="../blog.html">Blog</a></li>
+      <li><a href="../plan-du-site.html">Plan du site</a></li>
+      <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
+      <li><a href="https://github.com/MarineChap">GitHub</a></li>
+      <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>
+      <li><a href="mailto:marine@codingresearcher.com">E-mail</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
