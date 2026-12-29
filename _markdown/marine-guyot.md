@@ -24,7 +24,7 @@ I use AI assistants in my work, with confidentiality first: Claude only when the
 - 2023 → today**Freelance research software engineer**, CodingResearcher. Labs in Switzerland, Belgium and France, and spinoffs. [Use-cases](https://codingresearcher.com/use-cases.html)
 - 3 years**Teaching**: Arduino and embedded systems courses for master's students at ESME and CSB School. [Workshops](https://codingresearcher.com/workshops.html)
 - 2019 → 2023**Software engineer, Kloosterman lab**, NERF / imec, Leuven. Real-time closed-loop neuroscience (Falcon, Open Ephys, Neuropixels), analysis tools, CI/CD.
-- 2018 → 2019**Postgraduate studies in biomedical engineering**, KU Leuven. Signal processing, cell biology, physiology; a MATLAB application with the spin-off VIPUN Medical.
+- 2018 → 2019**Biomedical engineering courses**, as an auditing student, KU Leuven. Signal processing, cell biology, physiology; a MATLAB application with the spin-off VIPUN Medical.
 - 2017 → 2018**Algorithm engineer**, Alten Technology, Troy, Michigan.
 - 2014 → 2017**Apprentice research engineer, Groupe PSA**, Research & Innovation. Software and hardware architecture of a robotic platform to validate autonomous-vehicle algorithms.
 - 2012 → 2017**Engineering degree in embedded systems**, ESISAR, Grenoble INP. “Student of the Year 2015” award from EDF.

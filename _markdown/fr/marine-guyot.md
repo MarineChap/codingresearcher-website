@@ -24,7 +24,7 @@ J'utilise des assistants d'IA dans mon travail, avec la confidentialité comme p
 - 2023 → aujourd'hui**Ingénieure logiciel de recherche freelance**, CodingResearcher. Des labos en Suisse, en Belgique et en France, et des spinoffs. [Cas clients](https://codingresearcher.com/fr/cas-clients.html)
 - 3 ans**Enseignement** : cours d'Arduino et de systèmes embarqués pour des étudiants de niveau master, à l'ESME et à la CSB School. [Ateliers](https://codingresearcher.com/fr/ateliers.html)
 - 2019 → 2023**Ingénieure logiciel, labo Kloosterman**, NERF / imec, Louvain. Neurosciences en boucle fermée et en temps réel (Falcon, Open Ephys, Neuropixels), outils d'analyse, intégration continue.
-- 2018 → 2019**Études post-master en ingénierie biomédicale**, KU Leuven. Traitement du signal, biologie cellulaire, physiologie ; une application MATLAB avec la spin-off VIPUN Medical.
+- 2018 → 2019**Cours d'ingénierie biomédicale**, en auditrice libre, KU Leuven. Traitement du signal, biologie cellulaire, physiologie ; une application MATLAB avec la spin-off VIPUN Medical.
 - 2017 → 2018**Ingénieure algorithmes**, Alten Technology, Troy, Michigan.
 - 2014 → 2017**Ingénieure de recherche en alternance, Groupe PSA**, Recherche & Innovation. Architecture logicielle et matérielle d'une plateforme robotique pour valider des algorithmes de véhicules autonomes.
 - 2012 → 2017**Diplôme d'ingénieure en systèmes embarqués**, Esisar, Grenoble INP. Prix « Student of the Year 2015 » décerné par EDF.
