@@ -17,7 +17,7 @@ To accommodate the diverse requirements of individual experimenters, a crucial f
 
 [Repository](https://bitbucket.org/kloostermannerflab/fklab-controller-lab/src/master/) · [Documentation](https://fklab-controller-lab-doc.readthedocs.io/en/latest/)
 
-![Diagram of the BeHive architecture (description below)](https://codingresearcher.com/assets/blog/behive-architecture.jpg)
+![Diagram of the BeHive architecture (description below)](https://codingresearcher.com/assets/blog/behive-architecture.png)
 
 BeHive architecture: dashboard, task data, task logic and hardware layers.
 

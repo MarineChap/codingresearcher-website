@@ -17,7 +17,7 @@ Pour répondre aux besoins propres à chaque expérimentateur, la première éta
 
 [Dépôt](https://bitbucket.org/kloostermannerflab/fklab-controller-lab/src/master/) · [Documentation](https://fklab-controller-lab-doc.readthedocs.io/en/latest/) (en anglais)
 
-![Schéma de l'architecture de BeHive (description ci-dessous)](https://codingresearcher.com/assets/blog/behive-architecture.jpg)
+![Schéma de l'architecture de BeHive (description ci-dessous)](https://codingresearcher.com/assets/blog/behive-architecture.png)
 
 Architecture de BeHive : tableau de bord, données de la tâche, logique de la tâche et matériel.
 
