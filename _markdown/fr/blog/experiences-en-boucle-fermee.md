@@ -1,5 +1,5 @@
 ---
-title: "Mettre en place une expérience en boucle fermée | CodingResearcher"
+title: "Mettre en place une expérience en boucle fermée"
 description: "Open Ephys, Falcon ou logiciel sur mesure : choisir une plateforme pour des expériences de neurosciences en boucle fermée."
 url: "https://codingresearcher.com/fr/blog/experiences-en-boucle-fermee.html"
 lang: "fr"

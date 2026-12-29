@@ -1,5 +1,5 @@
 ---
-title: "Comment créer une bonne documentation pour votre labo ? | CodingResearcher"
+title: "Comment créer une bonne documentation pour votre labo ?"
 description: "Qui lit la documentation de votre labo, comment l'organiser (how-to, tutoriels, API) et comment la tenir à jour automatiquement."
 url: "https://codingresearcher.com/fr/blog/documentation-de-labo.html"
 lang: "fr"

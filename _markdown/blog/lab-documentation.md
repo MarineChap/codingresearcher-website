@@ -1,5 +1,5 @@
 ---
-title: "How to create a good documentation for your lab? | CodingResearcher"
+title: "How to create a good documentation for your lab?"
 description: "Who reads your lab's documentation, how to organise it (how-to, tutorials, API), and how to keep it up to date automatically."
 url: "https://codingresearcher.com/blog/lab-documentation.html"
 lang: "en"

@@ -1,5 +1,5 @@
 ---
-title: "L'accessibilité, ça se pense dès le début d'un projet | CodingResearcher"
+title: "L'accessibilité, ça se pense dès le début d'un projet"
 description: "Comment je me suis retrouvée à explorer l'accessibilité, et pourquoi elle fait maintenant partie de mes premières questions quand un projet commence."
 url: "https://codingresearcher.com/fr/blog/penser-l-accessibilite-des-le-debut.html"
 lang: "fr"

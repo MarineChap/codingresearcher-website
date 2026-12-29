@@ -1,5 +1,5 @@
 ---
-title: "Accessibility belongs at the start of a project | CodingResearcher"
+title: "Accessibility belongs at the start of a project"
 description: "How I ended up exploring web accessibility, and why it is now one of the first questions I ask when a project starts."
 url: "https://codingresearcher.com/blog/accessibility-from-the-start.html"
 lang: "en"

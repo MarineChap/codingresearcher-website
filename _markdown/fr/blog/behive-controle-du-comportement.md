@@ -1,5 +1,5 @@
 ---
-title: "Une expérience de contrôle du comportement par tâches | CodingResearcher"
+title: "Une expérience de contrôle du comportement par tâches"
 description: "BeHive, le logiciel d'automatisation de labyrinthe du labo Kloosterman : système de plugins, tâches en graphe d'états, trois chercheurs en parallèle."
 url: "https://codingresearcher.com/fr/blog/behive-controle-du-comportement.html"
 lang: "fr"
