@@ -61,8 +61,9 @@ AddCharset utf-8 .md .txt
     Header append Vary Accept
   </FilesMatch>
   # Page d'accueil : indique llms.txt aux assistants IA (RFC 8288)
+  # Sans guillemets dans la valeur : Hostinger (LiteSpeed) garderait les « \ » d'échappement
   <FilesMatch "^index\.(html|md)$">
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header set Link "</llms.txt>; rel=describedby"
   </FilesMatch>
   # Hostinger ignore AddCharset : sans cela, les accents peuvent être mal lus
   <FilesMatch "\.md$">
