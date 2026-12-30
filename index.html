@@ -26,7 +26,10 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
       "@id": "https://codingresearcher.com/#codingresearcher",
       "name": "CodingResearcher",
       "url": "https://codingresearcher.com/",
@@ -54,6 +57,92 @@
       "knowsLanguage": [
         "en",
         "fr"
+      ],
+      "legalName": "Marine Guyot",
+      "logo": "https://codingresearcher.com/assets/favicon.svg",
+      "image": "https://codingresearcher.com/assets/marine-guyot.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Taluyers",
+        "postalCode": "69440",
+        "addressCountry": "FR"
+      },
+      "vatID": "FR51951185990",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SIRET",
+        "value": "95118599000029"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "marine@codingresearcher.com",
+        "availableLanguage": [
+          "en",
+          "fr"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/marine-guyot-01a708a9/",
+        "https://github.com/MarineChap",
+        "https://bsky.app/profile/marine-cr.bsky.social"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Research software development and code takeover",
+            "url": "https://codingresearcher.com/use-cases.html",
+            "provider": {
+              "@id": "https://codingresearcher.com/#codingresearcher"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Preparing research code for publication",
+            "url": "https://codingresearcher.com/publish-your-code.html",
+            "provider": {
+              "@id": "https://codingresearcher.com/#codingresearcher"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Custom Open Ephys plugins",
+            "url": "https://codingresearcher.com/open-ephys-plugins.html",
+            "provider": {
+              "@id": "https://codingresearcher.com/#codingresearcher"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Workshops on research code",
+            "url": "https://codingresearcher.com/workshops.html",
+            "provider": {
+              "@id": "https://codingresearcher.com/#codingresearcher"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Website accessibility audit",
+            "url": "https://codingresearcher.com/accessibility-audit.html",
+            "provider": {
+              "@id": "https://codingresearcher.com/#codingresearcher"
+            }
+          }
+        }
       ]
     },
     {
@@ -68,10 +157,24 @@
       "publisher": {
         "@id": "https://codingresearcher.com/#codingresearcher"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://codingresearcher.com/#webpage",
+      "url": "https://codingresearcher.com/",
+      "name": "Freelance Research Software Engineer | CodingResearcher",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://codingresearcher.com/#website"
+      },
+      "about": {
+        "@id": "https://codingresearcher.com/#codingresearcher"
+      }
     }
   ]
 }
   </script>
+  <script src="assets/webmcp.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -319,6 +422,8 @@
       <li><a href="accessibility-audit.html">Accessibility audit</a></li>
       <li><a href="blog/index.html">Blog</a></li>
       <li><a href="site-map.html">Site map</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="legal-notice.html">Legal notice and terms</a></li>
       <li><a href="https://www.linkedin.com/in/marine-guyot-01a708a9/">LinkedIn</a></li>
       <li><a href="https://github.com/MarineChap">GitHub</a></li>
       <li><a href="https://bsky.app/profile/marine-cr.bsky.social">Bluesky</a></li>

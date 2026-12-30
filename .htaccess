@@ -60,6 +60,10 @@ AddCharset utf-8 .md .txt
   <FilesMatch "\.(html|md)$">
     Header append Vary Accept
   </FilesMatch>
+  # Page d'accueil : indique llms.txt aux assistants IA (RFC 8288)
+  <FilesMatch "^index\.(html|md)$">
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  </FilesMatch>
   # Hostinger ignore AddCharset : sans cela, les accents peuvent être mal lus
   <FilesMatch "\.md$">
     Header set Content-Type "text/markdown; charset=utf-8"

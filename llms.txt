@@ -20,6 +20,7 @@
 - [Blog: research software in the lab](https://codingresearcher.com/blog/): Articles on research software in labs: how lab software is born, lab documentation, closed-loop experiments, accessibility.
 - [Site map](https://codingresearcher.com/site-map.html): All the pages of the CodingResearcher website.
 - [Website Accessibility Audit (WCAG, EN 301 549)](https://codingresearcher.com/accessibility-audit.html): Accessibility audit of your website against WCAG 2.1 AA and the European standard EN 301 549. Clear priorities, fixes if you want them. Free first look.
+- [Legal notice and terms](https://codingresearcher.com/legal-notice.html): Who publishes the CodingResearcher website, who hosts it, the terms of service for assignments, and how your personal data is handled.
 
 ## Articles
 
@@ -42,6 +43,7 @@
 - [Blog : le logiciel de recherche au labo](https://codingresearcher.com/fr/blog.html): Articles sur le logiciel de recherche au labo : comment naît le logiciel d'un labo, la documentation, la boucle fermée, l'accessibilité.
 - [Plan du site](https://codingresearcher.com/fr/plan-du-site.html): Toutes les pages du site CodingResearcher.
 - [Audit d'accessibilité de site web (RGAA)](https://codingresearcher.com/fr/audit-accessibilite.html): Audit d'accessibilité de votre site selon le RGAA : clavier, lecteur d'écran, contrastes, petit écran. Priorités claires, corrections, premier regard gratuit.
+- [Mentions légales et conditions](https://codingresearcher.com/fr/mentions-legales.html): Qui publie le site CodingResearcher, qui l'héberge, les conditions des missions et l'usage des données personnelles.
 
 ## Articles en français
 
