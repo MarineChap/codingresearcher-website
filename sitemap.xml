@@ -208,4 +208,46 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/mentions-legales.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/legal-notice.html"/>
   </url>
+  <url>
+    <loc>https://codingresearcher.com/terms.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/conditions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/conditions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/conditions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/privacy.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/confidentialite.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/contact.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://codingresearcher.com/fr/contact.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codingresearcher.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codingresearcher.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codingresearcher.com/contact.html"/>
+  </url>
 </urlset>

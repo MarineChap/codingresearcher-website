@@ -18,6 +18,9 @@ RewriteRule ^how-to-create-a-good-documentation-for-your-lab-?/?$ /blog/lab-docu
 RewriteRule ^setup-a-closed-loop-experiment/?$ /blog/closed-loop-experiments.html [R=301,L]
 RewriteRule ^experimentalsoftproject/?$ /blog/behive-behavior-control.html [R=301,L]
 
+# Adresse courte de la page À propos
+RewriteRule ^about(\.html)?/?$ /marine-guyot.html [R=301,L]
+
 # Assistants IA : la même page en markdown pour qui demande « Accept: text/markdown »
 # (fichiers créés par _outils/construire_robots.py ; le dossier n'est pas accessible directement)
 RewriteCond %{THE_REQUEST} \s/+_markdown

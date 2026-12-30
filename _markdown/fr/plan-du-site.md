@@ -18,7 +18,10 @@ Toutes les pages du site CodingResearcher.
 - [Ateliers](https://codingresearcher.com/fr/ateliers.html)
 - [Audit d'accessibilité de site](https://codingresearcher.com/fr/audit-accessibilite.html)
 - [À propos](https://codingresearcher.com/fr/marine-guyot.html)
-- [Mentions légales et conditions](https://codingresearcher.com/fr/mentions-legales.html)
+- [Contact](https://codingresearcher.com/fr/contact.html)
+- [Mentions légales](https://codingresearcher.com/fr/mentions-legales.html)
+- [Conditions des missions](https://codingresearcher.com/fr/conditions.html)
+- [Données personnelles](https://codingresearcher.com/fr/confidentialite.html)
 
 ## Blog
 

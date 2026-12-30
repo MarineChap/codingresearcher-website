@@ -30,7 +30,7 @@ Site statique (HTML + CSS, sans outil de build), créé le 2026-09-30 à partir 
 | `blog/`, `fr/blog/` | Blog : l'article sur l'accessibilité (29/12/2026) et les 4 articles de l'ancien site (textes d'origine en anglais, traduction française) et leurs index (`blog/index.html`, `fr/blog.html`) |
 | `_outils/construire_blog.py` | Génère les pages du blog. Pour ajouter un article : une entrée dans `ARTICLES`, et une dans `ARTICLES_FR` (`articles_fr.py`), puis `python3 _outils/construire_blog.py`. Une clé `contact` remplace le bloc contact de bas de page. Hors du dépôt, jamais en ligne |
 | `site-map.html`, `fr/plan-du-site.html` | Plan du site, créé par `_outils/construire_blog.py` : pour ajouter une page, compléter la liste dans la fonction `plan()` |
-| `legal-notice.html`, `fr/mentions-legales.html` | Mentions légales et conditions, créées par `_outils/construire_legal.py` |
+| `contact.html`, `legal-notice.html`, `terms.html`, `privacy.html` et `fr/contact.html`, `fr/mentions-legales.html`, `fr/conditions.html`, `fr/confidentialite.html` | Créées par `_outils/construire_legal.py` (à relancer si la section contact de l'accueil change). `/about.html` redirige vers `marine-guyot.html` (`.htaccess`) |
 | `assets/webmcp.js` | Outils en lecture seule pour les assistants IA du navigateur (WebMCP, expérimental), chargé sur les deux accueils |
 | `robots.txt`, `sitemap.xml` | Référencement |
 | `.htaccess`, `404.html` | Redirections, HTTPS, page d'erreur (hébergement Hostinger) |
@@ -96,8 +96,8 @@ Le fichier `.htaccess` gère : HTTPS et domaine sans « www », redirection des 
 - Un seul H1 par page, avec mots-clés. Sur l'accueil, un petit surtitre « Freelance research software engineer for labs & spinoffs » au-dessus de « Start focusing on your research » : le design ne change pas, mais Google lit les mots-clés.
 - Adresse canonique sur chaque page, balises Open Graph et Twitter pour les partages LinkedIn et Bluesky.
 - Données structurées (JSON-LD) : `ProfessionalService` sur l'accueil, `Person` sur À propos, `Article` sur Publishing your code, `Service` sur Workshops et Open Ephys, fil d'Ariane sur les sous-pages.
-- Maillage interne : liens entre les cas clients, la page Open Ephys et la page Publishing ; liens vers toutes les pages dans le pied de page.
-- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (34 pages) et `robots.txt`.
+- Maillage interne : liens entre les cas clients, la page Open Ephys et la page Publishing. Le pied de page ne garde que les liens absents du menu (contact, pages légales, plan du site, LinkedIn, GitHub) et À propos.
+- Textes alternatifs des images, photo de l'accueil chargée en priorité, `sitemap.xml` (40 pages) et `robots.txt`.
 
 **Pages pensées pour être trouvées**
 - `publish-your-code.html` répond à ce que cherche un chercheur au moment de publier (politiques PLOS et Nature, liste de vérification, déclaration « Code availability »).

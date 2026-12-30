@@ -18,7 +18,10 @@ All the pages of the CodingResearcher website.
 - [Workshops](https://codingresearcher.com/workshops.html)
 - [Website accessibility audit](https://codingresearcher.com/accessibility-audit.html)
 - [About me](https://codingresearcher.com/marine-guyot.html)
-- [Legal notice and terms](https://codingresearcher.com/legal-notice.html)
+- [Contact](https://codingresearcher.com/contact.html)
+- [Legal notice](https://codingresearcher.com/legal-notice.html)
+- [Terms of service](https://codingresearcher.com/terms.html)
+- [Privacy](https://codingresearcher.com/privacy.html)
 
 ## Blog
 
