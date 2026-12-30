@@ -568,3 +568,10 @@ p.kicker { margin: 0 0 18px; }
 
   .page-hero p.kicker { font-size: .82rem; }
 }
+
+/* Logos des réseaux sociaux dans le pied de page (zone cliquable de 44 px) */
+.site-footer .links { align-items: center; }
+.site-footer a.social {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; text-decoration: none; border: 0;
+}

@@ -22,7 +22,7 @@
 - [Website Accessibility Audit (WCAG, EN 301 549)](https://codingresearcher.com/accessibility-audit.html): Accessibility audit of your website against WCAG 2.1 AA and the European standard EN 301 549. Clear priorities, fixes if you want them. Free first look.
 - [Legal notice](https://codingresearcher.com/legal-notice.html): Who publishes the CodingResearcher website, who hosts it, and how its texts and images can be reused.
 - [Terms of service](https://codingresearcher.com/terms.html): How an assignment with CodingResearcher is agreed: written quotation, contract, price and rights to the code.
-- [Privacy](https://codingresearcher.com/privacy.html): What the CodingResearcher website does with your personal data: no form, no advertising, no audience measurement.
+- [Privacy](https://codingresearcher.com/privacy.html): What the CodingResearcher website does with your personal data: emails, fonts, connection data and your rights.
 - [Contact](https://codingresearcher.com/contact.html): Contact Marine Guyot, freelance research software engineer, about your research code. The first look is free.
 
 ## Articles
@@ -48,7 +48,7 @@
 - [Audit d'accessibilité de site web (RGAA)](https://codingresearcher.com/fr/audit-accessibilite.html): Audit d'accessibilité de votre site selon le RGAA : clavier, lecteur d'écran, contrastes, petit écran. Priorités claires, corrections, premier regard gratuit.
 - [Mentions légales](https://codingresearcher.com/fr/mentions-legales.html): Qui publie le site CodingResearcher, qui l'héberge et comment réutiliser ses textes et ses images.
 - [Conditions des missions](https://codingresearcher.com/fr/conditions.html): Comment se décide une mission avec CodingResearcher : devis écrit, contrat, prix et droits sur le code.
-- [Données personnelles](https://codingresearcher.com/fr/confidentialite.html): Ce que le site CodingResearcher fait des données personnelles : ni formulaire, ni publicité, ni mesure d'audience.
+- [Données personnelles](https://codingresearcher.com/fr/confidentialite.html): Ce que le site CodingResearcher fait des données personnelles : e-mails, polices, données de connexion et droits.
 - [Contact](https://codingresearcher.com/fr/contact.html): Contacter Marine Guyot, ingénieure logiciel de recherche freelance, à propos d'un code de recherche. Le premier regard est gratuit.
 
 ## Articles en français

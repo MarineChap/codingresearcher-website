@@ -1,6 +1,6 @@
 ---
 title: "Privacy | CodingResearcher"
-description: "What the CodingResearcher website does with your personal data: no form, no advertising, no audience measurement."
+description: "What the CodingResearcher website does with your personal data: emails, fonts, connection data and your rights."
 url: "https://codingresearcher.com/privacy.html"
 lang: "en"
 ---

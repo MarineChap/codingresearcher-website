@@ -1,6 +1,6 @@
 ---
 title: "Données personnelles | CodingResearcher"
-description: "Ce que le site CodingResearcher fait des données personnelles : ni formulaire, ni publicité, ni mesure d'audience."
+description: "Ce que le site CodingResearcher fait des données personnelles : e-mails, polices, données de connexion et droits."
 url: "https://codingresearcher.com/fr/confidentialite.html"
 lang: "fr"
 ---
